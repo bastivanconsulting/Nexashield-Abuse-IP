@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IP%20malveillantes-9147-dc2626?style=flat&labelColor=080f12" alt="IP">
+  <img src="https://img.shields.io/badge/IP%20malveillantes-9148-dc2626?style=flat&labelColor=080f12" alt="IP">
   <img src="https://img.shields.io/badge/pays-99-2563eb?style=flat&labelColor=080f12" alt="Pays">
   <img src="https://img.shields.io/badge/mise%20à%20jour-2026--12--07-1fa669?style=flat&labelColor=080f12" alt="Mise à jour">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -46,7 +46,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9147 IP, 99 pays, 773 réseaux, 588253 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9148 IP, 99 pays, 774 réseaux, 588325 événements">
 </picture>
 
 > [!TIP]
@@ -140,13 +140,9 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Le dépôt recense 584189 événements générés par 9050 adresses IP réparties sur 98 pays et 759 réseaux ASN, avec une dernière activité observée le 2026-11-26. Les principales natures d'événements relevées sont le balayage de ports avec 8366 occurrences et l'infrastructure botnet / C2 connue avec 6839 occurrences. Les sources les plus représentées proviennent des États-Unis (3587), du Royaume-Uni (1038) et des Pays-Bas (739).
+Le dépôt recense 9148 adresses IP réparties sur 99 pays et 774 réseaux ASN, totalisant 588325 événements jusqu'au 2026-12-07. Les activités observées sont majoritairement du balayage de ports (8448 IP) et de l'infrastructure botnet / C2 connue (
 
-- Les réseaux les plus fréquemment observés sont AS8075 (Microsoft Corporation) avec 1204 événements, AS25369 (Hydra Communications Ltd) avec 1015 et AS45102 (Alibaba US Technology Co., Ltd.) avec 675.
-- Parmi les autres natures recensées figurent la force brute SSH (674), les requêtes HTTP abusives (585) et l'exploitation (CVE, RCE, injection) avec 509 événements.
-- La France apparaît avec 401 événements parmi les principaux pays sources listés.
-
-<sub>Synthèse générée automatiquement le 2026-11-26 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
+<sub>Synthèse générée automatiquement le 2026-12-07 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 
 ---
 
@@ -188,7 +184,7 @@ Le dépôt recense 584189 événements générés par 9050 adresses IP répartie
 | Balayage de ports | 8448 |
 | Infrastructure botnet / C2 connue | 6903 |
 | Force brute SSH | 707 |
-| Requêtes HTTP abusives | 591 |
+| Requêtes HTTP abusives | 592 |
 | Exploitation (CVE, RCE, injection) | 514 |
 | Charge d'injection bloquée par le WAF | 213 |
 | Réseau listé Spamhaus DROP | 82 |

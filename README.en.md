@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/malicious%20IPs-9147-dc2626?style=flat&labelColor=080f12" alt="IPs">
+  <img src="https://img.shields.io/badge/malicious%20IPs-9148-dc2626?style=flat&labelColor=080f12" alt="IPs">
   <img src="https://img.shields.io/badge/countries-99-2563eb?style=flat&labelColor=080f12" alt="Countries">
   <img src="https://img.shields.io/badge/updated-2026--12--07-1fa669?style=flat&labelColor=080f12" alt="Updated">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -46,7 +46,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-en-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9147 IPs, 99 countries, 773 networks, 588253 events">
+  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9148 IPs, 99 countries, 774 networks, 588325 events">
 </picture>
 
 > [!TIP]
@@ -175,7 +175,7 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx: **[full guide (FR) →](docs/INT
 | Port scanning | 8448 |
 | Known botnet / C2 infrastructure | 6903 |
 | SSH brute force | 707 |
-| Abusive HTTP requests | 591 |
+| Abusive HTTP requests | 592 |
 | Exploitation attempt (CVE / RCE / injection) | 514 |
 | Web injection payload blocked by WAF | 213 |
 | Spamhaus DROP-listed network | 82 |

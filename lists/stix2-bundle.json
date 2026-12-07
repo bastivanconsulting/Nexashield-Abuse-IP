@@ -127841,7 +127841,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-12-07T22:53:56.000Z",
+   "modified": "2026-12-07T23:25:59.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127849,7 +127849,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (89), Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (140), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
     "scan",
@@ -128568,7 +128568,7 @@
    "id": "indicator--49964922-00f2-5e1c-be5e-ec320d0b76dd",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-12-07T22:41:50.000Z",
-   "modified": "2026-12-07T22:56:28.000Z",
+   "modified": "2026-12-07T23:07:24.000Z",
    "name": "NexaShield abuse IP 77.239.124.77",
    "indicator_types": [
     "malicious-activity"
@@ -128576,7 +128576,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.77']",
    "pattern_type": "stix",
    "valid_from": "2026-12-07T22:41:50.000Z",
-   "description": "United States - AS198364 BANATSYNC SRL - SSH brute force (95)",
+   "description": "United States - AS198364 BANATSYNC SRL - SSH brute force (115)",
    "labels": [
     "ssh"
    ],
@@ -219582,6 +219582,32 @@
    "labels": [
     "exploit",
     "scan"
+   ],
+   "confidence": 80,
+   "external_references": [
+    {
+     "source_name": "NexaShield Abuse IP",
+     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d771f855-bbc1-56f8-8f48-a7e9866d2551",
+   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
+   "created": "2026-12-07T23:12:16.000Z",
+   "modified": "2026-12-07T23:12:16.000Z",
+   "name": "NexaShield abuse IP 188.87.242.134",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '188.87.242.134']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T23:12:16.000Z",
+   "description": "Spain - AS12430 VODAFONE_ES VODAFONE ESPANA S.A.U. - Abusive HTTP requests (1)",
+   "labels": [
+    "web"
    ],
    "confidence": 80,
    "external_references": [

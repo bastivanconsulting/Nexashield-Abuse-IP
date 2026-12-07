@@ -33,7 +33,7 @@
 | [🇩🇿 Algeria](DZ_Algeria/) | 2 |
 | [🇪🇪 Estonia](EE_Estonia/) | 4 |
 | [🇪🇬 Egypt](EG_Egypt/) | 1 |
-| [🇪🇸 Spain](ES_Spain/) | 4 |
+| [🇪🇸 Spain](ES_Spain/) | 5 |
 | [🇪🇹 Ethiopia](ET_Ethiopia/) | 10 |
 | [🇫🇮 Finland](FI_Finland/) | 14 |
 | [🇫🇷 France](FR_France/) | 407 |

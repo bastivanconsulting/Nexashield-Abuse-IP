@@ -7,10 +7,10 @@
 | IP | `77.239.124.77` |
 | Country | United States (US) |
 | ASN | AS198364 · BANATSYNC SRL |
-| Activity | SSH brute force (95) |
-| Events | 95 |
+| Activity | SSH brute force (115) |
+| Events | 115 |
 | First seen (UTC) | 2026-12-07T22:41:50Z |
-| Last seen (UTC) | 2026-12-07T22:56:28Z |
+| Last seen (UTC) | 2026-12-07T23:07:24Z |
 | Reported to network owner (UTC) | not reported (permanent ban) |
 
 The abuse contact of the network owner was notified with redacted evidence.

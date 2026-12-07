@@ -1805,6 +1805,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 85.29.246.199,EE,Estonia,3249,Telia Eesti AS,c2:5;scan:3;ssh:4,14,2026-11-18T08:23:06Z,2026-11-26T09:12:24Z,not reported (permanent ban)
 104.28.245.127,EG,Egypt,13335,"Cloudflare, Inc.",c2:3;waf:11;web:1,16,2026-11-14T07:57:00Z,2026-11-24T19:07:05Z,not reported (permanent ban)
 154.58.4.13,ES,Spain,174,Cogent Communications,scan:27,27,2026-11-12T19:15:05Z,2026-11-26T14:11:53Z,2026-11-11T16:34:54Z
+188.87.242.134,ES,Spain,12430,VODAFONE_ES VODAFONE ESPANA S.A.U.,web:1,1,2026-12-07T23:12:16Z,2026-12-07T23:12:16Z,not reported (permanent ban)
 172.233.117.214,ES,Spain,63949,"Akamai Technologies, Inc.",c2:3;scan:27,31,2026-11-13T06:40:40Z,2026-11-26T12:09:04Z,not reported (permanent ban)
 5.182.83.231,ES,Spain,200845,"AVATEL TELECOM, SA",c2:4;scan:4,9,2026-11-12T21:02:54Z,2026-11-16T02:20:18Z,not reported (permanent ban)
 34.175.170.6,ES,Spain,396982,Google LLC,waf:26;web:152,178,2026-11-23T19:37:18Z,2026-11-23T19:38:13Z,2026-11-23T20:27:21Z
@@ -1889,7 +1890,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 77.239.124.13,FR,France,198364,BANATSYNC SRL,c2:4;scan:21,26,2026-11-23T14:45:13Z,2026-11-24T14:44:36Z,not reported (permanent ban)
 77.239.124.31,FR,France,198364,BANATSYNC SRL,c2:3;scan:3,6,2026-11-12T20:56:05Z,2026-11-23T02:54:50Z,not reported (permanent ban)
 77.239.124.32,FR,France,198364,BANATSYNC SRL,c2:2;scan:2;ssh:2,8,2026-11-22T19:46:42Z,2026-11-25T03:30:37Z,not reported (permanent ban)
-77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:89,97,2026-11-12T05:18:28Z,2026-12-07T22:53:56Z,not reported (permanent ban)
+77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:140,148,2026-11-12T05:18:28Z,2026-12-07T23:25:59Z,not reported (permanent ban)
 77.239.124.34,FR,France,198364,BANATSYNC SRL,scan:2;ssh:46,48,2026-11-09T21:02:42Z,2026-11-26T06:29:40Z,2026-11-11T17:05:53Z
 77.239.124.35,FR,France,198364,BANATSYNC SRL,c2:3;scan:4,7,2026-11-12T08:36:20Z,2026-11-22T20:28:57Z,not reported (permanent ban)
 77.239.124.36,FR,France,198364,BANATSYNC SRL,ssh:26,26,2026-11-10T11:41:31Z,2026-11-10T12:15:09Z,2026-11-11T17:05:53Z
@@ -8195,7 +8196,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 165.154.206.204,US,United States,142002,Scloud Pte Ltd,c2:8;scan:10,19,2026-11-17T12:41:56Z,2026-11-24T21:26:23Z,not reported (permanent ban)
 165.154.206.250,US,United States,142002,Scloud Pte Ltd,c2:23;scan:34,58,2026-11-12T19:31:12Z,2026-11-26T14:05:01Z,not reported (permanent ban)
 103.215.74.112,US,United States,150303,SoloRDP,exploit:1;scan:76;web:41,118,2026-11-11T12:19:53Z,2026-11-17T18:07:09Z,2026-11-13T02:31:32Z
-77.239.124.77,US,United States,198364,BANATSYNC SRL,ssh:95,95,2026-12-07T22:41:50Z,2026-12-07T22:56:28Z,not reported (permanent ban)
+77.239.124.77,US,United States,198364,BANATSYNC SRL,ssh:115,115,2026-12-07T22:41:50Z,2026-12-07T23:07:24Z,not reported (permanent ban)
 5.188.206.30,US,United States,200391,KREZ 999 EOOD,c2:26;scan:731,841,2026-11-11T09:57:51Z,2026-11-26T18:44:54Z,not reported (permanent ban)
 5.188.206.66,US,United States,200391,KREZ 999 EOOD,scan:90,100,2026-11-15T09:18:45Z,2026-11-20T14:19:24Z,not reported (permanent ban)
 5.188.206.194,US,United States,200391,KREZ 999 EOOD,scan:210,239,2026-11-13T15:19:05Z,2026-11-18T06:10:06Z,not reported (permanent ban)

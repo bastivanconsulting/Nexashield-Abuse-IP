@@ -8160,6 +8160,7 @@
 187.126.105.42:nexashield
 187.218.57.50:nexashield
 188.12.86.71:nexashield
+188.87.242.134:nexashield
 188.152.116.58:nexashield
 188.166.17.196:nexashield
 188.166.25.133:nexashield

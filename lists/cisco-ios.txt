@@ -8162,6 +8162,7 @@ object-group network NEXASHIELD-ABUSE
  host 187.126.105.42
  host 187.218.57.50
  host 188.12.86.71
+ host 188.87.242.134
  host 188.152.116.58
  host 188.166.17.196
  host 188.166.25.133
