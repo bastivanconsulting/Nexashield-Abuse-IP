@@ -732,6 +732,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 189.113.8.254,BR,Brazil,28209,Under Servicos de Internet Ltda,c2:31;scan:67,99,2026-11-11T10:10:45Z,2026-11-26T07:57:51Z,not reported (permanent ban)
 187.17.224.205,BR,Brazil,28267,SIM INTERNET PROVEDORES DE INTERNET EIRELI.,c2:3;scan:15,21,2026-11-18T16:33:13Z,2026-11-23T14:36:53Z,not reported (permanent ban)
 187.17.228.241,BR,Brazil,28267,SIM INTERNET PROVEDORES DE INTERNET EIRELI.,c2:7;scan:10;web:2,21,2026-11-12T18:58:56Z,2026-11-20T06:22:26Z,not reported (permanent ban)
+170.82.242.44,BR,Brazil,28343,UNIFIQUE TELECOMUNICACOES S/A,ssh:23,23,2026-12-07T22:16:40Z,2026-12-07T22:28:45Z,not reported (permanent ban)
 147.15.70.231,BR,Brazil,31898,Oracle Corporation,c2:5;scan:10,18,2026-11-14T19:13:58Z,2026-11-26T06:18:17Z,not reported (permanent ban)
 147.15.110.51,BR,Brazil,31898,Oracle Corporation,c2:7;scan:6;ssh:4,19,2026-11-20T13:54:31Z,2026-11-25T10:23:57Z,not reported (permanent ban)
 31.97.242.230,BR,Brazil,47583,Hostinger International Limited,scan:2;ssh:5,7,2026-11-18T10:24:01Z,2026-11-18T10:24:13Z,2026-11-18T12:25:29Z
@@ -922,6 +923,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 61.240.17.66,CN,China,4837,CHINA UNICOM China169 Backbone,c2:4;scan:4,9,2026-11-15T00:59:20Z,2026-11-25T20:41:23Z,not reported (permanent ban)
 61.240.137.69,CN,China,4837,CHINA UNICOM China169 Backbone,c2:8;scan:10,19,2026-11-19T22:51:23Z,2026-11-25T22:10:45Z,not reported (permanent ban)
 61.242.178.28,CN,China,4837,CHINA UNICOM China169 Backbone,c2:7;scan:19,31,2026-11-13T03:44:22Z,2026-11-24T19:13:53Z,not reported (permanent ban)
+111.160.133.62,CN,China,4837,CHINA UNICOM China169 Backbone,ssh:16,16,2026-12-07T22:34:47Z,2026-12-07T22:35:23Z,not reported (permanent ban)
 113.228.130.157,CN,China,4837,CHINA UNICOM China169 Backbone,exploit:1,1,2026-11-14T09:54:45Z,2026-11-14T09:54:45Z,2026-11-14T10:30:42Z
 115.50.151.125,CN,China,4837,CHINA UNICOM China169 Backbone,exploit:1;web:1,2,2026-11-19T00:22:10Z,2026-11-19T00:22:12Z,2026-11-19T02:25:59Z
 115.56.153.172,CN,China,4837,CHINA UNICOM China169 Backbone,exploit:1,1,2026-11-22T06:15:56Z,2026-11-22T06:15:56Z,2026-11-22T06:27:08Z
@@ -1872,7 +1874,6 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 217.69.7.25,FR,France,20473,"The Constant Company, LLC",exploit:1;scan:11,88,2026-11-12T22:20:24Z,2026-11-14T19:40:18Z,not reported (permanent ban)
 62.138.8.174,FR,France,29066,velia.net Internetdienste GmbH,ssh:87,87,2026-11-10T12:06:31Z,2026-11-11T02:30:22Z,2026-11-11T17:05:48Z
 192.54.244.180,FR,France,34534,FBW NETWORKS SAS,exploit:1;scan:2,3,2026-11-24T21:15:55Z,2026-11-24T21:16:31Z,2026-11-24T22:28:11Z
-166.108.160.144,FR,France,35077,Netwo SAS,scan:4870;ssh:8,4878,2026-11-25T05:21:55Z,2026-11-26T19:35:07Z,2026-11-25T08:28:00Z
 45.90.163.37,FR,France,39421,Sapinet SAS,c2:8,8,2026-11-11T10:10:56Z,2026-11-16T00:31:42Z,2026-11-11T16:34:45Z
 62.146.170.86,FR,France,40021,Contabo Inc.,c2:5;scan:50,61,2026-11-18T18:36:39Z,2026-11-23T16:20:05Z,not reported (permanent ban)
 91.238.181.10,FR,France,49434,FBW NETWORKS SAS,scan:19,25,2026-11-11T09:40:33Z,2026-11-14T21:56:54Z,not reported (permanent ban)
@@ -1888,7 +1889,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 77.239.124.13,FR,France,198364,BANATSYNC SRL,c2:4;scan:21,26,2026-11-23T14:45:13Z,2026-11-24T14:44:36Z,not reported (permanent ban)
 77.239.124.31,FR,France,198364,BANATSYNC SRL,c2:3;scan:3,6,2026-11-12T20:56:05Z,2026-11-23T02:54:50Z,not reported (permanent ban)
 77.239.124.32,FR,France,198364,BANATSYNC SRL,c2:2;scan:2;ssh:2,8,2026-11-22T19:46:42Z,2026-11-25T03:30:37Z,not reported (permanent ban)
-77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4,8,2026-11-12T05:18:28Z,2026-11-24T14:55:13Z,not reported (permanent ban)
+77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:89,97,2026-11-12T05:18:28Z,2026-12-07T22:53:56Z,not reported (permanent ban)
 77.239.124.34,FR,France,198364,BANATSYNC SRL,scan:2;ssh:46,48,2026-11-09T21:02:42Z,2026-11-26T06:29:40Z,2026-11-11T17:05:53Z
 77.239.124.35,FR,France,198364,BANATSYNC SRL,c2:3;scan:4,7,2026-11-12T08:36:20Z,2026-11-22T20:28:57Z,not reported (permanent ban)
 77.239.124.36,FR,France,198364,BANATSYNC SRL,ssh:26,26,2026-11-10T11:41:31Z,2026-11-10T12:15:09Z,2026-11-11T17:05:53Z
@@ -8194,6 +8195,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 165.154.206.204,US,United States,142002,Scloud Pte Ltd,c2:8;scan:10,19,2026-11-17T12:41:56Z,2026-11-24T21:26:23Z,not reported (permanent ban)
 165.154.206.250,US,United States,142002,Scloud Pte Ltd,c2:23;scan:34,58,2026-11-12T19:31:12Z,2026-11-26T14:05:01Z,not reported (permanent ban)
 103.215.74.112,US,United States,150303,SoloRDP,exploit:1;scan:76;web:41,118,2026-11-11T12:19:53Z,2026-11-17T18:07:09Z,2026-11-13T02:31:32Z
+77.239.124.77,US,United States,198364,BANATSYNC SRL,ssh:95,95,2026-12-07T22:41:50Z,2026-12-07T22:56:28Z,not reported (permanent ban)
 5.188.206.30,US,United States,200391,KREZ 999 EOOD,c2:26;scan:731,841,2026-11-11T09:57:51Z,2026-11-26T18:44:54Z,not reported (permanent ban)
 5.188.206.66,US,United States,200391,KREZ 999 EOOD,scan:90,100,2026-11-15T09:18:45Z,2026-11-20T14:19:24Z,not reported (permanent ban)
 5.188.206.194,US,United States,200391,KREZ 999 EOOD,scan:210,239,2026-11-13T15:19:05Z,2026-11-18T06:10:06Z,not reported (permanent ban)

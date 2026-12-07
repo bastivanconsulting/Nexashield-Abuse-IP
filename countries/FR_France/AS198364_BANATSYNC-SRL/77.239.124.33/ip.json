@@ -6,10 +6,11 @@
   "asn_org": "BANATSYNC SRL",
   "categories": {
     "scan": 4,
-    "c2": 4
+    "c2": 4,
+    "ssh": 89
   },
-  "events": 8,
+  "events": 97,
   "first_seen": "2026-11-12T05:18:28Z",
-  "last_seen": "2026-11-24T14:55:13Z",
+  "last_seen": "2026-12-07T22:53:56Z",
   "reported": "not reported (permanent ban)"
 }

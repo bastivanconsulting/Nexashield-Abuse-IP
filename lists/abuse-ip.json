@@ -11013,6 +11013,20 @@
   "reported": "not reported (permanent ban)"
  },
  {
+  "ip": "170.82.242.44",
+  "country_code": "BR",
+  "country": "Brazil",
+  "asn": 28343,
+  "asn_org": "UNIFIQUE TELECOMUNICACOES S/A",
+  "categories": {
+   "ssh": 23
+  },
+  "events": 23,
+  "first_seen": "2026-12-07T22:16:40Z",
+  "last_seen": "2026-12-07T22:28:45Z",
+  "reported": "not reported (permanent ban)"
+ },
+ {
   "ip": "147.15.70.231",
   "country_code": "BR",
   "country": "Brazil",
@@ -13861,6 +13875,20 @@
   "events": 31,
   "first_seen": "2026-11-13T03:44:22Z",
   "last_seen": "2026-11-24T19:13:53Z",
+  "reported": "not reported (permanent ban)"
+ },
+ {
+  "ip": "111.160.133.62",
+  "country_code": "CN",
+  "country": "China",
+  "asn": 4837,
+  "asn_org": "CHINA UNICOM China169 Backbone",
+  "categories": {
+   "ssh": 16
+  },
+  "events": 16,
+  "first_seen": "2026-12-07T22:34:47Z",
+  "last_seen": "2026-12-07T22:35:23Z",
   "reported": "not reported (permanent ban)"
  },
  {
@@ -27980,21 +28008,6 @@
   "reported": "2026-11-24T22:28:11Z"
  },
  {
-  "ip": "166.108.160.144",
-  "country_code": "FR",
-  "country": "France",
-  "asn": 35077,
-  "asn_org": "Netwo SAS",
-  "categories": {
-   "scan": 4870,
-   "ssh": 8
-  },
-  "events": 4878,
-  "first_seen": "2026-11-25T05:21:55Z",
-  "last_seen": "2026-11-26T19:35:07Z",
-  "reported": "2026-11-25T08:28:00Z"
- },
- {
   "ip": "45.90.163.37",
   "country_code": "FR",
   "country": "France",
@@ -28224,11 +28237,12 @@
   "asn_org": "BANATSYNC SRL",
   "categories": {
    "scan": 4,
-   "c2": 4
+   "c2": 4,
+   "ssh": 89
   },
-  "events": 8,
+  "events": 97,
   "first_seen": "2026-11-12T05:18:28Z",
-  "last_seen": "2026-11-24T14:55:13Z",
+  "last_seen": "2026-12-07T22:53:56Z",
   "reported": "not reported (permanent ban)"
  },
  {
@@ -122166,6 +122180,20 @@
   "first_seen": "2026-11-11T12:19:53Z",
   "last_seen": "2026-11-17T18:07:09Z",
   "reported": "2026-11-13T02:31:32Z"
+ },
+ {
+  "ip": "77.239.124.77",
+  "country_code": "US",
+  "country": "United States",
+  "asn": 198364,
+  "asn_org": "BANATSYNC SRL",
+  "categories": {
+   "ssh": 95
+  },
+  "events": 95,
+  "first_seen": "2026-12-07T22:41:50Z",
+  "last_seen": "2026-12-07T22:56:28Z",
+  "reported": "not reported (permanent ban)"
  },
  {
   "ip": "5.188.206.30",

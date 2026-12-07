@@ -1,6 +1,6 @@
 # AS4837 · CHINA UNICOM China169 Backbone
 
-🇨🇳 China · **27** malicious IP(s)
+🇨🇳 China · **28** malicious IP(s)
 
 | IP | Activity | Events | Last seen (UTC) |
 |---|---|---:|---|
@@ -15,6 +15,7 @@
 | [`61.240.17.66`](61.240.17.66/) | Port scanning (4), Known botnet / C2 infrastructure (4) | 9 | 2026-11-25T20:41:23Z |
 | [`61.240.137.69`](61.240.137.69/) | Port scanning (10), Known botnet / C2 infrastructure (8) | 19 | 2026-11-25T22:10:45Z |
 | [`61.242.178.28`](61.242.178.28/) | Port scanning (19), Known botnet / C2 infrastructure (7) | 31 | 2026-11-24T19:13:53Z |
+| [`111.160.133.62`](111.160.133.62/) | SSH brute force (16) | 16 | 2026-12-07T22:35:23Z |
 | [`113.228.130.157`](113.228.130.157/) | Exploitation attempt (CVE / RCE / injection) (1) | 1 | 2026-11-14T09:54:45Z |
 | [`115.50.151.125`](115.50.151.125/) | Abusive HTTP requests (1), Exploitation attempt (CVE / RCE / injection) (1) | 2 | 2026-11-19T00:22:12Z |
 | [`115.56.153.172`](115.56.153.172/) | Exploitation attempt (CVE / RCE / injection) (1) | 1 | 2026-11-22T06:15:56Z |

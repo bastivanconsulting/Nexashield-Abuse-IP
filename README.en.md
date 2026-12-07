@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/malicious%20IPs-9145-dc2626?style=flat&labelColor=080f12" alt="IPs">
+  <img src="https://img.shields.io/badge/malicious%20IPs-9147-dc2626?style=flat&labelColor=080f12" alt="IPs">
   <img src="https://img.shields.io/badge/countries-99-2563eb?style=flat&labelColor=080f12" alt="Countries">
-  <img src="https://img.shields.io/badge/updated-2026--11--26-1fa669?style=flat&labelColor=080f12" alt="Updated">
+  <img src="https://img.shields.io/badge/updated-2026--12--07-1fa669?style=flat&labelColor=080f12" alt="Updated">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/stargazers"><img src="https://img.shields.io/github/stars/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=eab308&logo=github" alt="Stars"></a>
   <img src="https://img.shields.io/github/last-commit/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=64748b" alt="Last commit">
@@ -46,7 +46,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-en-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9145 IPs, 99 countries, 772 networks, 592908 events">
+  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9147 IPs, 99 countries, 773 networks, 588253 events">
 </picture>
 
 > [!TIP]
@@ -147,13 +147,13 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx: **[full guide (FR) →](docs/INT
 
 | Country | IPs |
 |---|---:|
-| 🇺🇸 [United States](countries/US_United-States/) | 3630 |
+| 🇺🇸 [United States](countries/US_United-States/) | 3631 |
 | 🇬🇧 [United Kingdom](countries/GB_United-Kingdom/) | 1041 |
 | 🇳🇱 [The Netherlands](countries/NL_The-Netherlands/) | 745 |
 | 🇩🇪 [Germany](countries/DE_Germany/) | 664 |
 | 🇧🇪 [Belgium](countries/BE_Belgium/) | 464 |
-| 🇫🇷 [France](countries/FR_France/) | 408 |
-| 🇨🇳 [China](countries/CN_China/) | 261 |
+| 🇫🇷 [France](countries/FR_France/) | 407 |
+| 🇨🇳 [China](countries/CN_China/) | 262 |
 | 🇭🇰 [Hong Kong](countries/HK_Hong-Kong/) | 245 |
 | 🇸🇬 [Singapore](countries/SG_Singapore/) | 189 |
 | 🇯🇵 [Japan](countries/JP_Japan/) | 165 |
@@ -161,7 +161,7 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx: **[full guide (FR) →](docs/INT
 | 🇸🇪 [Sweden](countries/SE_Sweden/) | 105 |
 | 🇮🇳 [India](countries/IN_India/) | 101 |
 | 🇦🇩 [Andorra](countries/AD_Andorra/) | 99 |
-| 🇧🇷 [Brazil](countries/BR_Brazil/) | 91 |
+| 🇧🇷 [Brazil](countries/BR_Brazil/) | 92 |
 
 ➡️ [All countries](countries/)
 
@@ -172,9 +172,9 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx: **[full guide (FR) →](docs/INT
 
 | Type | IPs |
 |---|---:|
-| Port scanning | 8449 |
+| Port scanning | 8448 |
 | Known botnet / C2 infrastructure | 6903 |
-| SSH brute force | 704 |
+| SSH brute force | 707 |
 | Abusive HTTP requests | 591 |
 | Exploitation attempt (CVE / RCE / injection) | 514 |
 | Web injection payload blocked by WAF | 213 |
@@ -284,7 +284,7 @@ Addresses **permanently banned** by NexaShield without an abuse report (repeat o
 On top of the reported addresses above, NexaShield publishes **every** address it has permanently banned on Bastivan Consulting infrastructure: repeat offenders, persistent low-level attacks judged by the AI, confirmed campaigns. Updated automatically every hour.
 
 <!-- BANS:START -->
-**7337** permanently banned addresses (**7244** IPs, **93** CIDR ranges), updated every hour: [`bans/permaban.txt`](bans/permaban.txt) (commented) · [`bans/plain/all.txt`](bans/plain/all.txt) (firewall feed) · [`ipv4`](bans/plain/ipv4.txt) / [`ipv6`](bans/plain/ipv6.txt).
+**7336** permanently banned addresses (**7243** IPs, **93** CIDR ranges), updated every hour: [`bans/permaban.txt`](bans/permaban.txt) (commented) · [`bans/plain/all.txt`](bans/plain/all.txt) (firewall feed) · [`ipv4`](bans/plain/ipv4.txt) / [`ipv6`](bans/plain/ipv6.txt).
 <!-- BANS:END -->
 
 > Not all of these addresses were reported to their hosting provider: for a strictly "reported and evidenced" blocklist, prefer [`lists/`](lists/).

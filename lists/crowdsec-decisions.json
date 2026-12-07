@@ -38216,6 +38216,14 @@
   "origin": "lists"
  },
  {
+  "value": "77.239.124.77",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
   "value": "77.239.124.78",
   "scope": "Ip",
   "type": "ban",
@@ -50336,6 +50344,14 @@
   "origin": "lists"
  },
  {
+  "value": "111.160.133.62",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
   "value": "111.171.125.94",
   "scope": "Ip",
   "type": "ban",
@@ -59408,14 +59424,6 @@
   "origin": "lists"
  },
  {
-  "value": "166.108.160.144",
-  "scope": "Ip",
-  "type": "ban",
-  "duration": "72h",
-  "reason": "nexashield-abuse-ip",
-  "origin": "lists"
- },
- {
   "value": "166.239.184.117",
   "scope": "Ip",
   "type": "ban",
@@ -60201,6 +60209,14 @@
  },
  {
   "value": "170.64.177.80",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
+  "value": "170.82.242.44",
   "scope": "Ip",
   "type": "ban",
   "duration": "72h",

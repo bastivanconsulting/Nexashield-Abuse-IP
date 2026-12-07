@@ -1,5 +1,5 @@
-# NexaShield permanent ban list - generated 2026-11-26 - https://github.com/bastivanconsulting/Nexashield-Abuse-IP
-# 7337 entries (7244 IPs, 93 CIDR ranges). Addresses permanently banned by NexaShield on Bastivan Consulting infrastructure.
+# NexaShield permanent ban list - generated 2026-12-07 - https://github.com/bastivanconsulting/Nexashield-Abuse-IP
+# 7336 entries (7243 IPs, 93 CIDR ranges). Addresses permanently banned by NexaShield on Bastivan Consulting infrastructure.
 1.189.41.213
 2.27.106.119
 2.55.122.202
@@ -5779,7 +5779,6 @@
 165.232.131.181
 165.232.138.248
 165.245.219.84
-166.108.160.144
 166.239.184.117
 167.71.133.68
 167.71.136.68

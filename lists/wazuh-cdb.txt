@@ -4775,6 +4775,7 @@
 77.239.124.73:nexashield
 77.239.124.74:nexashield
 77.239.124.75:nexashield
+77.239.124.77:nexashield
 77.239.124.78:nexashield
 77.239.124.80:nexashield
 77.239.124.101:nexashield
@@ -6290,6 +6291,7 @@
 110.182.224.33:nexashield
 111.10.228.132:nexashield
 111.30.42.43:nexashield
+111.160.133.62:nexashield
 111.171.125.94:nexashield
 111.227.78.3:nexashield
 112.17.252.56:nexashield
@@ -7424,7 +7426,6 @@
 165.232.138.248:nexashield
 165.245.219.84:nexashield
 165.245.240.78:nexashield
-166.108.160.144:nexashield
 166.239.184.117:nexashield
 167.71.45.8:nexashield
 167.71.119.122:nexashield
@@ -7524,6 +7525,7 @@
 170.64.147.115:nexashield
 170.64.154.131:nexashield
 170.64.177.80:nexashield
+170.82.242.44:nexashield
 170.187.145.103:nexashield
 170.187.145.222:nexashield
 170.187.163.117:nexashield

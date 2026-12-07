@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IP%20malveillantes-9145-dc2626?style=flat&labelColor=080f12" alt="IP">
+  <img src="https://img.shields.io/badge/IP%20malveillantes-9147-dc2626?style=flat&labelColor=080f12" alt="IP">
   <img src="https://img.shields.io/badge/pays-99-2563eb?style=flat&labelColor=080f12" alt="Pays">
-  <img src="https://img.shields.io/badge/mise%20à%20jour-2026--11--26-1fa669?style=flat&labelColor=080f12" alt="Mise à jour">
+  <img src="https://img.shields.io/badge/mise%20à%20jour-2026--12--07-1fa669?style=flat&labelColor=080f12" alt="Mise à jour">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/stargazers"><img src="https://img.shields.io/github/stars/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=eab308&logo=github" alt="Étoiles"></a>
   <img src="https://img.shields.io/github/last-commit/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=64748b&label=dernier%20commit" alt="Dernier commit">
@@ -46,7 +46,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9145 IP, 99 pays, 772 réseaux, 592908 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9147 IP, 99 pays, 773 réseaux, 588253 événements">
 </picture>
 
 > [!TIP]
@@ -160,13 +160,13 @@ Le dépôt recense 584189 événements générés par 9050 adresses IP répartie
 
 | Pays | IP |
 |---|---:|
-| 🇺🇸 [United States](countries/US_United-States/) | 3630 |
+| 🇺🇸 [United States](countries/US_United-States/) | 3631 |
 | 🇬🇧 [United Kingdom](countries/GB_United-Kingdom/) | 1041 |
 | 🇳🇱 [The Netherlands](countries/NL_The-Netherlands/) | 745 |
 | 🇩🇪 [Germany](countries/DE_Germany/) | 664 |
 | 🇧🇪 [Belgium](countries/BE_Belgium/) | 464 |
-| 🇫🇷 [France](countries/FR_France/) | 408 |
-| 🇨🇳 [China](countries/CN_China/) | 261 |
+| 🇫🇷 [France](countries/FR_France/) | 407 |
+| 🇨🇳 [China](countries/CN_China/) | 262 |
 | 🇭🇰 [Hong Kong](countries/HK_Hong-Kong/) | 245 |
 | 🇸🇬 [Singapore](countries/SG_Singapore/) | 189 |
 | 🇯🇵 [Japan](countries/JP_Japan/) | 165 |
@@ -174,7 +174,7 @@ Le dépôt recense 584189 événements générés par 9050 adresses IP répartie
 | 🇸🇪 [Sweden](countries/SE_Sweden/) | 105 |
 | 🇮🇳 [India](countries/IN_India/) | 101 |
 | 🇦🇩 [Andorra](countries/AD_Andorra/) | 99 |
-| 🇧🇷 [Brazil](countries/BR_Brazil/) | 91 |
+| 🇧🇷 [Brazil](countries/BR_Brazil/) | 92 |
 
 ➡️ [Tous les pays](countries/)
 
@@ -185,9 +185,9 @@ Le dépôt recense 584189 événements générés par 9050 adresses IP répartie
 
 | Nature | IP |
 |---|---:|
-| Balayage de ports | 8449 |
+| Balayage de ports | 8448 |
 | Infrastructure botnet / C2 connue | 6903 |
-| Force brute SSH | 704 |
+| Force brute SSH | 707 |
 | Requêtes HTTP abusives | 591 |
 | Exploitation (CVE, RCE, injection) | 514 |
 | Charge d'injection bloquée par le WAF | 213 |
@@ -340,7 +340,7 @@ Dans les noms de dossier IPv6, les `:` sont remplacés par `_` (compatibilité W
 En plus des adresses signalées ci-dessus, NexaShield publie **toutes** les adresses qu'il a bannies définitivement sur l'infrastructure de Bastivan Consulting : récidive, petites attaques persistantes jugées par l'IA, campagnes confirmées. Mise à jour automatique toutes les heures.
 
 <!-- BANS:START -->
-**7337** adresses bannies définitivement (**7244** IP, **93** plages CIDR), mises à jour toutes les heures : [`bans/permaban.txt`](bans/permaban.txt) (commentée) · [`bans/plain/all.txt`](bans/plain/all.txt) (flux pare-feu) · [`ipv4`](bans/plain/ipv4.txt) / [`ipv6`](bans/plain/ipv6.txt).
+**7336** adresses bannies définitivement (**7243** IP, **93** plages CIDR), mises à jour toutes les heures : [`bans/permaban.txt`](bans/permaban.txt) (commentée) · [`bans/plain/all.txt`](bans/plain/all.txt) (flux pare-feu) · [`ipv4`](bans/plain/ipv4.txt) / [`ipv6`](bans/plain/ipv6.txt).
 <!-- BANS:END -->
 
 > Ces adresses n'ont pas toutes été signalées à leur hébergeur : pour un blocage strictement « signalé et prouvé », préférez [`lists/`](lists/).

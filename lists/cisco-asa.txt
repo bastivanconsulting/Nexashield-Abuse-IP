@@ -1,4 +1,4 @@
-! NexaShield abuse IP - Cisco ASA - generated 2026-11-26
+! NexaShield abuse IP - Cisco ASA - generated 2026-12-07
 object-group network NEXASHIELD-ABUSE
  network-object host 1.189.41.213
  network-object host 2.27.32.182
@@ -4777,6 +4777,7 @@ object-group network NEXASHIELD-ABUSE
  network-object host 77.239.124.73
  network-object host 77.239.124.74
  network-object host 77.239.124.75
+ network-object host 77.239.124.77
  network-object host 77.239.124.78
  network-object host 77.239.124.80
  network-object host 77.239.124.101
@@ -6292,6 +6293,7 @@ object-group network NEXASHIELD-ABUSE
  network-object host 110.182.224.33
  network-object host 111.10.228.132
  network-object host 111.30.42.43
+ network-object host 111.160.133.62
  network-object host 111.171.125.94
  network-object host 111.227.78.3
  network-object host 112.17.252.56
@@ -7426,7 +7428,6 @@ object-group network NEXASHIELD-ABUSE
  network-object host 165.232.138.248
  network-object host 165.245.219.84
  network-object host 165.245.240.78
- network-object host 166.108.160.144
  network-object host 166.239.184.117
  network-object host 167.71.45.8
  network-object host 167.71.119.122
@@ -7526,6 +7527,7 @@ object-group network NEXASHIELD-ABUSE
  network-object host 170.64.147.115
  network-object host 170.64.154.131
  network-object host 170.64.177.80
+ network-object host 170.82.242.44
  network-object host 170.187.145.103
  network-object host 170.187.145.222
  network-object host 170.187.163.117

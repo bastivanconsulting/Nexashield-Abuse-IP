@@ -1,4 +1,4 @@
-# NexaShield abuse IP - RouterOS - generated 2026-11-26
+# NexaShield abuse IP - RouterOS - generated 2026-12-07
 /ip firewall address-list remove [find list=nexashield-abuse]
 /ip firewall address-list add list=nexashield-abuse address=1.189.41.213 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=2.27.32.182 comment="NexaShield"
@@ -4777,6 +4777,7 @@
 /ip firewall address-list add list=nexashield-abuse address=77.239.124.73 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=77.239.124.74 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=77.239.124.75 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=77.239.124.77 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=77.239.124.78 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=77.239.124.80 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=77.239.124.101 comment="NexaShield"
@@ -6292,6 +6293,7 @@
 /ip firewall address-list add list=nexashield-abuse address=110.182.224.33 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=111.10.228.132 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=111.30.42.43 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=111.160.133.62 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=111.171.125.94 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=111.227.78.3 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=112.17.252.56 comment="NexaShield"
@@ -7426,7 +7428,6 @@
 /ip firewall address-list add list=nexashield-abuse address=165.232.138.248 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=165.245.219.84 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=165.245.240.78 comment="NexaShield"
-/ip firewall address-list add list=nexashield-abuse address=166.108.160.144 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=166.239.184.117 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=167.71.45.8 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=167.71.119.122 comment="NexaShield"
@@ -7526,6 +7527,7 @@
 /ip firewall address-list add list=nexashield-abuse address=170.64.147.115 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=170.64.154.131 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=170.64.177.80 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=170.82.242.44 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=170.187.145.103 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=170.187.145.222 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=170.187.163.117 comment="NexaShield"

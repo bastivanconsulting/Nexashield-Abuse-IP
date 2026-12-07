@@ -1,6 +1,6 @@
 # 🇺🇸 United States
 
-**3630** malicious IP(s) across **115** network(s).
+**3631** malicious IP(s) across **116** network(s).
 
 | ASN | Owner | IPs | Activity |
 |---|---|---:|---|
@@ -77,6 +77,7 @@
 | [AS1643](AS1643_Brockway-Television-Inc/) | Brockway Television Inc. | 1 | Exploitation attempt (CVE / RCE / injection) (4) |
 | [AS16591](AS16591_Google-Fiber-Inc/) | Google Fiber Inc. | 1 | Port scanning (6), Known botnet / C2 infrastructure (5), SSH brute force (4) |
 | [AS16863](AS16863_Home-Telephone-Company-Inc/) | Home Telephone Company, Inc. | 1 | Known botnet / C2 infrastructure (5), Port scanning (4), SSH brute force (3) |
+| [AS198364](AS198364_BANATSYNC-SRL/) | BANATSYNC SRL | 1 | SSH brute force (95) |
 | [AS203861](AS203861_Miteflux-Technologies-Ltd/) | Miteflux Technologies Ltd | 1 | Port scanning (4), Known botnet / C2 infrastructure (4) |
 | [AS208951](AS208951_ITGLOBAL-COM-NL-B-V/) | ITGLOBAL.COM NL B.V. | 1 | Port scanning (19), Known botnet / C2 infrastructure (3) |
 | [AS211273](AS211273_Cloud-Software-FZCO/) | Cloud Software - FZCO | 1 | SSH brute force (19) |

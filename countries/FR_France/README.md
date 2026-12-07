@@ -1,11 +1,11 @@
 # 🇫🇷 France
 
-**408** malicious IP(s) across **28** network(s).
+**407** malicious IP(s) across **27** network(s).
 
 | ASN | Owner | IPs | Activity |
 |---|---|---:|---|
 | [AS213412](AS213412_ONYPHE-SAS/) | ONYPHE SAS | 184 | Port scanning (10234), Known botnet / C2 infrastructure (2294), Exploitation attempt (CVE / RCE / injection) (14), SSH brute force (1) |
-| [AS198364](AS198364_BANATSYNC-SRL/) | BANATSYNC SRL | 80 | Port scanning (5269), SSH brute force (506), Known botnet / C2 infrastructure (401), UDP exploit signature (5) |
+| [AS198364](AS198364_BANATSYNC-SRL/) | BANATSYNC SRL | 80 | Port scanning (5269), SSH brute force (595), Known botnet / C2 infrastructure (401), UDP exploit signature (5) |
 | [AS209334](AS209334_Modat-B-V/) | Modat B.V. | 51 | Port scanning (9855), Known botnet / C2 infrastructure (479), Exploitation attempt (CVE / RCE / injection) (39), Abusive HTTP requests (6), SSH brute force (2) |
 | [AS396982](AS396982_Google-LLC/) | Google LLC | 26 | Abusive HTTP requests (762), Port scanning (586), Known botnet / C2 infrastructure (71), Web injection payload blocked by WAF (40) |
 | [AS16276](AS16276_OVH-SAS/) | OVH SAS | 18 | Port scanning (967), Known botnet / C2 infrastructure (117), Abusive HTTP requests (10), Exploitation attempt (CVE / RCE / injection) (2), Web injection payload blocked by WAF (2) |
@@ -24,7 +24,6 @@
 | [AS215381](AS215381_ROCKHOSTER-PRIVATE-LIMITED/) | ROCKHOSTER PRIVATE LIMITED | 1 | Port scanning (36), Known botnet / C2 infrastructure (3) |
 | [AS29066](AS29066_velia-net-Internetdienste-GmbH/) | velia.net Internetdienste GmbH | 1 | SSH brute force (87) |
 | [AS34534](AS34534_FBW-NETWORKS-SAS/) | FBW NETWORKS SAS | 1 | Port scanning (2), Exploitation attempt (CVE / RCE / injection) (1) |
-| [AS35077](AS35077_Netwo-SAS/) | Netwo SAS | 1 | Port scanning (4870), SSH brute force (8) |
 | [AS39421](AS39421_Sapinet-SAS/) | Sapinet SAS | 1 | Known botnet / C2 infrastructure (8) |
 | [AS40021](AS40021_Contabo-Inc/) | Contabo Inc. | 1 | Port scanning (50), Known botnet / C2 infrastructure (5) |
 | [AS50049](AS50049_RedSwitches-Pty-LTD/) | RedSwitches Pty LTD. | 1 | Abusive HTTP requests (13) |

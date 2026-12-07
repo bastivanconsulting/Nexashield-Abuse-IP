@@ -127841,7 +127841,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-11-24T14:55:13.000Z",
+   "modified": "2026-12-07T22:53:56.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127849,10 +127849,11 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (89), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
-    "scan"
+    "scan",
+    "ssh"
    ],
    "confidence": 80,
    "external_references": [
@@ -128551,6 +128552,32 @@
    "description": "France - AS198364 BANATSYNC SRL - Port scanning (26), SSH brute force (9)",
    "labels": [
     "scan",
+    "ssh"
+   ],
+   "confidence": 80,
+   "external_references": [
+    {
+     "source_name": "NexaShield Abuse IP",
+     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--49964922-00f2-5e1c-be5e-ec320d0b76dd",
+   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
+   "created": "2026-12-07T22:41:50.000Z",
+   "modified": "2026-12-07T22:56:28.000Z",
+   "name": "NexaShield abuse IP 77.239.124.77",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '77.239.124.77']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T22:41:50.000Z",
+   "description": "United States - AS198364 BANATSYNC SRL - SSH brute force (95)",
+   "labels": [
     "ssh"
    ],
    "confidence": 80,
@@ -169419,6 +169446,32 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--118a3e34-5543-500a-86d4-68928779666f",
+   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
+   "created": "2026-12-07T22:34:47.000Z",
+   "modified": "2026-12-07T22:35:23.000Z",
+   "name": "NexaShield abuse IP 111.160.133.62",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '111.160.133.62']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T22:34:47.000Z",
+   "description": "China - AS4837 CHINA UNICOM China169 Backbone - SSH brute force (16)",
+   "labels": [
+    "ssh"
+   ],
+   "confidence": 80,
+   "external_references": [
+    {
+     "source_name": "NexaShield Abuse IP",
+     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--2a5bdabd-3209-521c-927d-5d692a93b38d",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-18T05:12:58.000Z",
@@ -199795,33 +199848,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--591b4bd3-196a-5f8d-95f6-52541f12c1e0",
-   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
-   "created": "2026-11-25T05:21:55.000Z",
-   "modified": "2026-11-26T19:35:07.000Z",
-   "name": "NexaShield abuse IP 166.108.160.144",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '166.108.160.144']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-25T05:21:55.000Z",
-   "description": "France - AS35077 Netwo SAS - Port scanning (4870), SSH brute force (8)",
-   "labels": [
-    "scan",
-    "ssh"
-   ],
-   "confidence": 80,
-   "external_references": [
-    {
-     "source_name": "NexaShield Abuse IP",
-     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
-    }
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--c0bdbf59-fcf7-52bd-9e86-1bdd6beb7780",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-20T04:32:59.000Z",
@@ -202457,6 +202483,32 @@
    "labels": [
     "c2",
     "scan"
+   ],
+   "confidence": 80,
+   "external_references": [
+    {
+     "source_name": "NexaShield Abuse IP",
+     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3be7728f-24fd-530d-b3e7-51dc89135fc5",
+   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
+   "created": "2026-12-07T22:16:40.000Z",
+   "modified": "2026-12-07T22:28:45.000Z",
+   "name": "NexaShield abuse IP 170.82.242.44",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '170.82.242.44']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T22:16:40.000Z",
+   "description": "Brazil - AS28343 UNIFIQUE TELECOMUNICACOES S/A - SSH brute force (23)",
+   "labels": [
+    "ssh"
    ],
    "confidence": 80,
    "external_references": [
