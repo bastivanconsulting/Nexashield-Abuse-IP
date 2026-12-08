@@ -69016,6 +69016,14 @@
   "origin": "lists"
  },
  {
+  "value": "195.178.110.135",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
   "value": "195.178.110.144",
   "scope": "Ip",
   "type": "ban",

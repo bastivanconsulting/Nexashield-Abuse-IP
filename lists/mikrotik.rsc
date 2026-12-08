@@ -8627,6 +8627,7 @@
 /ip firewall address-list add list=nexashield-abuse address=195.178.110.78 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=195.178.110.94 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=195.178.110.134 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=195.178.110.135 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=195.178.110.144 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=195.178.110.145 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=195.178.110.147 comment="NexaShield"

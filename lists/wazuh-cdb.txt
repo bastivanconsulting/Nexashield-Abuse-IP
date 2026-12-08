@@ -8625,6 +8625,7 @@
 195.178.110.78:nexashield
 195.178.110.94:nexashield
 195.178.110.134:nexashield
+195.178.110.135:nexashield
 195.178.110.144:nexashield
 195.178.110.145:nexashield
 195.178.110.147:nexashield

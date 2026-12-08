@@ -1,0 +1,17 @@
+{
+  "ip": "195.178.110.135",
+  "country_code": "BG",
+  "country": "Bulgaria",
+  "asn": 48090,
+  "asn_org": "TECHOFF SRV LIMITED",
+  "categories": {
+    "web": 17,
+    "scan": 1
+  },
+  "events": 18,
+  "first_seen": "2026-12-08T15:56:28Z",
+  "last_seen": "2026-12-08T15:56:28Z",
+  "reported": "not reported (detection evidence)",
+  "confiance": "moyenne",
+  "derniere_activite": "2026-12-08"
+}

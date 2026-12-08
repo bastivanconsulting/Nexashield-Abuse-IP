@@ -15,7 +15,7 @@
 | [🇧🇦 Bosnia and Herzegovina](BA_Bosnia-and-Herzegovina/) | 1 |
 | [🇧🇩 Bangladesh](BD_Bangladesh/) | 9 |
 | [🇧🇪 Belgium](BE_Belgium/) | 464 |
-| [🇧🇬 Bulgaria](BG_Bulgaria/) | 56 |
+| [🇧🇬 Bulgaria](BG_Bulgaria/) | 57 |
 | [🇧🇳 Brunei](BN_Brunei/) | 1 |
 | [🇧🇴 Bolivia](BO_Bolivia/) | 2 |
 | [🇧🇷 Brazil](BR_Brazil/) | 92 |

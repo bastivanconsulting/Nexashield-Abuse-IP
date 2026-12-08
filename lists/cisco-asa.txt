@@ -8627,6 +8627,7 @@ object-group network NEXASHIELD-ABUSE
  network-object host 195.178.110.78
  network-object host 195.178.110.94
  network-object host 195.178.110.134
+ network-object host 195.178.110.135
  network-object host 195.178.110.144
  network-object host 195.178.110.145
  network-object host 195.178.110.147
