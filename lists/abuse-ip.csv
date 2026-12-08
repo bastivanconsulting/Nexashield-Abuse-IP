@@ -1890,7 +1890,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 77.239.124.13,FR,France,198364,BANATSYNC SRL,c2:4;scan:21,26,2026-11-23T14:45:13Z,2026-11-24T14:44:36Z,not reported (permanent ban),haute,2026-11-24
 77.239.124.31,FR,France,198364,BANATSYNC SRL,c2:3;scan:3,6,2026-11-12T20:56:05Z,2026-11-23T02:54:50Z,not reported (permanent ban),haute,2026-11-23
 77.239.124.32,FR,France,198364,BANATSYNC SRL,c2:2;scan:2;ssh:2,8,2026-11-22T19:46:42Z,2026-11-25T03:30:37Z,not reported (permanent ban),haute,2026-11-25
-77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:454,462,2026-11-12T05:18:28Z,2026-12-08T03:32:58Z,not reported (permanent ban),haute,2026-12-08
+77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:534,542,2026-11-12T05:18:28Z,2026-12-08T04:26:38Z,not reported (permanent ban),haute,2026-12-08
 77.239.124.34,FR,France,198364,BANATSYNC SRL,scan:2;ssh:46,48,2026-11-09T21:02:42Z,2026-11-26T06:29:40Z,2026-11-11T17:05:53Z,haute,2026-11-26
 77.239.124.35,FR,France,198364,BANATSYNC SRL,c2:3;scan:4,7,2026-11-12T08:36:20Z,2026-11-22T20:28:57Z,not reported (permanent ban),haute,2026-11-22
 77.239.124.36,FR,France,198364,BANATSYNC SRL,ssh:26,26,2026-11-10T11:41:31Z,2026-11-10T12:15:09Z,2026-11-11T17:05:53Z,moyenne,2026-11-10
@@ -5372,7 +5372,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 124.243.171.6,SG,Singapore,136907,HUAWEI INTERNATIONAL PTE. LTD.,c2:1;ssh:6,8,2026-11-26T18:25:46Z,2026-11-26T18:27:06Z,not reported (permanent ban),haute,2026-11-26
 101.47.20.56,SG,Singapore,150436,Byteplus Pte. Ltd.,scan:7;ssh:34,41,2026-11-25T15:11:25Z,2026-11-26T02:31:46Z,2026-11-26T04:28:03Z,haute,2026-11-26
 144.79.70.100,SG,Singapore,154402,"Shenzhen FredCloud Computing Technology Co., Ltd.",scan:57,59,2026-11-11T12:21:13Z,2026-11-24T05:45:41Z,not reported (permanent ban),haute,2026-11-24
-35.187.231.181,SG,Singapore,396982,Google LLC,scan:2;ssh:11,13,2026-11-13T03:50:46Z,2026-11-21T17:52:21Z,2026-11-21T18:28:05Z,haute,2026-11-21
+35.187.231.181,SG,Singapore,396982,Google LLC,scan:2;ssh:30,32,2026-11-13T03:50:46Z,2026-12-08T04:29:20Z,2026-11-21T18:28:05Z,haute,2026-12-08
 35.187.255.130,SG,Singapore,396982,Google LLC,waf:22;web:198,220,2026-11-17T20:51:38Z,2026-11-17T20:52:36Z,2026-11-17T22:25:26Z,moyenne,2026-11-17
 31.57.37.64,SI,Slovenia,197769,VPS Dedicated LLC,c2:8;scan:134,158,2026-11-11T14:41:39Z,2026-11-22T16:33:36Z,not reported (permanent ban),haute,2026-11-22
 31.57.37.91,SI,Slovenia,197769,VPS Dedicated LLC,c2:3;scan:11,17,2026-11-21T01:27:48Z,2026-11-24T05:31:05Z,not reported (permanent ban),haute,2026-11-24

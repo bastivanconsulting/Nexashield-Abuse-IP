@@ -42237,7 +42237,7 @@
    "id": "indicator--7e4f1551-fd3d-51c8-91dc-66bd6f7463dc",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-13T03:50:46.000Z",
-   "modified": "2026-11-21T17:52:21.000Z",
+   "modified": "2026-12-08T04:29:20.000Z",
    "name": "NexaShield abuse IP 35.187.231.181",
    "indicator_types": [
     "malicious-activity"
@@ -42245,7 +42245,7 @@
    "pattern": "[ipv4-addr:value = '35.187.231.181']",
    "pattern_type": "stix",
    "valid_from": "2026-11-13T03:50:46.000Z",
-   "description": "Singapore - AS396982 Google LLC - SSH brute force (11), Port scanning (2)",
+   "description": "Singapore - AS396982 Google LLC - SSH brute force (30), Port scanning (2)",
    "labels": [
     "scan",
     "ssh"
@@ -127842,7 +127842,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-12-08T03:32:58.000Z",
+   "modified": "2026-12-08T04:26:38.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127850,7 +127850,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (454), Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (534), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
     "scan",
