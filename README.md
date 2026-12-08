@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9148 IP, 99 pays, 774 réseaux, 588386 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9148 IP, 99 pays, 774 réseaux, 588432 événements">
 </picture>
 
 > [!TIP]
@@ -154,11 +154,11 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Au cours de la période observée, 9148 adresses IP réparties sur 99 pays et 774 réseaux ASN ont généré 588386 événements, avec une dernière activité enregistrée le 2026-12-07. Les principales origines géographiques sont les États-Unis (3631), le Royaume-Uni (1041) et les Pays-Bas (745). Les natures d'événements les plus représentées sont le balayage de ports (8449) et l'infrastructure botnet / C2 connue (6903).
+Sur la période observée jusqu'au 2026-12-08, le dépôt recense 588432 événements générés par 9148 adresses réparties sur 99 pays et 774 réseaux ASN. Les activités dominantes concernent le balayage de ports avec 8449 adresses et l'infrastructure botnet ou C2 connue avec 6903 adresses. Les principaux pays d'origine incluent les États-Unis avec 3631 adresses, le Royaume-Uni avec 1041 et les Pays-Bas avec 745.
 
-- Répartition géographique : États-Unis (3631), Royaume-Uni (1041), Pays-Bas (745), Allemagne (664), Belgique (464), France (407)
-- Principaux réseaux ASN : AS8075 Microsoft Corporation (1219), AS25369 Hydra Communications Ltd (1017), AS45102 Alibaba US Technology Co., Ltd. (686), AS396982 Google LLC (495)
-- Natures d'événements : Balayage de ports (8449), Infrastructure botnet / C2 connue (6903), Force brute SSH (707), Requêtes HTTP abusives (592), Exploitation (CVE, RCE,
+- Les réseaux les plus représentés sont AS8075 (Microsoft Corporation) avec 1219 adresses, AS25369 (Hydra Communications Ltd) avec 1017 et AS45102 (Alibaba US Technology Co., Ltd.) avec 686.
+- Parmi les autres natures observées figurent la force brute SSH (707), les requêtes HTTP abusives (592) et l'exploitation (CVE, RCE, injection) avec 514 adresses.
+- On relève également 213 charges d'injection bloquées par le WAF, 82 réseaux listés Spamhaus DROP, 2 signatures d'exploit UDP et 1 force brute SMTP/IMAP.
 
 <sub>Synthèse générée automatiquement le 2026-12-08 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 
