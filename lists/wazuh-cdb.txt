@@ -6362,6 +6362,7 @@
 117.233.136.200:nexashield
 117.238.125.133:nexashield
 117.242.191.241:nexashield
+117.247.23.131:nexashield
 117.247.239.202:nexashield
 118.26.36.18:nexashield
 118.26.39.231:nexashield

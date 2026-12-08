@@ -6364,6 +6364,7 @@ object-group network NEXASHIELD-ABUSE
  network-object host 117.233.136.200
  network-object host 117.238.125.133
  network-object host 117.242.191.241
+ network-object host 117.247.23.131
  network-object host 117.247.239.202
  network-object host 118.26.36.18
  network-object host 118.26.39.231

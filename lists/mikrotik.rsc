@@ -6364,6 +6364,7 @@
 /ip firewall address-list add list=nexashield-abuse address=117.233.136.200 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=117.238.125.133 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=117.242.191.241 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=117.247.23.131 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=117.247.239.202 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=118.26.36.18 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=118.26.39.231 comment="NexaShield"

@@ -95,8 +95,8 @@ high = lines("blocklist-haute-confiance.txt")
 for name, lst in list(rec.items()) + [("haute-confiance", high)]:
     if len(set(lst)) != len(lst) or not set(lst) <= R:
         err(f"{name} : doublon ou adresse absente de plain/all.txt")
-if not set(rec["7j"]) <= set(rec["30j"]) <= set(rec["90j"]) or not set(high) <= set(rec["90j"]):
-    err("listes de récence ou haute confiance non imbriquées (7j ⊂ 30j ⊂ 90j, haute confiance ⊂ 90j)")
+if not set(rec["7j"]) <= set(rec["30j"]) <= set(rec["90j"]) or not set(high) <= set(rec["30j"]):
+    err("listes de récence ou haute confiance non imbriquées (7j ⊂ 30j ⊂ 90j, haute confiance ⊂ 30j)")
 js = json.loads((L / "abuse-ip.json").read_text())
 if {d["ip"] for d in js if d.get("confiance") == "haute"} != set(high) or any(d.get("confiance") not in ("haute", "moyenne") for d in js):
     err("abuse-ip.json : champ confiance absent ou incohérent avec blocklist-haute-confiance.txt")

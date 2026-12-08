@@ -68,7 +68,7 @@ Chaque adresse porte, dans `abuse-ip.json` et `abuse-ip.csv` :
 
 - `derniere_activite` : date (UTC) de la dernière alerte observée ;
 - `confiance` :
-  - **haute** si sa dernière activité date de 90 jours au plus **et** qu'elle a soit une nature grave (`c2` ou `exploit`), soit des preuves répétées (au moins 10 événements répartis sur au moins deux jours différents) ;
+  - **haute** si les trois conditions sont réunies : dernière activité de 30 jours au plus ; preuves étalées sur au moins 3 jours (entre la première et la dernière alerte) ; et soit une preuve applicative (`exploit`, `ssh`, `web`, `waf` ou `mail`), soit au moins 100 événements. Un balayage de ports (`scan`), une correspondance avec une liste C2 (`c2`) ou un réseau Spamhaus ne suffisent pas seuls ;
   - **moyenne** dans tous les autres cas.
 
 | Liste | Contenu | Usage conseillé |
@@ -78,7 +78,7 @@ Chaque adresse porte, dans `abuse-ip.json` et `abuse-ip.csv` :
 | [`lists/recent/30j.txt`](../lists/recent/30j.txt), [`90j.txt`](../lists/recent/90j.txt) | dernière activité sur 30 ou 90 jours | blocage large |
 | [`lists/plain/all.txt`](../lists/plain/all.txt) et formats dérivés | toutes les adresses | journalisation, SIEM, chasse |
 
-Les sous-listes sont toujours incluses dans la liste complète, et la liste haute confiance dans la liste 90 jours. Le contrôle qualité du dépôt (`tools/ci/validate_lists.py`) le vérifie à chaque publication.
+Les sous-listes sont toujours incluses dans la liste complète, et la liste haute confiance dans la liste 30 jours. Le contrôle qualité du dépôt (`tools/ci/validate_lists.py`) le vérifie à chaque publication.
 
 ## 6. Durée de vie d'une adresse
 

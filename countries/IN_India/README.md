@@ -1,10 +1,10 @@
 # 🇮🇳 India
 
-**101** malicious IP(s) across **39** network(s).
+**102** malicious IP(s) across **39** network(s).
 
 | ASN | Owner | IPs | Activity |
 |---|---|---:|---|
-| [AS9829](AS9829_Bharat-Sanchar-Nigam-Ltd/) | Bharat Sanchar Nigam Ltd | 19 | Port scanning (59), SSH brute force (44), Known botnet / C2 infrastructure (33), Exploitation attempt (CVE / RCE / injection) (32), Abusive HTTP requests (11) |
+| [AS9829](AS9829_Bharat-Sanchar-Nigam-Ltd/) | Bharat Sanchar Nigam Ltd | 20 | SSH brute force (88), Port scanning (59), Known botnet / C2 infrastructure (33), Exploitation attempt (CVE / RCE / injection) (32), Abusive HTTP requests (11) |
 | [AS9498](AS9498_Bharti-Airtel-Limited/) | Bharti Airtel Limited | 14 | Known botnet / C2 infrastructure (69), SSH brute force (67), Port scanning (54) |
 | [AS24560](AS24560_Bharti-Airtel-Limited/) | Bharti Airtel Limited | 10 | SSH brute force (41), Port scanning (38), Known botnet / C2 infrastructure (32) |
 | [AS135377](AS135377_UCLOUD-INFORMATION-TECHNOLOGY-HK-LIMITED/) | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | 7 | Port scanning (123), Known botnet / C2 infrastructure (32) |

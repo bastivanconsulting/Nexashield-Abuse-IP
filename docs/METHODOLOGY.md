@@ -68,7 +68,7 @@ Each address carries, in `abuse-ip.json` and `abuse-ip.csv`:
 
 - `derniere_activite`: date (UTC) of the last observed alert;
 - `confiance` (confidence):
-  - **haute** (high) if its last activity is at most 90 days old **and** it has either a severe type (`c2` or `exploit`) or repeated evidence (at least 10 events spread over at least two different days);
+  - **haute** (high) if all three hold: last activity at most 30 days old; evidence spread over at least 3 days (between first and last alert); and either application-level evidence (`exploit`, `ssh`, `web`, `waf` or `mail`) or at least 100 events. A port scan (`scan`), a C2 list match (`c2`) or a Spamhaus network is not enough on its own;
   - **moyenne** (medium) otherwise.
 
 | List | Content | Recommended use |
@@ -78,7 +78,7 @@ Each address carries, in `abuse-ip.json` and `abuse-ip.csv`:
 | [`lists/recent/30j.txt`](../lists/recent/30j.txt), [`90j.txt`](../lists/recent/90j.txt) | last activity within 30 or 90 days | broad blocking |
 | [`lists/plain/all.txt`](../lists/plain/all.txt) and derived formats | every address | logging, SIEM, hunting |
 
-The sub lists are always included in the full list, and the high confidence list in the 90 day list. The repository quality check (`tools/ci/validate_lists.py`) verifies this at every publication.
+The sub lists are always included in the full list, and the high confidence list in the 30 day list. The repository quality check (`tools/ci/validate_lists.py`) verifies this at every publication.
 
 ## 6. Lifetime of an address
 

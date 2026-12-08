@@ -12,7 +12,7 @@
 | First seen (UTC) | 2026-11-23T00:32:22Z |
 | Last seen (UTC) | 2026-11-23T00:32:23Z |
 | Reported to network owner (UTC) | 2026-11-23T02:27:06Z |
-| Confidence | haute |
+| Confidence | moyenne |
 
 The abuse contact of the network owner was notified with redacted evidence.
 

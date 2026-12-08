@@ -12,7 +12,7 @@
 | First seen (UTC) | 2026-11-11T12:03:19Z |
 | Last seen (UTC) | 2026-11-25T02:23:05Z |
 | Reported to network owner (UTC) | not reported (permanent ban) |
-| Confidence | haute |
+| Confidence | moyenne |
 
 This address was **not** reported to the network owner: it is listed on detection evidence only (see the methodology).
 
