@@ -56,7 +56,7 @@
 | [🇰🇿 Kazakhstan](KZ_Kazakhstan/) | 14 |
 | [🇱🇧 Lebanon](LB_Lebanon/) | 1 |
 | [🇱🇰 Sri Lanka](LK_Sri-Lanka/) | 2 |
-| [🇱🇹 Lithuania](LT_Lithuania/) | 20 |
+| [🇱🇹 Lithuania](LT_Lithuania/) | 21 |
 | [🇱🇺 Luxembourg](LU_Luxembourg/) | 5 |
 | [🇱🇻 Latvia](LV_Latvia/) | 1 |
 | [🇱🇾 Libya](LY_Libya/) | 2 |

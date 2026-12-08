@@ -7812,6 +7812,7 @@
 179.184.218.49:nexashield
 179.185.18.67:nexashield
 179.185.227.77:nexashield
+179.198.213.46:nexashield
 179.254.92.3:nexashield
 180.76.52.146:nexashield
 180.76.183.185:nexashield

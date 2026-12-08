@@ -7814,6 +7814,7 @@
 /ip firewall address-list add list=nexashield-abuse address=179.184.218.49 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=179.185.18.67 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=179.185.227.77 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=179.198.213.46 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=179.254.92.3 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=180.76.52.146 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=180.76.183.185 comment="NexaShield"

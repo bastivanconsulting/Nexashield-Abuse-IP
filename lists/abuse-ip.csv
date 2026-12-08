@@ -1890,7 +1890,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 77.239.124.13,FR,France,198364,BANATSYNC SRL,c2:4;scan:21,26,2026-11-23T14:45:13Z,2026-11-24T14:44:36Z,not reported (permanent ban),haute,2026-11-24
 77.239.124.31,FR,France,198364,BANATSYNC SRL,c2:3;scan:3,6,2026-11-12T20:56:05Z,2026-11-23T02:54:50Z,not reported (permanent ban),haute,2026-11-23
 77.239.124.32,FR,France,198364,BANATSYNC SRL,c2:2;scan:2;ssh:2,8,2026-11-22T19:46:42Z,2026-11-25T03:30:37Z,not reported (permanent ban),haute,2026-11-25
-77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:226,234,2026-11-12T05:18:28Z,2026-12-08T00:30:54Z,not reported (permanent ban),haute,2026-12-08
+77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:316,324,2026-11-12T05:18:28Z,2026-12-08T01:35:35Z,not reported (permanent ban),haute,2026-12-08
 77.239.124.34,FR,France,198364,BANATSYNC SRL,scan:2;ssh:46,48,2026-11-09T21:02:42Z,2026-11-26T06:29:40Z,2026-11-11T17:05:53Z,haute,2026-11-26
 77.239.124.35,FR,France,198364,BANATSYNC SRL,c2:3;scan:4,7,2026-11-12T08:36:20Z,2026-11-22T20:28:57Z,not reported (permanent ban),haute,2026-11-22
 77.239.124.36,FR,France,198364,BANATSYNC SRL,ssh:26,26,2026-11-10T11:41:31Z,2026-11-10T12:15:09Z,2026-11-11T17:05:53Z,moyenne,2026-11-10
@@ -3982,6 +3982,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 112.135.182.94,LK,Sri Lanka,9329,Sri Lanka Telecom Ltd,scan:10;ssh:7,17,2026-11-18T05:50:50Z,2026-11-18T07:16:49Z,2026-11-18T08:26:24Z,moyenne,2026-11-18
 124.43.4.17,LK,Sri Lanka,9329,Sri Lanka Telecom Ltd,ssh:28,28,2026-11-26T15:16:50Z,2026-11-26T15:57:41Z,2026-11-26T16:28:42Z,moyenne,2026-11-26
 213.101.138.172,LT,Lithuania,1257,Tele2 Sverige AB,c2:4;scan:1;ssh:6,13,2026-11-18T01:01:02Z,2026-11-23T01:34:59Z,not reported (permanent ban),haute,2026-11-23
+179.198.213.46,LT,Lithuania,47583,Hostinger International Limited,ssh:12,12,2026-12-08T01:30:48Z,2026-12-08T01:31:19Z,not reported (detection evidence),moyenne,2026-12-08
 194.165.16.123,LT,Lithuania,48721,Flyservers S.A.,c2:4;scan:4,9,2026-11-14T15:04:03Z,2026-11-19T17:01:30Z,not reported (permanent ban),haute,2026-11-19
 91.224.92.45,LT,Lithuania,209605,UAB Host Baltic,spamhaus:1258,1258,2026-11-11T10:23:09Z,2026-11-26T18:05:44Z,2026-11-11T16:35:12Z,haute,2026-11-26
 91.224.92.52,LT,Lithuania,209605,UAB Host Baltic,scan:1106,1221,2026-11-11T20:58:50Z,2026-11-26T18:14:21Z,not reported (permanent ban),haute,2026-11-26

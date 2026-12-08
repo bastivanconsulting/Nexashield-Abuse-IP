@@ -32034,11 +32034,11 @@
   "categories": {
    "scan": 4,
    "c2": 4,
-   "ssh": 226
+   "ssh": 316
   },
-  "events": 234,
+  "events": 324,
   "first_seen": "2026-11-12T05:18:28Z",
-  "last_seen": "2026-12-08T00:30:54Z",
+  "last_seen": "2026-12-08T01:35:35Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
   "derniere_activite": "2026-12-08"
@@ -67173,6 +67173,22 @@
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
   "derniere_activite": "2026-11-23"
+ },
+ {
+  "ip": "179.198.213.46",
+  "country_code": "LT",
+  "country": "Lithuania",
+  "asn": 47583,
+  "asn_org": "Hostinger International Limited",
+  "categories": {
+   "ssh": 12
+  },
+  "events": 12,
+  "first_seen": "2026-12-08T01:30:48Z",
+  "last_seen": "2026-12-08T01:31:19Z",
+  "reported": "not reported (detection evidence)",
+  "confiance": "moyenne",
+  "derniere_activite": "2026-12-08"
  },
  {
   "ip": "194.165.16.123",
