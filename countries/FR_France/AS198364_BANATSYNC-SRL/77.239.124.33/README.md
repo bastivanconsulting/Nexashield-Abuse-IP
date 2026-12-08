@@ -7,10 +7,10 @@
 | IP | `77.239.124.33` |
 | Country | France (FR) |
 | ASN | AS198364 · BANATSYNC SRL |
-| Activity | SSH brute force (1969), Port scanning (4), Known botnet / C2 infrastructure (4) |
-| Events | 1977 |
+| Activity | SSH brute force (2074), Port scanning (4), Known botnet / C2 infrastructure (4) |
+| Events | 2082 |
 | First seen (UTC) | 2026-11-12T05:18:28Z |
-| Last seen (UTC) | 2026-12-08T20:31:30Z |
+| Last seen (UTC) | 2026-12-08T21:36:23Z |
 | Reported to network owner (UTC) | not reported (permanent ban) |
 | Confidence | haute |
 

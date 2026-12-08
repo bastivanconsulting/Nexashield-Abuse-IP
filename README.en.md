@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-en-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9159 IPs, 99 countries, 778 networks, 590588 events">
+  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9159 IPs, 99 countries, 778 networks, 590693 events">
 </picture>
 
 > [!TIP]
