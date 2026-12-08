@@ -73160,6 +73160,14 @@
   "origin": "lists"
  },
  {
+  "value": "223.123.72.203",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
   "value": "223.123.73.18",
   "scope": "Ip",
   "type": "ban",

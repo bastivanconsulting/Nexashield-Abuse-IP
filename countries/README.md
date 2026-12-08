@@ -75,7 +75,7 @@
 | [🇳🇿 New Zealand](NZ_New-Zealand/) | 1 |
 | [🇵🇪 Peru](PE_Peru/) | 1 |
 | [🇵🇭 Philippines](PH_Philippines/) | 14 |
-| [🇵🇰 Pakistan](PK_Pakistan/) | 29 |
+| [🇵🇰 Pakistan](PK_Pakistan/) | 30 |
 | [🇵🇱 Poland](PL_Poland/) | 24 |
 | [🇵🇷 Puerto Rico](PR_Puerto-Rico/) | 2 |
 | [🇵🇹 Portugal](PT_Portugal/) | 3 |

@@ -9145,6 +9145,7 @@
 /ip firewall address-list add list=nexashield-abuse address=223.75.156.89 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=223.83.183.254 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=223.123.34.161 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=223.123.72.203 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=223.123.73.18 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=223.197.153.135 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=223.223.194.187 comment="NexaShield"

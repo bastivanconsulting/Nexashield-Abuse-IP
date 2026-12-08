@@ -1,5 +1,6 @@
-Le dépôt recense 9157 adresses IP réparties sur 99 pays et 777 réseaux ASN, pour un total de 589963 événements observés jusqu'au 2026-12-08. Les États-Unis (3634), le Royaume-Uni (1041) et les Pays-Bas (745) concentrent le plus grand nombre d'IP. Les natures d'événements les plus fréquentes sont le balayage de ports (8451) et l'infrastructure botnet / C2 connue (6903).
+Jusqu'au 2026-12-08, le dépôt recense 590032 événements associés à 9158 adresses IP réparties sur 99 pays et 777 réseaux ASN. Les natures d'événements les plus représentées sont le balayage de ports et les infrastructures botnet ou C2 connues, suivies de tentatives de force brute et d'exploitation. Géographiquement, les volumes les plus élevés proviennent des États-Unis, du Royaume-Uni et des Pays-Bas.
 
-- Les principaux réseaux concernés incluent Microsoft Corporation (1219), Hydra Communications Ltd (1017) et Alibaba US Technology Co., Ltd. (686).
-- La France apparaît avec 407 IP, suivie de la Chine (262) et de Hong Kong (245).
-- Parmi les autres natures observées figurent la force brute SSH (713), les requêtes HTTP abusives (595) et l'exploitation (CVE, RCE, injection) (514).
+- Balayage de ports : 8451 adresses IP
+- Infrastructure botnet / C2 connue : 6903 adresses IP
+- Force brute SSH : 713 adresses IP
+- Exploitation (CVE, RCE, injection) : 514 adresses IP

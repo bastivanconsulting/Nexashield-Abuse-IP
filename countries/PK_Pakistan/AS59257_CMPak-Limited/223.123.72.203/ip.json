@@ -1,0 +1,16 @@
+{
+  "ip": "223.123.72.203",
+  "country_code": "PK",
+  "country": "Pakistan",
+  "asn": 59257,
+  "asn_org": "CMPak Limited",
+  "categories": {
+    "web": 1
+  },
+  "events": 1,
+  "first_seen": "2026-12-08T14:46:15Z",
+  "last_seen": "2026-12-08T14:46:15Z",
+  "reported": "not reported (detection evidence)",
+  "confiance": "moyenne",
+  "derniere_activite": "2026-12-08"
+}

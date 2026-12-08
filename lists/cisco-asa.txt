@@ -9145,6 +9145,7 @@ object-group network NEXASHIELD-ABUSE
  network-object host 223.75.156.89
  network-object host 223.83.183.254
  network-object host 223.123.34.161
+ network-object host 223.123.72.203
  network-object host 223.123.73.18
  network-object host 223.197.153.135
  network-object host 223.223.194.187

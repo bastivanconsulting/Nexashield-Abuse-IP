@@ -127895,7 +127895,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-12-08T14:33:10.000Z",
+   "modified": "2026-12-08T15:27:33.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127903,7 +127903,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (1435), Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (1503), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
     "scan",
@@ -246083,6 +246083,32 @@
    "description": "Pakistan - AS138423 CMPak Limited - Exploitation attempt (CVE / RCE / injection) (1)",
    "labels": [
     "exploit"
+   ],
+   "confidence": 80,
+   "external_references": [
+    {
+     "source_name": "NexaShield Abuse IP",
+     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--80a2561b-20b5-5386-a230-ee698c49b283",
+   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
+   "created": "2026-12-08T14:46:15.000Z",
+   "modified": "2026-12-08T14:46:15.000Z",
+   "name": "NexaShield abuse IP 223.123.72.203",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '223.123.72.203']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-08T14:46:15.000Z",
+   "description": "Pakistan - AS59257 CMPak Limited - Abusive HTTP requests (1)",
+   "labels": [
+    "web"
    ],
    "confidence": 80,
    "external_references": [
