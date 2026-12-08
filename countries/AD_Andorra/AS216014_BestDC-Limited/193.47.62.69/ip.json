@@ -5,14 +5,14 @@
   "asn": 216014,
   "asn_org": "BestDC Limited",
   "categories": {
-    "ssh": 175,
+    "ssh": 247,
     "scan": 60,
     "c2": 19
   },
-  "events": 314,
+  "events": 386,
   "first_seen": "2026-11-09T19:21:57Z",
-  "last_seen": "2026-11-25T19:24:56Z",
+  "last_seen": "2026-12-08T17:29:30Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
-  "derniere_activite": "2026-11-25"
+  "derniere_activite": "2026-12-08"
 }

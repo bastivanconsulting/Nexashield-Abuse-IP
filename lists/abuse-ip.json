@@ -1409,16 +1409,16 @@
   "asn": 216014,
   "asn_org": "BestDC Limited",
   "categories": {
-   "ssh": 175,
+   "ssh": 247,
    "scan": 60,
    "c2": 19
   },
-  "events": 314,
+  "events": 386,
   "first_seen": "2026-11-09T19:21:57Z",
-  "last_seen": "2026-11-25T19:24:56Z",
+  "last_seen": "2026-12-08T17:29:30Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
-  "derniere_activite": "2026-11-25"
+  "derniere_activite": "2026-12-08"
  },
  {
   "ip": "193.47.62.82",
@@ -32067,11 +32067,11 @@
   "categories": {
    "scan": 4,
    "c2": 4,
-   "ssh": 1591
+   "ssh": 1677
   },
-  "events": 1599,
+  "events": 1685,
   "first_seen": "2026-11-12T05:18:28Z",
-  "last_seen": "2026-12-08T16:32:59Z",
+  "last_seen": "2026-12-08T17:26:54Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
   "derniere_activite": "2026-12-08"

@@ -7,10 +7,10 @@
 | IP | `193.47.62.69` |
 | Country | Andorra (AD) |
 | ASN | AS216014 · BestDC Limited |
-| Activity | SSH brute force (175), Port scanning (60), Known botnet / C2 infrastructure (19) |
-| Events | 314 |
+| Activity | SSH brute force (247), Port scanning (60), Known botnet / C2 infrastructure (19) |
+| Events | 386 |
 | First seen (UTC) | 2026-11-09T19:21:57Z |
-| Last seen (UTC) | 2026-11-25T19:24:56Z |
+| Last seen (UTC) | 2026-12-08T17:29:30Z |
 | Reported to network owner (UTC) | not reported (permanent ban) |
 | Confidence | haute |
 
