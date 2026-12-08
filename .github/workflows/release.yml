@@ -1,0 +1,73 @@
+name: Release quotidienne
+
+# Le publieur NexaShield pousse chaque jour une étiquette datée liste-AAAA-MM-JJ ; ce workflow en fait une release :
+# notes (IP ajoutées et retirées depuis la release précédente, totaux), listes principales et SHA256SUMS en pièces jointes.
+on:
+  push:
+    tags: ["liste-*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Étiquette existante (liste-AAAA-MM-JJ)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          ref: ${{ inputs.tag || github.ref }}
+
+      - name: Contrôle des listes
+        run: python3 -I tools/ci/validate_lists.py .
+
+      - name: Notes et pièces jointes
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^liste-[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "étiquette invalide : $TAG"; exit 1; }
+          PREV=$(git tag -l 'liste-*' --sort=-refname | awk -v t="$TAG" '$0 < t' | head -1)
+          sort lists/plain/all.txt > /tmp/now
+          if [ -n "$PREV" ]; then git show "$PREV:lists/plain/all.txt" | sort > /tmp/prev; else : > /tmp/prev; fi
+          comm -13 /tmp/prev /tmp/now > /tmp/added; comm -23 /tmp/prev /tmp/now > /tmp/removed
+          c() { grep -c . "$1" || true; }
+          show() { head -100 "$1" | sed 's/^/- `/; s/$/`/'; n=$(c "$1"); [ "$n" -le 100 ] || echo "- … et $((n - 100)) autres (voir le fichier joint)"; }
+          {
+            echo "Liste NexaShield Abuse IP du ${TAG#liste-} (UTC)."
+            echo
+            echo "| Liste | IP |"
+            echo "|---|---:|"
+            echo "| Complète (\`plain/all.txt\`) | $(c lists/plain/all.txt) |"
+            echo "| Haute confiance (blocage automatique) | $(c lists/blocklist-haute-confiance.txt) |"
+            for n in 7j 30j 90j; do echo "| Actives sur $n | $(c lists/recent/$n.txt) |"; done
+            echo
+            if [ -n "$PREV" ]; then echo "Depuis \`$PREV\` : **$(c /tmp/added)** IP ajoutées, **$(c /tmp/removed)** retirées."; else echo "Première release datée : pas de comparaison."; fi
+            if [ -n "$PREV" ] && [ -s /tmp/added ]; then echo; echo "<details><summary>IP ajoutées</summary>"; echo; show /tmp/added; echo; echo "</details>"; fi
+            if [ -n "$PREV" ] && [ -s /tmp/removed ]; then echo; echo "<details><summary>IP retirées</summary>"; echo; show /tmp/removed; echo; echo "</details>"; fi
+            echo
+            echo "Vérification : \`sha256sum -c SHA256SUMS\` dans le dossier des fichiers téléchargés. Méthodologie : [docs/METHODOLOGIE.md](https://github.com/${GITHUB_REPOSITORY}/blob/$TAG/docs/METHODOLOGIE.md)."
+          } > /tmp/notes.md
+          mkdir dist
+          cp lists/blocklist.txt lists/blocklist-ipv4.txt lists/blocklist-ipv6.txt lists/blocklist-haute-confiance.txt \
+             lists/abuse-ip.csv lists/abuse-ip.json lists/stix2-bundle.json dist/
+          cp lists/plain/all.txt dist/plain-all.txt
+          for n in 7j 30j 90j; do cp lists/recent/$n.txt dist/recent-$n.txt; done
+          if [ -n "$PREV" ]; then cp /tmp/added dist/ajoutees.txt; cp /tmp/removed dist/retirees.txt; fi
+          (cd dist && sha256sum * > SHA256SUMS)
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/* --clobber && gh release edit "$TAG" --notes-file /tmp/notes.md
+          else
+            gh release create "$TAG" dist/* --title "Liste du ${TAG#liste-}" --notes-file /tmp/notes.md --verify-tag
+          fi

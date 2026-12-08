@@ -1,4 +1,4 @@
-# NexaShield abuse IP - Cilium >= 1.15 - generated 2026-12-07
+# NexaShield abuse IP - Cilium avec CiliumClusterwideNetworkPolicy - generated 2026-12-08
 # Règles de refus seules : enableDefaultDeny=false garantit qu'aucun autre flux n'est bloqué.
 apiVersion: cilium.io/v2
 kind: CiliumClusterwideNetworkPolicy

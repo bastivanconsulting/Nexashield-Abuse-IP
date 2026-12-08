@@ -8,11 +8,12 @@
 
 <p align="center"><b>We built it to protect our infrastructure.<br>We share it for free to protect yours.</b></p>
 
-<p align="center">Every address on this list really attacked a server we protect.<br>Our SOC detected it, proved it and reported it to its network owner. Block it before it hits you.</p>
+<p align="center">Every address on this list was seen attacking a server we protect, under <a href="docs/METHODOLOGY.md">published</a> evidence thresholds.<br>Block it before it hits you.</p>
 
 <p align="center">
   [<a href="docs/INTEGRATION.md">Integration guide</a>]
   [<a href="lists/plain/all.txt">Raw list</a>]
+  [<a href="docs/METHODOLOGY.md">Methodology</a>]
   [<a href="analysis/latest.md">AI analysis (FR)</a>]
   [<a href="https://bastivan.com">Bastivan Consulting</a>]
   [<a href="README.md">Français</a>]
@@ -21,7 +22,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/malicious%20IPs-9148-dc2626?style=flat&labelColor=080f12" alt="IPs">
   <img src="https://img.shields.io/badge/countries-99-2563eb?style=flat&labelColor=080f12" alt="Countries">
-  <img src="https://img.shields.io/badge/updated-2026--12--07-1fa669?style=flat&labelColor=080f12" alt="Updated">
+  <img src="https://img.shields.io/badge/updated-2026--12--08-1fa669?style=flat&labelColor=080f12" alt="Updated">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/stargazers"><img src="https://img.shields.io/github/stars/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=eab308&logo=github" alt="Stars"></a>
   <img src="https://img.shields.io/github/last-commit/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=64748b" alt="Last commit">
@@ -46,27 +47,40 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-en-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9148 IPs, 99 countries, 774 networks, 588325 events">
+  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9148 IPs, 99 countries, 774 networks, 588386 events">
 </picture>
 
 > [!TIP]
 > **One URL for all your firewalls**, refreshed automatically:
 > `https://raw.githubusercontent.com/bastivanconsulting/Nexashield-Abuse-IP/main/lists/plain/all.txt`
 
+**Last update of the data: 2026-12-08 (UTC).** Publication checked every hour, a [dated release](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/releases) every day with SHA256 checksums.
+
+### 🎯 Which list should I use?
+
+| Use | List | IPs |
+|---|---|---:|
+| **Automatic blocking** (production firewall, lowest false positive risk) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) (high confidence) | 8226 |
+| Block attackers active this week | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 6 |
+| Broad blocking, recent activity | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9148 · 9148 |
+| Logging, hunting, SIEM, full history | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9148 |
+
+Verify a download: `sha256sum -c --ignore-missing SHA256SUMS` in a folder holding [`lists/SHA256SUMS`](lists/SHA256SUMS). Where addresses come from, evidence thresholds, exclusions and lifetime: **[methodology](docs/METHODOLOGY.md)**.
+
 ## 💡 Why we publish it
 
 NexaShield protects **our own infrastructure** first. Every hour it sees bots guessing passwords, probing for known vulnerabilities or slipping malicious code into web forms. The same addresses hit you too, often without anyone noticing.
 
-Keeping that knowledge to ourselves made no sense. So we publish it: **free, no sign-up, no API key**. One command is enough for your firewall to block what our SOC has already seen and proven.
+Keeping that knowledge to ourselves made no sense. So we publish it: **free, no sign-up, no API key**. One command is enough for your firewall to block what our sensors have already seen.
 
 And the more networks shut the door on these addresses, the less they pay off for the people running them. **Every block counts.**
 
 ## ✨ Why this list is different
 
 - [x] **Seen attacks, not rumours**: every IP really hit infrastructure monitored by NexaShield. No copied feeds.
-- [x] **Evidence thresholds** per attack type; known false positives removed (CDNs, search engines, research scanners, spoofable UDP).
-- [x] **Reported at the source**: the network's official abuse contact receives redacted evidence before publication.
-- [x] **Hands-off updates**: the SOC checks every hour and publishes as soon as a new attack is confirmed.
+- [x] **Published evidence thresholds** ([methodology](docs/METHODOLOGY.md)); known false positives removed (CDNs, research scanners, our own networks).
+- [x] **Transparent about reporting**: each record says whether the address was reported to its network owner (previous system) or published on detection evidence only.
+- [x] **Hands-off updates**: publication checked every hour, a dated release every day, recency lists and a high confidence list.
 - [x] **Ready to use**: Fortinet, MikroTik, Cisco, pfSense, OPNsense, Windows, Linux… and Wazuh, CrowdSec, Suricata, OpenCTI, MISP, Splunk, Kubernetes.
 - [x] **Built for analysis**: country → network (ASN) → IP, with a readable page and a JSON record for every address.
 - [x] **Zero customer data**: no hostnames, no targets, no raw logs.
@@ -172,7 +186,7 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx: **[full guide (FR) →](docs/INT
 
 | Type | IPs |
 |---|---:|
-| Port scanning | 8448 |
+| Port scanning | 8449 |
 | Known botnet / C2 infrastructure | 6903 |
 | SSH brute force | 707 |
 | Abusive HTTP requests | 592 |
@@ -267,33 +281,31 @@ This list is a by-product. **NexaShield** is the detection and response platform
 ## ✅ How an IP gets here
 
 <details>
-<summary>Six evidence gates</summary>
+<summary>Evidence gates (details in the methodology)</summary>
 
-1. **Real inbound attack** observed by NexaShield (never reputation alone).
-2. **Evidence threshold** per type: 1 C2 contact, 2 exploits, 5 malicious web requests, 10 SSH failures.
-3. **At least one application-level event**: a port scan alone is not enough.
-4. **False positives removed**: CDNs, search engines, known scanning companies, UDP (spoofable), legitimate clients that logged in successfully.
-5. **Abuse report** sent to the network's official contact (RIPEstat).
-6. **Published** here, sorted by country, network and address.
+1. **Real inbound attack** observed by NexaShield sensors on our servers (never reputation alone).
+2. **Evidence threshold**: a high severity alert (level 10 or more) with an identified attack type, or an automatic ban of the address on our firewalls.
+3. **Exclusions**: our own networks, non public addresses, CDNs and known research scanning companies.
+4. **Published** here, sorted by country, network and address, each record saying whether it was reported or "not reported".
 
-Addresses **permanently banned** by NexaShield without an abuse report (repeat offenders, persistent low-level attacks judged by the AI, confirmed campaigns) are added too: their record says "not reported (permanent ban)".
+Addresses published before 2026-12-07 come from the previous system, which reported part of them to their network owner (704 addresses carry a report date); the others, permanently banned without a report, say "not reported (permanent ban)". Since 2026-12-07, **no abuse report is sent**: new addresses are published on detection evidence only. **[Full methodology](docs/METHODOLOGY.md)**.
 </details>
 
 ## 🚫 Permanent bans (extended list)
 
-On top of the reported addresses above, NexaShield publishes **every** address it has permanently banned on Bastivan Consulting infrastructure: repeat offenders, persistent low-level attacks judged by the AI, confirmed campaigns. Updated automatically every hour.
+**Historical** list of the addresses NexaShield permanently banned until 2026-11-26 (repeat offenders, persistent attacks, confirmed campaigns). It is no longer fed since then: current bans are temporary. Only removals are applied.
 
 <!-- BANS:START -->
-**7336** permanently banned addresses (**7243** IPs, **93** CIDR ranges), updated every hour: [`bans/permaban.txt`](bans/permaban.txt) (commented) · [`bans/plain/all.txt`](bans/plain/all.txt) (firewall feed) · [`ipv4`](bans/plain/ipv4.txt) / [`ipv6`](bans/plain/ipv6.txt).
+**7336** permanently banned addresses (**7243** IPs, **93** CIDR ranges), historical list frozen since 2026-11-26 (removals only): [`bans/permaban.txt`](bans/permaban.txt) (commented) · [`bans/plain/all.txt`](bans/plain/all.txt) (firewall feed) · [`ipv4`](bans/plain/ipv4.txt) / [`ipv6`](bans/plain/ipv6.txt).
 <!-- BANS:END -->
 
-> Not all of these addresses were reported to their hosting provider: for a strictly "reported and evidenced" blocklist, prefer [`lists/`](lists/).
+> Not all of these addresses were reported to their hosting provider. For automatic blocking, prefer [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt).
 
 ## ⚠️ Disclaimer
 
 - A listed IP is often a **compromised machine** or a short-lived rented server: its owner is not necessarily the attacker.
-- Addresses change hands: use this data with a **limited lifetime** and at your own risk. Start in log-only mode.
-- **Removal / dispute**: [removal request](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/issues/new?template=removal-request.yml) or [contact@bastivan.com](mailto:contact@bastivan.com).
+- Addresses change hands: the full list keeps every address with no time limit, so prefer the [recency](lists/recent/) or [high confidence](lists/blocklist-haute-confiance.txt) lists for blocking, at your own risk. Start in log-only mode.
+- **Removal / dispute**: [removal request](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/issues/new?template=retrait-ip.yml) or [contact@bastivan.com](mailto:contact@bastivan.com).
 
 ## 🤝 Community
 
@@ -313,7 +325,7 @@ If this list protects your network, **a star** helps other admins find it.
 ## 📜 License and attribution
 
 - Data and scripts under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**: credit "NexaShield Abuse IP · Bastivan Consulting".
-- IP geolocation by **[DB-IP](https://db-ip.com)** (CC BY 4.0). Network owners and abuse contacts: **[RIPEstat](https://stat.ripe.net)**.
+- IP geolocation by **[DB-IP](https://db-ip.com)** (CC BY 4.0) for addresses published before 2026-12-07, then registration country from **[RIPEstat](https://stat.ripe.net)**. Network owners and abuse contacts: **[RIPEstat](https://stat.ripe.net)**.
 - Device logos: [Simple Icons](https://simpleicons.org) (CC0). Trademarks belong to their owners and only indicate compatibility.
 
 ---

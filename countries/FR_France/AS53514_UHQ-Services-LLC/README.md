@@ -7,4 +7,4 @@
 | [`23.180.120.170`](23.180.120.170/) | Abusive HTTP requests (90), Web injection payload blocked by WAF (48) | 138 | 2026-11-21T14:13:43Z |
 
 ---
-<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0).</sub>
+<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0) or [RIPEstat](https://stat.ripe.net) (registration country). [Methodology](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/blob/main/docs/METHODOLOGY.md).</sub>

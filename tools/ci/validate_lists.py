@@ -89,5 +89,24 @@ if "ingress: false" not in y or "egress: false" not in y or re.search(r"^\s+(ing
 if {c.rsplit("/", 1)[0] for c in cidr} != R or len(cidr) != 2 * len(R):
     err("cilium : CIDR incohérents avec plain/all.txt")
 
-print(f"{len(R)} adresses ({len(v4)} IPv4, {len(v6)} IPv6), {len(checks) + 3} formats contrôlés, {len(errors)} erreur(s)")
+# Fraîcheur et confiance : sous-ensembles cohérents de plain/all.txt, accord avec le champ « confiance » du JSON
+rec = {n: lines(f"recent/{n}.txt") for n in ("7j", "30j", "90j")}
+high = lines("blocklist-haute-confiance.txt")
+for name, lst in list(rec.items()) + [("haute-confiance", high)]:
+    if len(set(lst)) != len(lst) or not set(lst) <= R:
+        err(f"{name} : doublon ou adresse absente de plain/all.txt")
+if not set(rec["7j"]) <= set(rec["30j"]) <= set(rec["90j"]) or not set(high) <= set(rec["90j"]):
+    err("listes de récence ou haute confiance non imbriquées (7j ⊂ 30j ⊂ 90j, haute confiance ⊂ 90j)")
+js = json.loads((L / "abuse-ip.json").read_text())
+if {d["ip"] for d in js if d.get("confiance") == "haute"} != set(high) or any(d.get("confiance") not in ("haute", "moyenne") for d in js):
+    err("abuse-ip.json : champ confiance absent ou incohérent avec blocklist-haute-confiance.txt")
+
+# Empreintes : SHA256SUMS couvre tous les fichiers de lists/ et chaque empreinte est juste
+import hashlib
+sums = dict(reversed(l.split("  ", 1)) for l in (L / "SHA256SUMS").read_text().splitlines() if l.strip())
+files = {f.relative_to(L).as_posix() for f in L.rglob("*") if f.is_file() and f.name != "SHA256SUMS"}
+if set(sums) != files or any(hashlib.sha256((L / f).read_bytes()).hexdigest() != h for f, h in sums.items()):
+    err("SHA256SUMS : fichier manquant, en trop ou empreinte fausse")
+
+print(f"{len(R)} adresses ({len(v4)} IPv4, {len(v6)} IPv6), {len(checks) + 6} formats contrôlés, {len(errors)} erreur(s)")
 sys.exit(1 if errors else 0)

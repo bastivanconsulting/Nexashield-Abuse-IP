@@ -8,7 +8,7 @@
 | [`77.239.124.13`](77.239.124.13/) | Port scanning (21), Known botnet / C2 infrastructure (4) | 26 | 2026-11-24T14:44:36Z |
 | [`77.239.124.31`](77.239.124.31/) | Port scanning (3), Known botnet / C2 infrastructure (3) | 6 | 2026-11-23T02:54:50Z |
 | [`77.239.124.32`](77.239.124.32/) | Port scanning (2), Known botnet / C2 infrastructure (2), SSH brute force (2) | 8 | 2026-11-25T03:30:37Z |
-| [`77.239.124.33`](77.239.124.33/) | SSH brute force (140), Port scanning (4), Known botnet / C2 infrastructure (4) | 148 | 2026-12-07T23:25:59Z |
+| [`77.239.124.33`](77.239.124.33/) | SSH brute force (180), Port scanning (4), Known botnet / C2 infrastructure (4) | 188 | 2026-12-07T23:58:14Z |
 | [`77.239.124.34`](77.239.124.34/) | SSH brute force (46), Port scanning (2) | 48 | 2026-11-26T06:29:40Z |
 | [`77.239.124.35`](77.239.124.35/) | Port scanning (4), Known botnet / C2 infrastructure (3) | 7 | 2026-11-22T20:28:57Z |
 | [`77.239.124.36`](77.239.124.36/) | SSH brute force (26) | 26 | 2026-11-10T12:15:09Z |
@@ -86,4 +86,4 @@
 | [`77.239.124.252`](77.239.124.252/) | Port scanning (1847), Known botnet / C2 infrastructure (28) | 1988 | 2026-11-24T16:37:09Z |
 
 ---
-<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0).</sub>
+<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0) or [RIPEstat](https://stat.ripe.net) (registration country). [Methodology](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/blob/main/docs/METHODOLOGY.md).</sub>

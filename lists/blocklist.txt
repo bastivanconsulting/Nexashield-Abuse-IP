@@ -1,4 +1,4 @@
-# NexaShield abuse IP blocklist - generated 2026-12-07 - https://github.com/bastivanconsulting/Nexashield-Abuse-IP
+# NexaShield abuse IP blocklist - generated 2026-12-08 - https://github.com/bastivanconsulting/Nexashield-Abuse-IP
 1.189.41.213
 2.27.32.182
 2.27.106.119

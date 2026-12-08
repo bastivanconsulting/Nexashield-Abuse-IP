@@ -11,7 +11,7 @@ Base des URL : `https://raw.githubusercontent.com/bastivanconsulting/Nexashield-
 | **Suricata / Snort 3** | [`lists/suricata.rules`](../lists/suricata.rules) | règles IDS / IPS |
 | **OpenCTI, MISP, Microsoft Sentinel, tout outil STIX** | [`lists/stix2-bundle.json`](../lists/stix2-bundle.json) | indicateurs STIX 2.1 |
 | **Splunk, Elastic, Graylog, Grafana** | [`lists/abuse-ip.csv`](../lists/abuse-ip.csv) · [`.json`](../lists/abuse-ip.json) | enrichissement, tableaux de bord |
-| **Kubernetes (Cilium ≥ 1.15)** | [`lists/kubernetes/cilium-clusterwide-deny.yaml`](../lists/kubernetes/cilium-clusterwide-deny.yaml) | refus en entrée et en sortie |
+| **Kubernetes (Cilium avec CiliumClusterwideNetworkPolicy)** | [`lists/kubernetes/cilium-clusterwide-deny.yaml`](../lists/kubernetes/cilium-clusterwide-deny.yaml) | refus en entrée et en sortie |
 | **Apache 2.4** | [`lists/apache-deny.conf`](../lists/apache-deny.conf) | `Require not ip` |
 | **nginx** | [`lists/nginx-deny.conf`](../lists/nginx-deny.conf) | `deny` |
 | **HAProxy, Proxmox VE, Cloudflare, Docker** | [`lists/plain/all.txt`](../lists/plain/all.txt) | voir ci-dessous |
@@ -114,7 +114,7 @@ Utilisez ensuite la liste dans une règle WAF (`ip.src in $nexashield_abuse` →
 
 ## ☸️ Conteneurs et virtualisation
 
-### Kubernetes avec Cilium (≥ 1.15)
+### Kubernetes avec Cilium (CiliumClusterwideNetworkPolicy)
 ```bash
 kubectl apply --dry-run=server -f https://raw.githubusercontent.com/bastivanconsulting/Nexashield-Abuse-IP/main/lists/kubernetes/cilium-clusterwide-deny.yaml
 ```

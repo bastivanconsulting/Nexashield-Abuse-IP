@@ -75278,7 +75278,7 @@
    "id": "indicator--38caf5c3-d14a-56f7-8e39-fb0e66ac1ae2",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-26T00:46:25.000Z",
-   "modified": "2026-11-26T00:57:10.000Z",
+   "modified": "2026-12-07T23:48:13.000Z",
    "name": "NexaShield abuse IP 45.138.12.25",
    "indicator_types": [
     "malicious-activity"
@@ -75286,8 +75286,9 @@
    "pattern": "[ipv4-addr:value = '45.138.12.25']",
    "pattern_type": "stix",
    "valid_from": "2026-11-26T00:46:25.000Z",
-   "description": "Hong Kong - AS218785 TC DATACENTER LIMITED - Abusive HTTP requests (448), Spamhaus DROP-listed network (2)",
+   "description": "Hong Kong - AS218785 TC DATACENTER LIMITED - Abusive HTTP requests (468), Spamhaus DROP-listed network (2), Port scanning (1)",
    "labels": [
+    "scan",
     "spamhaus",
     "web"
    ],
@@ -127841,7 +127842,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-12-07T23:25:59.000Z",
+   "modified": "2026-12-07T23:58:14.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127849,7 +127850,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (140), Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (180), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
     "scan",

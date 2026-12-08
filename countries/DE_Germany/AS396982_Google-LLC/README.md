@@ -11,4 +11,4 @@
 | [`35.246.133.128`](35.246.133.128/) | Abusive HTTP requests (154), Web injection payload blocked by WAF (22) | 176 | 2026-11-18T00:46:11Z |
 
 ---
-<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0).</sub>
+<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0) or [RIPEstat](https://stat.ripe.net) (registration country). [Methodology](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/blob/main/docs/METHODOLOGY.md).</sub>

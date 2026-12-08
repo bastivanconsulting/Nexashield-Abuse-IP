@@ -10,4 +10,4 @@
 | [`165.154.151.176`](165.154.151.176/) | Port scanning (32) | 54 | 2026-11-26T03:18:55Z |
 
 ---
-<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0).</sub>
+<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0) or [RIPEstat](https://stat.ripe.net) (registration country). [Methodology](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/blob/main/docs/METHODOLOGY.md).</sub>

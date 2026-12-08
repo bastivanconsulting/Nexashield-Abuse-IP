@@ -12,4 +12,4 @@
 | [`2604:a880:2:d1:0:1:d40a:f001`](2604_a880_2_d1_0_1_d40a_f001/) | Web injection payload blocked by WAF (2) | 2 | 2026-11-23T22:22:59Z |
 
 ---
-<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0).</sub>
+<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0) or [RIPEstat](https://stat.ripe.net) (registration country). [Methodology](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/blob/main/docs/METHODOLOGY.md).</sub>

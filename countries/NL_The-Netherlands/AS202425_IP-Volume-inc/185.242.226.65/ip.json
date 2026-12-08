@@ -11,5 +11,7 @@
   "events": 32,
   "first_seen": "2026-11-12T04:20:00Z",
   "last_seen": "2026-11-25T17:58:35Z",
-  "reported": "not reported (permanent ban)"
+  "reported": "not reported (permanent ban)",
+  "confiance": "haute",
+  "derniere_activite": "2026-11-25"
 }

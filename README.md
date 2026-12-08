@@ -8,11 +8,12 @@
 
 <p align="center"><b>Nous l'avons construit pour protéger notre infrastructure.<br>Nous le partageons gratuitement pour protéger la vôtre.</b></p>
 
-<p align="center">Chaque adresse de cette liste a réellement attaqué un serveur que nous protégeons.<br>Notre SOC l'a détectée, prouvée et signalée à son hébergeur. À vous de la bloquer avant qu'elle ne frappe chez vous.</p>
+<p align="center">Chaque adresse de cette liste a été vue attaquer un serveur que nous protégeons, selon des seuils de preuve <a href="docs/METHODOLOGIE.md">publiés</a>.<br>À vous de la bloquer avant qu'elle ne frappe chez vous.</p>
 
 <p align="center">
   [<a href="docs/INTEGRATION.md">Guide d'intégration</a>]
   [<a href="lists/plain/all.txt">Liste brute</a>]
+  [<a href="docs/METHODOLOGIE.md">Méthodologie</a>]
   [<a href="analysis/latest.md">Analyse IA</a>]
   [<a href="https://bastivan.com">Bastivan Consulting</a>]
   [<a href="README.en.md">English</a>]
@@ -21,7 +22,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/IP%20malveillantes-9148-dc2626?style=flat&labelColor=080f12" alt="IP">
   <img src="https://img.shields.io/badge/pays-99-2563eb?style=flat&labelColor=080f12" alt="Pays">
-  <img src="https://img.shields.io/badge/mise%20à%20jour-2026--12--07-1fa669?style=flat&labelColor=080f12" alt="Mise à jour">
+  <img src="https://img.shields.io/badge/mise%20à%20jour-2026--12--08-1fa669?style=flat&labelColor=080f12" alt="Mise à jour">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/stargazers"><img src="https://img.shields.io/github/stars/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=eab308&logo=github" alt="Étoiles"></a>
   <img src="https://img.shields.io/github/last-commit/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=64748b&label=dernier%20commit" alt="Dernier commit">
@@ -46,27 +47,40 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9148 IP, 99 pays, 774 réseaux, 588325 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9148 IP, 99 pays, 774 réseaux, 588386 événements">
 </picture>
 
 > [!TIP]
 > **Une seule URL pour tous vos pare-feu**, rafraîchie automatiquement :
 > `https://raw.githubusercontent.com/bastivanconsulting/Nexashield-Abuse-IP/main/lists/plain/all.txt`
 
+**Dernière mise à jour des données : 2026-12-08 (UTC).** Publication vérifiée toutes les heures, [release datée](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/releases) chaque jour avec empreintes SHA256.
+
+### 🎯 Quelle liste choisir ?
+
+| Usage | Liste | IP |
+|---|---|---:|
+| **Blocage automatique** (pare-feu en production, risque de faux positif minimal) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) | 8226 |
+| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 6 |
+| Blocage large, activité récente | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9148 · 9148 |
+| Journalisation, chasse, SIEM, historique complet | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9148 |
+
+Vérifier un téléchargement : `sha256sum -c --ignore-missing SHA256SUMS` dans un dossier contenant [`lists/SHA256SUMS`](lists/SHA256SUMS). D'où viennent les adresses, seuils de preuve, exclusions et durée de vie : **[méthodologie](docs/METHODOLOGIE.md)**.
+
 ## 💡 Pourquoi nous la publions
 
 NexaShield protège d'abord **notre propre infrastructure**. Chaque heure, il voit passer des robots qui devinent des mots de passe, cherchent des failles connues ou glissent du code malveillant dans des formulaires. Ces mêmes adresses frappent aussi chez vous, souvent sans que personne ne s'en aperçoive.
 
-Garder cette connaissance pour nous n'aurait aucun sens. Alors nous la publions : **gratuitement, sans inscription, sans clé d'API**. Une commande suffit pour que votre pare-feu bloque ce que notre SOC a déjà vu et prouvé.
+Garder cette connaissance pour nous n'aurait aucun sens. Alors nous la publions : **gratuitement, sans inscription, sans clé d'API**. Une commande suffit pour que votre pare-feu bloque ce que nos capteurs ont déjà vu.
 
 Et plus il y a de réseaux qui ferment la porte à ces adresses, moins elles rapportent à ceux qui les exploitent. **Chaque blocage compte.**
 
 ## ✨ Pourquoi cette liste est différente
 
 - [x] **Des attaques vues, pas des rumeurs** : chaque IP a réellement frappé une infrastructure surveillée par NexaShield. Aucune liste recopiée.
-- [x] **Des seuils de preuve** par nature d'attaque, et les faux positifs connus écartés (CDN, moteurs de recherche, scanners de recherche, UDP falsifiable).
-- [x] **Signalée à la source** : le contact abuse officiel du réseau reçoit les preuves expurgées avant toute publication.
-- [x] **À jour sans intervention** : le SOC vérifie toutes les heures et publie dès qu'une nouvelle attaque est confirmée.
+- [x] **Des seuils de preuve publiés** ([méthodologie](docs/METHODOLOGIE.md)), et les faux positifs connus écartés (CDN, sociétés de scan de recherche, nos propres réseaux).
+- [x] **Transparente sur le signalement** : chaque fiche indique si l'adresse a été signalée à son hébergeur (système précédent) ou publiée sur preuve de détection seulement.
+- [x] **À jour sans intervention** : publication vérifiée toutes les heures, release datée chaque jour, listes par récence et liste haute confiance.
 - [x] **Prête à l'emploi** : Fortinet, MikroTik, Cisco, pfSense, OPNsense, Windows, Linux… et Wazuh, CrowdSec, Suricata, OpenCTI, MISP, Splunk, Kubernetes.
 - [x] **Rangée pour l'analyse** : pays → réseau (ASN) → IP, avec une fiche lisible et une fiche JSON pour chaque adresse.
 - [x] **Zéro donnée client** : ni nom d'hôte, ni adresse cible, ni journal brut.
@@ -140,9 +154,13 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Le dépôt recense 9148 adresses IP réparties sur 99 pays et 774 réseaux ASN, totalisant 588325 événements jusqu'au 2026-12-07. Les activités observées sont majoritairement du balayage de ports (8448 IP) et de l'infrastructure botnet / C2 connue (
+Au cours de la période observée, 9148 adresses IP réparties sur 99 pays et 774 réseaux ASN ont généré 588386 événements, avec une dernière activité enregistrée le 2026-12-07. Les principales origines géographiques sont les États-Unis (3631), le Royaume-Uni (1041) et les Pays-Bas (745). Les natures d'événements les plus représentées sont le balayage de ports (8449) et l'infrastructure botnet / C2 connue (6903).
 
-<sub>Synthèse générée automatiquement le 2026-12-07 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
+- Répartition géographique : États-Unis (3631), Royaume-Uni (1041), Pays-Bas (745), Allemagne (664), Belgique (464), France (407)
+- Principaux réseaux ASN : AS8075 Microsoft Corporation (1219), AS25369 Hydra Communications Ltd (1017), AS45102 Alibaba US Technology Co., Ltd. (686), AS396982 Google LLC (495)
+- Natures d'événements : Balayage de ports (8449), Infrastructure botnet / C2 connue (6903), Force brute SSH (707), Requêtes HTTP abusives (592), Exploitation (CVE, RCE,
+
+<sub>Synthèse générée automatiquement le 2026-12-08 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 
 ---
 
@@ -181,7 +199,7 @@ Le dépôt recense 9148 adresses IP réparties sur 99 pays et 774 réseaux ASN, 
 
 | Nature | IP |
 |---|---:|
-| Balayage de ports | 8448 |
+| Balayage de ports | 8449 |
 | Infrastructure botnet / C2 connue | 6903 |
 | Force brute SSH | 707 |
 | Requêtes HTTP abusives | 592 |
@@ -282,16 +300,14 @@ Cette liste n'est qu'un sous-produit. **NexaShield** est la plateforme de détec
 ## ✅ Comment une IP arrive ici
 
 <details>
-<summary>Les six portes de preuve</summary>
+<summary>Les portes de preuve (détail dans la méthodologie)</summary>
 
-1. **Attaque réelle entrante** observée par NexaShield (jamais une simple réputation).
-2. **Seuil de preuve** par nature : 1 contact C2, 2 exploitations, 5 requêtes web malveillantes, 10 échecs SSH.
-3. **Au moins un événement applicatif** : un simple balayage de ports ne suffit pas.
-4. **Faux positifs écartés** : CDN, moteurs de recherche, sociétés de scan connues, trafic UDP (falsifiable), clients légitimes ayant réussi à se connecter.
-5. **Signalement d'abus** envoyé au contact officiel du réseau (RIPEstat).
-6. **Publication** ici, classée par pays, réseau et adresse.
+1. **Attaque réelle entrante** observée par les capteurs NexaShield sur nos serveurs (jamais une simple réputation).
+2. **Seuil de preuve** : alerte de gravité élevée (niveau 10 ou plus) avec une nature d'attaque identifiée, ou bannissement automatique de l'adresse sur nos pare-feu.
+3. **Exclusions** : nos propres réseaux, adresses non publiques, CDN et sociétés de scan de recherche connues.
+4. **Publication** ici, classée par pays, réseau et adresse, avec la mention « signalée » ou « not reported » sur chaque fiche.
 
-S'y ajoutent les adresses **bannies définitivement** par NexaShield sans signalement à l'hébergeur (récidive, petites attaques persistantes jugées par l'IA, campagne confirmée) : leur fiche porte la mention « not reported (permanent ban) ».
+Les adresses publiées avant le 2026-12-07 viennent du système précédent, qui signalait une partie d'entre elles à leur hébergeur (704 adresses portent une date de signalement) ; les autres, bannies définitivement sans signalement, portent la mention « not reported (permanent ban) ». Depuis le 2026-12-07, **aucun signalement à l'hébergeur n'est envoyé** : les nouvelles adresses sont publiées sur preuve de détection seulement. **[Méthodologie complète](docs/METHODOLOGIE.md)**.
 </details>
 
 ## 📂 Organisation du dépôt
@@ -308,11 +324,14 @@ countries/
             └── ip.json                  ← fiche machine
 analysis/latest.md                       ← synthèse de la menace par l'IA NexaShield (Mistral)
 bans/
-├── permaban.txt                         ← tous les bannissements définitifs, avec en-tête (mise à jour horaire)
+├── permaban.txt                         ← bannissements définitifs jusqu'au 2026-11-26 (liste historique), avec en-tête
 └── plain/all.txt · ipv4.txt · ipv6.txt  ← une entrée par ligne (IP ou plage CIDR)
 lists/
 ├── plain/all.txt · ipv4.txt · ipv6.txt  ← une IP par ligne, sans commentaire (flux URL)
 ├── blocklist.txt                        ← toutes les IP, avec en-tête
+├── blocklist-haute-confiance.txt        ← haute confiance, recommandée pour le blocage automatique
+├── recent/7j.txt · 30j.txt · 90j.txt    ← IP actives sur les 7, 30, 90 derniers jours
+├── SHA256SUMS                           ← empreintes de tous les fichiers de lists/
 ├── mikrotik.rsc                         ← MikroTik RouterOS
 ├── cisco-asa.txt · cisco-ios.txt        ← Cisco
 ├── nginx-deny.conf · apache-deny.conf   ← nginx, Apache
@@ -321,6 +340,7 @@ lists/
 ├── kubernetes/                          ← Cilium
 └── abuse-ip.csv · abuse-ip.json         ← tableau complet (pays, ASN, natures, dates)
 docs/INTEGRATION.md · SOFTWARE.md       ← guides équipements et logiciels
+docs/METHODOLOGIE.md                     ← sources, seuils de preuve, exclusions, durée de vie, retrait
 dashboard/                               ← tableau de bord (installé en local par tools/linux)
 tools/linux/install.sh                   ← installateur Linux (mise à jour toutes les heures)
 tools/windows/                           ← installateur et script PowerShell
@@ -333,24 +353,24 @@ Dans les noms de dossier IPv6, les `:` sont remplacés par `_` (compatibilité W
 
 ## 🚫 Bannissements définitifs (liste étendue)
 
-En plus des adresses signalées ci-dessus, NexaShield publie **toutes** les adresses qu'il a bannies définitivement sur l'infrastructure de Bastivan Consulting : récidive, petites attaques persistantes jugées par l'IA, campagnes confirmées. Mise à jour automatique toutes les heures.
+Liste **historique** des adresses bannies définitivement par NexaShield jusqu'au 2026-11-26 (récidive, attaques persistantes, campagnes confirmées). Elle n'est plus alimentée depuis : les bannissements actuels sont temporaires. Seules des purges y sont appliquées.
 
 <!-- BANS:START -->
-**7336** adresses bannies définitivement (**7243** IP, **93** plages CIDR), mises à jour toutes les heures : [`bans/permaban.txt`](bans/permaban.txt) (commentée) · [`bans/plain/all.txt`](bans/plain/all.txt) (flux pare-feu) · [`ipv4`](bans/plain/ipv4.txt) / [`ipv6`](bans/plain/ipv6.txt).
+**7336** adresses bannies définitivement (**7243** IP, **93** plages CIDR), liste historique figée depuis le 2026-11-26 (purges seulement) : [`bans/permaban.txt`](bans/permaban.txt) (commentée) · [`bans/plain/all.txt`](bans/plain/all.txt) (flux pare-feu) · [`ipv4`](bans/plain/ipv4.txt) / [`ipv6`](bans/plain/ipv6.txt).
 <!-- BANS:END -->
 
-> Ces adresses n'ont pas toutes été signalées à leur hébergeur : pour un blocage strictement « signalé et prouvé », préférez [`lists/`](lists/).
+> Ces adresses n'ont pas toutes été signalées à leur hébergeur. Pour un blocage automatique, préférez [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt).
 
 ## ⚠️ Avertissement
 
 - Une IP listée est souvent une **machine compromise** ou un serveur loué à la minute : son propriétaire n'est pas forcément l'attaquant.
-- Les adresses changent de main : utilisez ces données avec une **durée de vie limitée** et à vos risques. Testez d'abord en journalisation.
-- **Retrait / contestation** : écrivez à [contact@bastivan.com](mailto:contact@bastivan.com) en précisant l'adresse IP ; nous traitons chaque demande.
+- Les adresses changent de main : la liste complète garde chaque adresse sans limite de durée, préférez donc les listes [par récence](lists/recent/) ou [haute confiance](lists/blocklist-haute-confiance.txt) pour bloquer, à vos risques. Testez d'abord en journalisation.
+- **Retrait / contestation** : [demande de retrait](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/issues/new?template=retrait-ip.yml) ou [contact@bastivan.com](mailto:contact@bastivan.com) en précisant l'adresse IP ; nous traitons chaque demande.
 
 ## 🤝 Communauté
 
 - 🔌 Un équipement manque au guide ? **[Contribuez](CONTRIBUTING.md)**.
-- 🗑️ Une IP listée à tort ? **[Demande de retrait](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/issues/new?template=removal-request.yml)**.
+- 🗑️ Une IP listée à tort ? **[Demande de retrait](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/issues/new?template=retrait-ip.yml)**.
 - 🔐 Une faille dans un script ? **[Politique de sécurité](SECURITY.md)**, jamais en public.
 - 🧭 Des échanges respectueux : **[Code de conduite](CODE_OF_CONDUCT.md)**.
 
@@ -368,7 +388,7 @@ Si cette liste protège votre réseau, **une étoile** aide d'autres administrat
 ## 📜 Licence et attribution
 
 - Données et scripts publiés sous **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** : citez « NexaShield Abuse IP, Bastivan Consulting ».
-- IP geolocation by **[DB-IP](https://db-ip.com)** (CC BY 4.0).
+- Géolocalisation : **[DB-IP](https://db-ip.com)** (CC BY 4.0) pour les adresses publiées avant le 2026-12-07, puis pays d'enregistrement **[RIPEstat](https://stat.ripe.net)**.
 - Propriétaires et contacts abuse : **[RIPEstat](https://stat.ripe.net)**.
 - Logos d'équipements : [Simple Icons](https://simpleicons.org) (CC0). Les marques citées appartiennent à leurs propriétaires ; elles indiquent uniquement la compatibilité.
 

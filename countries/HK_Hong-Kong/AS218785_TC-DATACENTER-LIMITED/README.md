@@ -8,7 +8,7 @@
 | [`45.138.12.10`](45.138.12.10/) | Abusive HTTP requests (290), Spamhaus DROP-listed network (3) | 293 | 2026-11-25T20:50:41Z |
 | [`45.138.12.16`](45.138.12.16/) | Abusive HTTP requests (75), Spamhaus DROP-listed network (54) | 129 | 2026-11-26T10:40:19Z |
 | [`45.138.12.19`](45.138.12.19/) | Spamhaus DROP-listed network (165), Abusive HTTP requests (22), Port scanning (1) | 188 | 2026-11-25T18:35:04Z |
-| [`45.138.12.25`](45.138.12.25/) | Abusive HTTP requests (448), Spamhaus DROP-listed network (2) | 450 | 2026-11-26T00:57:10Z |
+| [`45.138.12.25`](45.138.12.25/) | Abusive HTTP requests (468), Spamhaus DROP-listed network (2), Port scanning (1) | 471 | 2026-12-07T23:48:13Z |
 | [`45.138.12.27`](45.138.12.27/) | Abusive HTTP requests (204), Spamhaus DROP-listed network (2) | 206 | 2026-11-26T02:08:21Z |
 | [`45.138.12.37`](45.138.12.37/) | Abusive HTTP requests (102), Spamhaus DROP-listed network (2) | 104 | 2026-11-15T23:28:49Z |
 | [`45.138.12.40`](45.138.12.40/) | Port scanning (15), Known botnet / C2 infrastructure (10) | 26 | 2026-11-22T19:40:19Z |
@@ -37,4 +37,4 @@
 | [`185.218.86.33`](185.218.86.33/) | Port scanning (463) | 538 | 2026-11-26T18:06:57Z |
 
 ---
-<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0).</sub>
+<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0) or [RIPEstat](https://stat.ripe.net) (registration country). [Methodology](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/blob/main/docs/METHODOLOGY.md).</sub>

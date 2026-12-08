@@ -32,7 +32,7 @@ https://raw.githubusercontent.com/bastivanconsulting/Nexashield-Abuse-IP/main/li
 
 ---
 
-## <img src="../assets/logos/fortinet.svg" width="26" height="26" align="center" alt="fortinet"> Fortinet FortiGate (FortiOS 6.4 / 7.x)
+## <img src="../assets/logos/fortinet.svg" width="26" height="26" align="center" alt="fortinet"> Fortinet FortiGate (FortiOS)
 
 **Interface** : *Security Fabric › External Connectors › Create New › Threat Feeds › IP Address*
 - Nom : `NexaShield-Abuse-IP`

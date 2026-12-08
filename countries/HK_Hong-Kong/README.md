@@ -6,7 +6,7 @@
 |---|---|---:|---|
 | [AS135377](AS135377_UCLOUD-INFORMATION-TECHNOLOGY-HK-LIMITED/) | UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED | 85 | Port scanning (2699), Known botnet / C2 infrastructure (1083), Exploitation attempt (CVE / RCE / injection) (1), Abusive HTTP requests (1) |
 | [AS215778](AS215778_Alpha-Strike-Labs-GmbH/) | Alpha Strike Labs GmbH | 79 | Port scanning (232) |
-| [AS218785](AS218785_TC-DATACENTER-LIMITED/) | TC DATACENTER LIMITED | 31 | Port scanning (6048), Abusive HTTP requests (2055), Spamhaus DROP-listed network (311), Known botnet / C2 infrastructure (70), Web injection payload blocked by WAF (5), Exploitation attempt (CVE / RCE / injection) (1) |
+| [AS218785](AS218785_TC-DATACENTER-LIMITED/) | TC DATACENTER LIMITED | 31 | Port scanning (6049), Abusive HTTP requests (2075), Spamhaus DROP-listed network (311), Known botnet / C2 infrastructure (70), Web injection payload blocked by WAF (5), Exploitation attempt (CVE / RCE / injection) (1) |
 | [AS4760](AS4760_PCCW-IMS-Limited/) | PCCW IMS Limited | 13 | SSH brute force (217), Known botnet / C2 infrastructure (37), Port scanning (30), Exploitation attempt (CVE / RCE / injection) (4) |
 | [AS9465](AS9465_AGOTOZ-PTE-LTD/) | AGOTOZ PTE. LTD. | 7 | Port scanning (1479), Known botnet / C2 infrastructure (108) |
 | [AS132203](AS132203_Shenzhen-Tencent-Computer-Systems-Company-Limite/) | Shenzhen Tencent Computer Systems Company Limited | 6 | Abusive HTTP requests (645), Web injection payload blocked by WAF (26), SSH brute force (16), Known botnet / C2 infrastructure (6) |
@@ -28,4 +28,4 @@
 | [AS9304](AS9304_HGC-Global-Communications-Limited/) | HGC Global Communications Limited | 1 | Known botnet / C2 infrastructure (1), Exploitation attempt (CVE / RCE / injection) (1) |
 
 ---
-<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0).</sub>
+<sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0) or [RIPEstat](https://stat.ripe.net) (registration country). [Methodology](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/blob/main/docs/METHODOLOGY.md).</sub>

@@ -10,5 +10,7 @@
   "events": 20,
   "first_seen": "2026-11-23T09:16:32Z",
   "last_seen": "2026-11-23T09:16:33Z",
-  "reported": "2026-11-23T10:27:57Z"
+  "reported": "2026-11-23T10:27:57Z",
+  "confiance": "moyenne",
+  "derniere_activite": "2026-11-23"
 }

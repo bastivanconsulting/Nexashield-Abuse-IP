@@ -1,4 +1,4 @@
-# NexaShield abuse IP - RouterOS - generated 2026-12-07
+# NexaShield abuse IP - RouterOS - generated 2026-12-08
 /ip firewall address-list remove [find list=nexashield-abuse]
 /ip firewall address-list add list=nexashield-abuse address=1.189.41.213 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=2.27.32.182 comment="NexaShield"

@@ -1,4 +1,4 @@
-! NexaShield abuse IP - Cisco IOS / IOS-XE (IPv4) - generated 2026-12-07
+! NexaShield abuse IP - Cisco IOS / IOS-XE (IPv4) - generated 2026-12-08
 object-group network NEXASHIELD-ABUSE
  host 1.189.41.213
  host 2.27.32.182
