@@ -4767,6 +4767,7 @@ object-group network NEXASHIELD-ABUSE
  network-object host 77.239.124.49
  network-object host 77.239.124.50
  network-object host 77.239.124.61
+ network-object host 77.239.124.62
  network-object host 77.239.124.63
  network-object host 77.239.124.64
  network-object host 77.239.124.65
@@ -9024,6 +9025,7 @@ object-group network NEXASHIELD-ABUSE
  network-object host 216.137.98.132
  network-object host 216.164.196.2
  network-object host 216.180.246.12
+ network-object host 216.180.246.19
  network-object host 216.180.246.21
  network-object host 216.180.246.34
  network-object host 216.180.246.35

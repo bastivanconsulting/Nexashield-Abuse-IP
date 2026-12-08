@@ -1,0 +1,17 @@
+{
+  "ip": "216.180.246.19",
+  "country_code": "US",
+  "country": "United States",
+  "asn": 396982,
+  "asn_org": "Google LLC",
+  "categories": {
+    "web": 13,
+    "scan": 1
+  },
+  "events": 14,
+  "first_seen": "2026-12-08T12:22:45Z",
+  "last_seen": "2026-12-08T12:22:47Z",
+  "reported": "not reported (detection evidence)",
+  "confiance": "moyenne",
+  "derniere_activite": "2026-12-08"
+}

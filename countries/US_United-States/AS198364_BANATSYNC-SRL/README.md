@@ -1,9 +1,10 @@
 # AS198364 · BANATSYNC SRL
 
-🇺🇸 United States · **1** malicious IP(s)
+🇺🇸 United States · **2** malicious IP(s)
 
 | IP | Activity | Events | Last seen (UTC) |
 |---|---|---:|---|
+| [`77.239.124.62`](77.239.124.62/) | SSH brute force (36) | 36 | 2026-12-08T12:28:50Z |
 | [`77.239.124.77`](77.239.124.77/) | SSH brute force (115) | 115 | 2026-12-07T23:07:24Z |
 
 ---

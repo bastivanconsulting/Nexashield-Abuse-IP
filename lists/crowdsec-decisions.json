@@ -38136,6 +38136,14 @@
   "origin": "lists"
  },
  {
+  "value": "77.239.124.62",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
   "value": "77.239.124.63",
   "scope": "Ip",
   "type": "ban",
@@ -72185,6 +72193,14 @@
  },
  {
   "value": "216.180.246.12",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
+  "value": "216.180.246.19",
   "scope": "Ip",
   "type": "ban",
   "duration": "72h",

@@ -95,7 +95,7 @@
 | [🇹🇼 Taiwan](TW_Taiwan/) | 27 |
 | [🇺🇦 Ukraine](UA_Ukraine/) | 7 |
 | [🇺🇬 Uganda](UG_Uganda/) | 1 |
-| [🇺🇸 United States](US_United-States/) | 3632 |
+| [🇺🇸 United States](US_United-States/) | 3634 |
 | [🇺🇿 Uzbekistan](UZ_Uzbekistan/) | 5 |
 | [🇻🇪 Venezuela](VE_Venezuela/) | 2 |
 | [🇻🇳 Vietnam](VN_Vietnam/) | 18 |

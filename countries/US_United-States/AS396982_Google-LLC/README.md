@@ -1,6 +1,6 @@
 # AS396982 · Google LLC
 
-🇺🇸 United States · **159** malicious IP(s)
+🇺🇸 United States · **160** malicious IP(s)
 
 | IP | Activity | Events | Last seen (UTC) |
 |---|---|---:|---|
@@ -163,6 +163,7 @@
 | [`216.25.90.120`](216.25.90.120/) | Port scanning (15), Known botnet / C2 infrastructure (5) | 21 | 2026-11-18T05:05:04Z |
 | [`216.25.90.123`](216.25.90.123/) | Port scanning (19), Known botnet / C2 infrastructure (6) | 26 | 2026-11-18T07:36:40Z |
 | [`216.25.90.126`](216.25.90.126/) | Port scanning (13), Known botnet / C2 infrastructure (3) | 19 | 2026-11-13T23:57:02Z |
+| [`216.180.246.19`](216.180.246.19/) | Abusive HTTP requests (13), Port scanning (1) | 14 | 2026-12-08T12:22:47Z |
 
 ---
 <sub>Detected by **NexaShield** EDR · XDR · NDR · MDR, operated by [Bastivan Consulting](https://bastivan.com). IP geolocation by [DB-IP](https://db-ip.com) (CC BY 4.0) or [RIPEstat](https://stat.ripe.net) (registration country). [Methodology](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/blob/main/docs/METHODOLOGY.md).</sub>

@@ -127869,7 +127869,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-12-08T11:27:49.000Z",
+   "modified": "2026-12-08T12:32:37.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127877,7 +127877,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (1163), Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (1257), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
     "scan",
@@ -128284,6 +128284,32 @@
    "labels": [
     "c2",
     "scan"
+   ],
+   "confidence": 80,
+   "external_references": [
+    {
+     "source_name": "NexaShield Abuse IP",
+     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e6ef3a09-a3d8-5a44-b14e-014c8ecd51a5",
+   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
+   "created": "2026-12-08T12:15:12.000Z",
+   "modified": "2026-12-08T12:28:50.000Z",
+   "name": "NexaShield abuse IP 77.239.124.62",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '77.239.124.62']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-08T12:15:12.000Z",
+   "description": "United States - AS198364 BANATSYNC SRL - SSH brute force (36)",
+   "labels": [
+    "ssh"
    ],
    "confidence": 80,
    "external_references": [
@@ -242801,6 +242827,33 @@
    "description": "France - AS396982 Google LLC - Port scanning (11), Known botnet / C2 infrastructure (3), Abusive HTTP requests (1)",
    "labels": [
     "c2",
+    "scan",
+    "web"
+   ],
+   "confidence": 80,
+   "external_references": [
+    {
+     "source_name": "NexaShield Abuse IP",
+     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f5a7c74a-cd26-5793-9e16-db9139448319",
+   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
+   "created": "2026-12-08T12:22:45.000Z",
+   "modified": "2026-12-08T12:22:47.000Z",
+   "name": "NexaShield abuse IP 216.180.246.19",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '216.180.246.19']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-08T12:22:45.000Z",
+   "description": "United States - AS396982 Google LLC - Abusive HTTP requests (13), Port scanning (1)",
+   "labels": [
     "scan",
     "web"
    ],

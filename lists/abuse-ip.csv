@@ -1890,7 +1890,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 77.239.124.13,FR,France,198364,BANATSYNC SRL,c2:4;scan:21,26,2026-11-23T14:45:13Z,2026-11-24T14:44:36Z,not reported (permanent ban),moyenne,2026-11-24
 77.239.124.31,FR,France,198364,BANATSYNC SRL,c2:3;scan:3,6,2026-11-12T20:56:05Z,2026-11-23T02:54:50Z,not reported (permanent ban),moyenne,2026-11-23
 77.239.124.32,FR,France,198364,BANATSYNC SRL,c2:2;scan:2;ssh:2,8,2026-11-22T19:46:42Z,2026-11-25T03:30:37Z,not reported (permanent ban),haute,2026-11-25
-77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:1163,1171,2026-11-12T05:18:28Z,2026-12-08T11:27:49Z,not reported (permanent ban),haute,2026-12-08
+77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:1257,1265,2026-11-12T05:18:28Z,2026-12-08T12:32:37Z,not reported (permanent ban),haute,2026-12-08
 77.239.124.34,FR,France,198364,BANATSYNC SRL,scan:2;ssh:46,48,2026-11-09T21:02:42Z,2026-11-26T06:29:40Z,2026-11-11T17:05:53Z,haute,2026-11-26
 77.239.124.35,FR,France,198364,BANATSYNC SRL,c2:3;scan:4,7,2026-11-12T08:36:20Z,2026-11-22T20:28:57Z,not reported (permanent ban),moyenne,2026-11-22
 77.239.124.36,FR,France,198364,BANATSYNC SRL,ssh:26,26,2026-11-10T11:41:31Z,2026-11-10T12:15:09Z,2026-11-11T17:05:53Z,moyenne,2026-11-10
@@ -8200,6 +8200,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 165.154.206.204,US,United States,142002,Scloud Pte Ltd,c2:8;scan:10,19,2026-11-17T12:41:56Z,2026-11-24T21:26:23Z,not reported (permanent ban),moyenne,2026-11-24
 165.154.206.250,US,United States,142002,Scloud Pte Ltd,c2:23;scan:34,58,2026-11-12T19:31:12Z,2026-11-26T14:05:01Z,not reported (permanent ban),moyenne,2026-11-26
 103.215.74.112,US,United States,150303,SoloRDP,exploit:1;scan:76;web:41,118,2026-11-11T12:19:53Z,2026-11-17T18:07:09Z,2026-11-13T02:31:32Z,haute,2026-11-17
+77.239.124.62,US,United States,198364,BANATSYNC SRL,ssh:36,36,2026-12-08T12:15:12Z,2026-12-08T12:28:50Z,not reported (detection evidence),moyenne,2026-12-08
 77.239.124.77,US,United States,198364,BANATSYNC SRL,ssh:115,115,2026-12-07T22:41:50Z,2026-12-07T23:07:24Z,not reported (detection evidence),moyenne,2026-12-07
 5.188.206.30,US,United States,200391,KREZ 999 EOOD,c2:26;scan:731,841,2026-11-11T09:57:51Z,2026-11-26T18:44:54Z,not reported (permanent ban),haute,2026-11-26
 5.188.206.66,US,United States,200391,KREZ 999 EOOD,scan:90,100,2026-11-15T09:18:45Z,2026-11-20T14:19:24Z,not reported (permanent ban),haute,2026-11-20
@@ -8574,6 +8575,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 216.25.90.120,US,United States,396982,Google LLC,c2:5;scan:15,21,2026-11-12T04:08:21Z,2026-11-18T05:05:04Z,not reported (permanent ban),moyenne,2026-11-18
 216.25.90.123,US,United States,396982,Google LLC,c2:6;scan:19,26,2026-11-12T06:34:10Z,2026-11-18T07:36:40Z,not reported (permanent ban),moyenne,2026-11-18
 216.25.90.126,US,United States,396982,Google LLC,c2:3;scan:13,19,2026-11-11T19:20:37Z,2026-11-13T23:57:02Z,not reported (permanent ban),moyenne,2026-11-13
+216.180.246.19,US,United States,396982,Google LLC,scan:1;web:13,14,2026-12-08T12:22:45Z,2026-12-08T12:22:47Z,not reported (detection evidence),moyenne,2026-12-08
 158.51.96.38,US,United States,397270,NetInformatik Inc.,scan:1;ssh:12,13,2026-11-21T15:55:01Z,2026-11-21T15:55:19Z,2026-11-21T16:28:21Z,moyenne,2026-11-21
 206.168.173.188,US,United States,397283,SPARKED HOST LLC,c2:3;scan:4,8,2026-11-22T05:30:50Z,2026-11-24T15:35:40Z,not reported (permanent ban),moyenne,2026-11-24
 104.238.110.208,US,United States,398101,"GoDaddy.com, LLC",exploit:4,4,2026-11-21T07:42:26Z,2026-11-23T15:54:16Z,2026-11-21T08:27:11Z,haute,2026-11-23

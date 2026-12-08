@@ -1,6 +1,6 @@
 # 🇺🇸 United States
 
-**3632** malicious IP(s) across **116** network(s).
+**3634** malicious IP(s) across **116** network(s).
 
 | ASN | Owner | IPs | Activity |
 |---|---|---:|---|
@@ -8,7 +8,7 @@
 | [AS398324](AS398324_Censys-Inc/) | Censys, Inc. | 415 | Port scanning (21158), Known botnet / C2 infrastructure (3990), Abusive HTTP requests (96), Exploitation attempt (CVE / RCE / injection) (79), Web injection payload blocked by WAF (2) |
 | [AS14618](AS14618_Amazon-com-Inc/) | Amazon.com, Inc. | 409 | Port scanning (7443), Known botnet / C2 infrastructure (2405), Exploitation attempt (CVE / RCE / injection) (1799), Web injection payload blocked by WAF (1202), Abusive HTTP requests (734) |
 | [AS45102](AS45102_Alibaba-US-Technology-Co-Ltd/) | Alibaba (US) Technology Co., Ltd. | 196 | Port scanning (1438), Known botnet / C2 infrastructure (1035), Abusive HTTP requests (1) |
-| [AS396982](AS396982_Google-LLC/) | Google LLC | 159 | Abusive HTTP requests (4868), Port scanning (4152), Known botnet / C2 infrastructure (696), Web injection payload blocked by WAF (211), Exploitation attempt (CVE / RCE / injection) (2) |
+| [AS396982](AS396982_Google-LLC/) | Google LLC | 160 | Abusive HTTP requests (4881), Port scanning (4153), Known botnet / C2 infrastructure (696), Web injection payload blocked by WAF (211), Exploitation attempt (CVE / RCE / injection) (2) |
 | [AS63949](AS63949_Akamai-Technologies-Inc/) | Akamai Technologies, Inc. | 144 | Port scanning (11092), Known botnet / C2 infrastructure (485), Web injection payload blocked by WAF (19), Exploitation attempt (CVE / RCE / injection) (15), Abusive HTTP requests (10), SSH brute force (3) |
 | [AS14061](AS14061_DigitalOcean-LLC/) | DigitalOcean, LLC | 126 | Port scanning (8765), Known botnet / C2 infrastructure (568), SSH brute force (108), Exploitation attempt (CVE / RCE / injection) (106), Abusive HTTP requests (53), Web injection payload blocked by WAF (18) |
 | [AS21859](AS21859_Zenlayer-Inc/) | Zenlayer Inc | 124 | Port scanning (1162), Known botnet / C2 infrastructure (812), Abusive HTTP requests (4), Exploitation attempt (CVE / RCE / injection) (4) |
@@ -46,6 +46,7 @@
 | [AS11232](AS11232_Midcontinent-Communications/) | Midcontinent Communications | 2 | Port scanning (8), Known botnet / C2 infrastructure (4), Exploitation attempt (CVE / RCE / injection) (2) |
 | [AS14315](AS14315_1GSERVERS-LLC/) | 1GSERVERS, LLC | 2 | Port scanning (58), Known botnet / C2 infrastructure (22) |
 | [AS19108](AS19108_Suddenlink-Communications/) | Suddenlink Communications | 2 | Port scanning (17), Known botnet / C2 infrastructure (16), SSH brute force (6) |
+| [AS198364](AS198364_BANATSYNC-SRL/) | BANATSYNC SRL | 2 | SSH brute force (151) |
 | [AS20001](AS20001_Charter-Communications-Inc/) | Charter Communications Inc | 2 | Known botnet / C2 infrastructure (13), Port scanning (9), SSH brute force (8) |
 | [AS20115](AS20115_Charter-Communications/) | Charter Communications | 2 | Port scanning (33), SSH brute force (17), Known botnet / C2 infrastructure (11) |
 | [AS20473](AS20473_The-Constant-Company-LLC/) | The Constant Company, LLC | 2 | Known botnet / C2 infrastructure (3), Abusive HTTP requests (2), Port scanning (1) |
@@ -77,7 +78,6 @@
 | [AS1643](AS1643_Brockway-Television-Inc/) | Brockway Television Inc. | 1 | Exploitation attempt (CVE / RCE / injection) (4) |
 | [AS16591](AS16591_Google-Fiber-Inc/) | Google Fiber Inc. | 1 | Port scanning (6), Known botnet / C2 infrastructure (5), SSH brute force (4) |
 | [AS16863](AS16863_Home-Telephone-Company-Inc/) | Home Telephone Company, Inc. | 1 | Known botnet / C2 infrastructure (5), Port scanning (4), SSH brute force (3) |
-| [AS198364](AS198364_BANATSYNC-SRL/) | BANATSYNC SRL | 1 | SSH brute force (115) |
 | [AS203861](AS203861_Miteflux-Technologies-Ltd/) | Miteflux Technologies Ltd | 1 | Port scanning (4), Known botnet / C2 infrastructure (4) |
 | [AS208951](AS208951_ITGLOBAL-COM-NL-B-V/) | ITGLOBAL.COM NL B.V. | 1 | Port scanning (19), Known botnet / C2 infrastructure (3) |
 | [AS211273](AS211273_Cloud-Software-FZCO/) | Cloud Software - FZCO | 1 | SSH brute force (19) |

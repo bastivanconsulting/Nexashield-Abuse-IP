@@ -4765,6 +4765,7 @@
 77.239.124.49:nexashield
 77.239.124.50:nexashield
 77.239.124.61:nexashield
+77.239.124.62:nexashield
 77.239.124.63:nexashield
 77.239.124.64:nexashield
 77.239.124.65:nexashield
@@ -9022,6 +9023,7 @@
 216.137.98.132:nexashield
 216.164.196.2:nexashield
 216.180.246.12:nexashield
+216.180.246.19:nexashield
 216.180.246.21:nexashield
 216.180.246.34:nexashield
 216.180.246.35:nexashield
