@@ -5960,6 +5960,7 @@
 101.53.224.18:nexashield
 101.53.235.246:nexashield
 101.91.126.150:nexashield
+101.168.23.127:nexashield
 101.200.242.201:nexashield
 101.245.71.219:nexashield
 102.38.3.104:nexashield

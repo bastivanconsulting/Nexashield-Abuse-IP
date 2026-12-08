@@ -46,7 +46,7 @@
 | [AS11232](AS11232_Midcontinent-Communications/) | Midcontinent Communications | 2 | Port scanning (8), Known botnet / C2 infrastructure (4), Exploitation attempt (CVE / RCE / injection) (2) |
 | [AS14315](AS14315_1GSERVERS-LLC/) | 1GSERVERS, LLC | 2 | Port scanning (58), Known botnet / C2 infrastructure (22) |
 | [AS19108](AS19108_Suddenlink-Communications/) | Suddenlink Communications | 2 | Port scanning (17), Known botnet / C2 infrastructure (16), SSH brute force (6) |
-| [AS198364](AS198364_BANATSYNC-SRL/) | BANATSYNC SRL | 2 | SSH brute force (151) |
+| [AS198364](AS198364_BANATSYNC-SRL/) | BANATSYNC SRL | 2 | SSH brute force (165) |
 | [AS20001](AS20001_Charter-Communications-Inc/) | Charter Communications Inc | 2 | Known botnet / C2 infrastructure (13), Port scanning (9), SSH brute force (8) |
 | [AS20115](AS20115_Charter-Communications/) | Charter Communications | 2 | Port scanning (33), SSH brute force (17), Known botnet / C2 infrastructure (11) |
 | [AS20473](AS20473_The-Constant-Company-LLC/) | The Constant Company, LLC | 2 | Known botnet / C2 infrastructure (3), Abusive HTTP requests (2), Port scanning (1) |

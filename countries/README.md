@@ -10,7 +10,7 @@
 | [🇦🇴 Angola](AO_Angola/) | 1 |
 | [🇦🇷 Argentina](AR_Argentina/) | 6 |
 | [🇦🇹 Austria](AT_Austria/) | 2 |
-| [🇦🇺 Australia](AU_Australia/) | 19 |
+| [🇦🇺 Australia](AU_Australia/) | 20 |
 | [🇦🇿 Azerbaijan](AZ_Azerbaijan/) | 1 |
 | [🇧🇦 Bosnia and Herzegovina](BA_Bosnia-and-Herzegovina/) | 1 |
 | [🇧🇩 Bangladesh](BD_Bangladesh/) | 9 |

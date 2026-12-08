@@ -47696,6 +47696,14 @@
   "origin": "lists"
  },
  {
+  "value": "101.168.23.127",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
   "value": "101.200.242.201",
   "scope": "Ip",
   "type": "ban",

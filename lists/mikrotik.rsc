@@ -5962,6 +5962,7 @@
 /ip firewall address-list add list=nexashield-abuse address=101.53.224.18 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=101.53.235.246 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=101.91.126.150 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=101.168.23.127 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=101.200.242.201 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=101.245.71.219 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=102.38.3.104 comment="NexaShield"

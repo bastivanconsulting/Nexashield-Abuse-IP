@@ -127869,7 +127869,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-12-08T12:32:37.000Z",
+   "modified": "2026-12-08T13:27:59.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127877,7 +127877,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (1257), Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (1343), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
     "scan",
@@ -128299,7 +128299,7 @@
    "id": "indicator--e6ef3a09-a3d8-5a44-b14e-014c8ecd51a5",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-12-08T12:15:12.000Z",
-   "modified": "2026-12-08T12:28:50.000Z",
+   "modified": "2026-12-08T12:39:25.000Z",
    "name": "NexaShield abuse IP 77.239.124.62",
    "indicator_types": [
     "malicious-activity"
@@ -128307,7 +128307,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.62']",
    "pattern_type": "stix",
    "valid_from": "2026-12-08T12:15:12.000Z",
-   "description": "United States - AS198364 BANATSYNC SRL - SSH brute force (36)",
+   "description": "United States - AS198364 BANATSYNC SRL - SSH brute force (50)",
    "labels": [
     "ssh"
    ],
@@ -160479,6 +160479,32 @@
    "description": "China - AS4811 China Telecom (Group) - SSH brute force (12), Port scanning (1)",
    "labels": [
     "scan",
+    "ssh"
+   ],
+   "confidence": 80,
+   "external_references": [
+    {
+     "source_name": "NexaShield Abuse IP",
+     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--462dc19d-6e7e-509d-8826-19ccf07fb073",
+   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
+   "created": "2026-12-08T13:06:46.000Z",
+   "modified": "2026-12-08T13:14:30.000Z",
+   "name": "NexaShield abuse IP 101.168.23.127",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '101.168.23.127']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-08T13:06:46.000Z",
+   "description": "Australia - AS1221 Telstra Limited - SSH brute force (46)",
+   "labels": [
     "ssh"
    ],
    "confidence": 80,
