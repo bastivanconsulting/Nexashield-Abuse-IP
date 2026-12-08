@@ -5,7 +5,7 @@
 | ASN | Owner | IPs | Activity |
 |---|---|---:|---|
 | [AS213412](AS213412_ONYPHE-SAS/) | ONYPHE SAS | 184 | Port scanning (10234), Known botnet / C2 infrastructure (2294), Exploitation attempt (CVE / RCE / injection) (14), SSH brute force (1) |
-| [AS198364](AS198364_BANATSYNC-SRL/) | BANATSYNC SRL | 80 | Port scanning (5269), SSH brute force (1412), Known botnet / C2 infrastructure (401), UDP exploit signature (5) |
+| [AS198364](AS198364_BANATSYNC-SRL/) | BANATSYNC SRL | 80 | Port scanning (5269), SSH brute force (1508), Known botnet / C2 infrastructure (401), UDP exploit signature (5) |
 | [AS209334](AS209334_Modat-B-V/) | Modat B.V. | 51 | Port scanning (9855), Known botnet / C2 infrastructure (479), Exploitation attempt (CVE / RCE / injection) (39), Abusive HTTP requests (6), SSH brute force (2) |
 | [AS396982](AS396982_Google-LLC/) | Google LLC | 26 | Abusive HTTP requests (762), Port scanning (586), Known botnet / C2 infrastructure (71), Web injection payload blocked by WAF (40) |
 | [AS16276](AS16276_OVH-SAS/) | OVH SAS | 18 | Port scanning (967), Known botnet / C2 infrastructure (117), Abusive HTTP requests (10), Exploitation attempt (CVE / RCE / injection) (2), Web injection payload blocked by WAF (2) |

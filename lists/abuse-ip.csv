@@ -1890,7 +1890,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 77.239.124.13,FR,France,198364,BANATSYNC SRL,c2:4;scan:21,26,2026-11-23T14:45:13Z,2026-11-24T14:44:36Z,not reported (permanent ban),moyenne,2026-11-24
 77.239.124.31,FR,France,198364,BANATSYNC SRL,c2:3;scan:3,6,2026-11-12T20:56:05Z,2026-11-23T02:54:50Z,not reported (permanent ban),moyenne,2026-11-23
 77.239.124.32,FR,France,198364,BANATSYNC SRL,c2:2;scan:2;ssh:2,8,2026-11-22T19:46:42Z,2026-11-25T03:30:37Z,not reported (permanent ban),haute,2026-11-25
-77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:906,914,2026-11-12T05:18:28Z,2026-12-08T08:35:44Z,not reported (permanent ban),haute,2026-12-08
+77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:1002,1010,2026-11-12T05:18:28Z,2026-12-08T09:30:14Z,not reported (permanent ban),haute,2026-12-08
 77.239.124.34,FR,France,198364,BANATSYNC SRL,scan:2;ssh:46,48,2026-11-09T21:02:42Z,2026-11-26T06:29:40Z,2026-11-11T17:05:53Z,haute,2026-11-26
 77.239.124.35,FR,France,198364,BANATSYNC SRL,c2:3;scan:4,7,2026-11-12T08:36:20Z,2026-11-22T20:28:57Z,not reported (permanent ban),moyenne,2026-11-22
 77.239.124.36,FR,France,198364,BANATSYNC SRL,ssh:26,26,2026-11-10T11:41:31Z,2026-11-10T12:15:09Z,2026-11-11T17:05:53Z,moyenne,2026-11-10
@@ -8307,6 +8307,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 185.226.198.5,US,United States,211680,"NSEC - Sistemas Informaticos, S.A.",c2:5;scan:5,12,2026-11-12T20:14:18Z,2026-11-24T19:31:07Z,not reported (permanent ban),moyenne,2026-11-24
 185.226.198.6,US,United States,211680,"NSEC - Sistemas Informaticos, S.A.",c2:7;scan:7,15,2026-11-11T11:51:37Z,2026-11-23T08:48:23Z,not reported (permanent ban),moyenne,2026-11-23
 185.226.198.7,US,United States,211680,"NSEC - Sistemas Informaticos, S.A.",c2:4;scan:6,15,2026-11-16T01:37:48Z,2026-11-25T17:38:45Z,not reported (permanent ban),moyenne,2026-11-25
+67.215.176.114,US,United States,212238,Datacamp Limited,scan:1;web:25,26,2026-12-08T09:08:18Z,2026-12-08T09:08:19Z,not reported (detection evidence),moyenne,2026-12-08
 84.233.212.3,US,United States,212238,Datacamp Limited,web:42,42,2026-11-22T09:44:32Z,2026-11-22T09:45:10Z,2026-11-22T10:27:14Z,moyenne,2026-11-22
 154.47.26.225,US,United States,212238,Datacamp Limited,scan:2,3,2026-11-22T02:12:56Z,2026-11-22T07:49:05Z,not reported (permanent ban),moyenne,2026-11-22
 178.156.241.170,US,United States,213230,Hetzner Online GmbH,waf:16;web:6,22,2026-11-14T17:01:53Z,2026-11-14T17:01:55Z,2026-11-14T18:25:18Z,moyenne,2026-11-14

@@ -32034,11 +32034,11 @@
   "categories": {
    "scan": 4,
    "c2": 4,
-   "ssh": 906
+   "ssh": 1002
   },
-  "events": 914,
+  "events": 1010,
   "first_seen": "2026-11-12T05:18:28Z",
-  "last_seen": "2026-12-08T08:35:44Z",
+  "last_seen": "2026-12-08T09:30:14Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
   "derniere_activite": "2026-12-08"
@@ -140462,6 +140462,23 @@
   "reported": "not reported (permanent ban)",
   "confiance": "moyenne",
   "derniere_activite": "2026-11-25"
+ },
+ {
+  "ip": "67.215.176.114",
+  "country_code": "US",
+  "country": "United States",
+  "asn": 212238,
+  "asn_org": "Datacamp Limited",
+  "categories": {
+   "web": 25,
+   "scan": 1
+  },
+  "events": 26,
+  "first_seen": "2026-12-08T09:08:18Z",
+  "last_seen": "2026-12-08T09:08:19Z",
+  "reported": "not reported (detection evidence)",
+  "confiance": "moyenne",
+  "derniere_activite": "2026-12-08"
  },
  {
   "ip": "84.233.212.3",

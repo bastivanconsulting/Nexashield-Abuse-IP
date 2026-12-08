@@ -1,6 +1,6 @@
 # 🇺🇸 United States
 
-**3631** malicious IP(s) across **116** network(s).
+**3632** malicious IP(s) across **116** network(s).
 
 | ASN | Owner | IPs | Activity |
 |---|---|---:|---|
@@ -40,6 +40,7 @@
 | [AS200391](AS200391_KREZ-999-EOOD/) | KREZ 999 EOOD | 3 | Port scanning (1031), Known botnet / C2 infrastructure (26) |
 | [AS207043](AS207043_DEDIK-SERVICES-LIMITED/) | DEDIK SERVICES LIMITED | 3 | Exploitation attempt (CVE / RCE / injection) (15) |
 | [AS211607](AS211607_Securitytrails-LLC/) | Securitytrails, LLC | 3 | Port scanning (187) |
+| [AS212238](AS212238_Datacamp-Limited/) | Datacamp Limited | 3 | Abusive HTTP requests (67), Port scanning (3) |
 | [AS53667](AS53667_FranTech-Solutions/) | FranTech Solutions | 3 | Port scanning (276), Known botnet / C2 infrastructure (25) |
 | [AS9009](AS9009_M247-Europe-SRL/) | M247 Europe SRL | 3 | SSH brute force (43), Port scanning (41), Known botnet / C2 infrastructure (7) |
 | [AS11232](AS11232_Midcontinent-Communications/) | Midcontinent Communications | 2 | Port scanning (8), Known botnet / C2 infrastructure (4), Exploitation attempt (CVE / RCE / injection) (2) |
@@ -48,7 +49,6 @@
 | [AS20001](AS20001_Charter-Communications-Inc/) | Charter Communications Inc | 2 | Known botnet / C2 infrastructure (13), Port scanning (9), SSH brute force (8) |
 | [AS20115](AS20115_Charter-Communications/) | Charter Communications | 2 | Port scanning (33), SSH brute force (17), Known botnet / C2 infrastructure (11) |
 | [AS20473](AS20473_The-Constant-Company-LLC/) | The Constant Company, LLC | 2 | Known botnet / C2 infrastructure (3), Abusive HTTP requests (2), Port scanning (1) |
-| [AS212238](AS212238_Datacamp-Limited/) | Datacamp Limited | 2 | Abusive HTTP requests (42), Port scanning (2) |
 | [AS22773](AS22773_Cox-Communications-Inc/) | Cox Communications Inc. | 2 | SSH brute force (7), Known botnet / C2 infrastructure (6), Port scanning (4) |
 | [AS23470](AS23470_ReliableSite-Net-LLC/) | ReliableSite.Net LLC | 2 | Exploitation attempt (CVE / RCE / injection) (10), Port scanning (9), Known botnet / C2 infrastructure (5) |
 | [AS26666](AS26666_Interserver-Inc/) | Interserver, Inc | 2 | Port scanning (29), Known botnet / C2 infrastructure (9) |

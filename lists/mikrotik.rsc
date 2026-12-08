@@ -4613,6 +4613,7 @@
 /ip firewall address-list add list=nexashield-abuse address=66.240.236.116 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=66.240.236.119 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=67.205.163.77 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=67.215.176.114 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=68.69.177.101 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=68.69.177.102 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=68.183.9.16 comment="NexaShield"
