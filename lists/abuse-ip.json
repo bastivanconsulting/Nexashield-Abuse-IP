@@ -32034,11 +32034,11 @@
   "categories": {
    "scan": 4,
    "c2": 4,
-   "ssh": 686
+   "ssh": 700
   },
-  "events": 694,
+  "events": 708,
   "first_seen": "2026-11-12T05:18:28Z",
-  "last_seen": "2026-12-08T06:15:59Z",
+  "last_seen": "2026-12-08T06:26:16Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
   "derniere_activite": "2026-12-08"
