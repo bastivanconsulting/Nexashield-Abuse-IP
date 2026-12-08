@@ -1890,7 +1890,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 77.239.124.13,FR,France,198364,BANATSYNC SRL,c2:4;scan:21,26,2026-11-23T14:45:13Z,2026-11-24T14:44:36Z,not reported (permanent ban),haute,2026-11-24
 77.239.124.31,FR,France,198364,BANATSYNC SRL,c2:3;scan:3,6,2026-11-12T20:56:05Z,2026-11-23T02:54:50Z,not reported (permanent ban),haute,2026-11-23
 77.239.124.32,FR,France,198364,BANATSYNC SRL,c2:2;scan:2;ssh:2,8,2026-11-22T19:46:42Z,2026-11-25T03:30:37Z,not reported (permanent ban),haute,2026-11-25
-77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:361,369,2026-11-12T05:18:28Z,2026-12-08T02:25:53Z,not reported (permanent ban),haute,2026-12-08
+77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:454,462,2026-11-12T05:18:28Z,2026-12-08T03:32:58Z,not reported (permanent ban),haute,2026-12-08
 77.239.124.34,FR,France,198364,BANATSYNC SRL,scan:2;ssh:46,48,2026-11-09T21:02:42Z,2026-11-26T06:29:40Z,2026-11-11T17:05:53Z,haute,2026-11-26
 77.239.124.35,FR,France,198364,BANATSYNC SRL,c2:3;scan:4,7,2026-11-12T08:36:20Z,2026-11-22T20:28:57Z,not reported (permanent ban),haute,2026-11-22
 77.239.124.36,FR,France,198364,BANATSYNC SRL,ssh:26,26,2026-11-10T11:41:31Z,2026-11-10T12:15:09Z,2026-11-11T17:05:53Z,moyenne,2026-11-10
@@ -4975,6 +4975,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 87.251.64.82,PL,Poland,212835,Shesternin Vladimir Anatolievich,scan:34;web:2,45,2026-11-12T01:31:55Z,2026-11-14T21:56:54Z,not reported (permanent ban),haute,2026-11-14
 38.107.95.228,PR,Puerto Rico,21559,OSNET Wireless,exploit:2;scan:2,6,2026-11-11T20:03:59Z,2026-11-11T22:44:03Z,not reported (permanent ban),haute,2026-11-11
 45.13.212.209,PR,Puerto Rico,215929,Data Campus Limited,c2:11;scan:23,35,2026-11-18T02:43:15Z,2026-11-25T10:05:05Z,not reported (permanent ban),haute,2026-11-25
+85.240.193.104,PT,Portugal,3243,SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.,ssh:22,22,2026-12-08T03:16:49Z,2026-12-08T03:29:36Z,not reported (detection evidence),moyenne,2026-12-08
 87.103.126.54,PT,Portugal,12353,Vodafone Portugal - Communicacoes Pessoais S.A.,c2:11;ssh:11,31,2026-11-18T11:31:24Z,2026-11-25T14:39:38Z,not reported (permanent ban),haute,2026-11-25
 31.129.22.45,PT,Portugal,215540,GLOBAL CONNECTIVITY SOLUTIONS LLP,scan:19,28,2026-11-11T19:07:37Z,2026-11-17T02:32:45Z,not reported (permanent ban),haute,2026-11-17
 92.84.21.186,RO,Romania,9050,Orange Romania S.A.,c2:3;scan:2;ssh:3,9,2026-11-22T06:59:27Z,2026-11-25T16:36:04Z,not reported (permanent ban),haute,2026-11-25

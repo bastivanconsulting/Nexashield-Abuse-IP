@@ -5213,6 +5213,7 @@
 /ip firewall address-list add list=nexashield-abuse address=85.217.149.74 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=85.239.151.34 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=85.239.151.42 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=85.240.193.104 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=86.54.31.32 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=86.54.31.34 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=86.54.31.36 comment="NexaShield"

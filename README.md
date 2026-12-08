@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IP%20malveillantes-9149-dc2626?style=flat&labelColor=080f12" alt="IP">
+  <img src="https://img.shields.io/badge/IP%20malveillantes-9150-dc2626?style=flat&labelColor=080f12" alt="IP">
   <img src="https://img.shields.io/badge/pays-99-2563eb?style=flat&labelColor=080f12" alt="Pays">
   <img src="https://img.shields.io/badge/mise%20à%20jour-2026--12--08-1fa669?style=flat&labelColor=080f12" alt="Mise à jour">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9149 IP, 99 pays, 775 réseaux, 588579 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9150 IP, 99 pays, 776 réseaux, 588694 événements">
 </picture>
 
 > [!TIP]
@@ -61,9 +61,9 @@
 | Usage | Liste | IP |
 |---|---|---:|
 | **Blocage automatique** (pare-feu en production, risque de faux positif minimal) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) | 8226 |
-| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 7 |
-| Blocage large, activité récente | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9149 · 9149 |
-| Journalisation, chasse, SIEM, historique complet | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9149 |
+| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 8 |
+| Blocage large, activité récente | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9150 · 9150 |
+| Journalisation, chasse, SIEM, historique complet | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9150 |
 
 Vérifier un téléchargement : `sha256sum -c --ignore-missing SHA256SUMS` dans un dossier contenant [`lists/SHA256SUMS`](lists/SHA256SUMS). D'où viennent les adresses, seuils de preuve, exclusions et durée de vie : **[méthodologie](docs/METHODOLOGIE.md)**.
 
@@ -201,7 +201,7 @@ Le dépôt recense 9149 adresses IP réparties sur 99 pays et 775 réseaux ASN, 
 |---|---:|
 | Balayage de ports | 8449 |
 | Infrastructure botnet / C2 connue | 6903 |
-| Force brute SSH | 708 |
+| Force brute SSH | 709 |
 | Requêtes HTTP abusives | 592 |
 | Exploitation (CVE, RCE, injection) | 514 |
 | Charge d'injection bloquée par le WAF | 213 |

@@ -1,0 +1,16 @@
+{
+  "ip": "85.240.193.104",
+  "country_code": "PT",
+  "country": "Portugal",
+  "asn": 3243,
+  "asn_org": "SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.",
+  "categories": {
+    "ssh": 22
+  },
+  "events": 22,
+  "first_seen": "2026-12-08T03:16:49Z",
+  "last_seen": "2026-12-08T03:29:36Z",
+  "reported": "not reported (detection evidence)",
+  "confiance": "moyenne",
+  "derniere_activite": "2026-12-08"
+}

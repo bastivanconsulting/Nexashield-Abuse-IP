@@ -7,11 +7,11 @@
   "categories": {
     "scan": 4,
     "c2": 4,
-    "ssh": 361
+    "ssh": 454
   },
-  "events": 369,
+  "events": 462,
   "first_seen": "2026-11-12T05:18:28Z",
-  "last_seen": "2026-12-08T02:25:53Z",
+  "last_seen": "2026-12-08T03:32:58Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
   "derniere_activite": "2026-12-08"

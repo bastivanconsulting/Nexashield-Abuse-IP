@@ -78,7 +78,7 @@
 | [🇵🇰 Pakistan](PK_Pakistan/) | 28 |
 | [🇵🇱 Poland](PL_Poland/) | 24 |
 | [🇵🇷 Puerto Rico](PR_Puerto-Rico/) | 2 |
-| [🇵🇹 Portugal](PT_Portugal/) | 2 |
+| [🇵🇹 Portugal](PT_Portugal/) | 3 |
 | [🇷🇴 Romania](RO_Romania/) | 8 |
 | [🇷🇸 Serbia](RS_Serbia/) | 1 |
 | [🇷🇺 Russia](RU_Russia/) | 79 |

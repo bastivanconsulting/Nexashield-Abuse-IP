@@ -5211,6 +5211,7 @@
 85.217.149.74:nexashield
 85.239.151.34:nexashield
 85.239.151.42:nexashield
+85.240.193.104:nexashield
 86.54.31.32:nexashield
 86.54.31.34:nexashield
 86.54.31.36:nexashield

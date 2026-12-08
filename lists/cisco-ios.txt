@@ -5213,6 +5213,7 @@ object-group network NEXASHIELD-ABUSE
  host 85.217.149.74
  host 85.239.151.34
  host 85.239.151.42
+ host 85.240.193.104
  host 86.54.31.32
  host 86.54.31.34
  host 86.54.31.36
