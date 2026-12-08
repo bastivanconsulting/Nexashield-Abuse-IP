@@ -7720,6 +7720,7 @@ object-group network NEXASHIELD-ABUSE
  network-object host 174.138.73.228
  network-object host 174.138.87.36
  network-object host 175.6.54.250
+ network-object host 175.107.228.78
  network-object host 175.195.238.137
  network-object host 175.203.61.49
  network-object host 175.206.113.91

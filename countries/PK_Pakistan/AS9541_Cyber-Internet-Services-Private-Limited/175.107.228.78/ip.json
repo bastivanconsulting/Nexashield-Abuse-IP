@@ -1,0 +1,16 @@
+{
+  "ip": "175.107.228.78",
+  "country_code": "PK",
+  "country": "Pakistan",
+  "asn": 9541,
+  "asn_org": "Cyber Internet Services (Private) Limited",
+  "categories": {
+    "web": 1
+  },
+  "events": 1,
+  "first_seen": "2026-12-08T22:21:07Z",
+  "last_seen": "2026-12-08T22:21:07Z",
+  "reported": "not reported (detection evidence)",
+  "confiance": "moyenne",
+  "derniere_activite": "2026-12-08"
+}

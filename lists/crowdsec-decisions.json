@@ -61760,6 +61760,14 @@
   "origin": "lists"
  },
  {
+  "value": "175.107.228.78",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
   "value": "175.195.238.137",
   "scope": "Ip",
   "type": "ban",

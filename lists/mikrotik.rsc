@@ -7720,6 +7720,7 @@
 /ip firewall address-list add list=nexashield-abuse address=174.138.73.228 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=174.138.87.36 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=175.6.54.250 comment="NexaShield"
+/ip firewall address-list add list=nexashield-abuse address=175.107.228.78 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=175.195.238.137 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=175.203.61.49 comment="NexaShield"
 /ip firewall address-list add list=nexashield-abuse address=175.206.113.91 comment="NexaShield"
