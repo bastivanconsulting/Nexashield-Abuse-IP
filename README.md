@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IP%20malveillantes-9152-dc2626?style=flat&labelColor=080f12" alt="IP">
+  <img src="https://img.shields.io/badge/IP%20malveillantes-9153-dc2626?style=flat&labelColor=080f12" alt="IP">
   <img src="https://img.shields.io/badge/pays-99-2563eb?style=flat&labelColor=080f12" alt="Pays">
   <img src="https://img.shields.io/badge/mise%20à%20jour-2026--12--08-1fa669?style=flat&labelColor=080f12" alt="Mise à jour">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9152 IP, 99 pays, 776 réseaux, 589408 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9153 IP, 99 pays, 776 réseaux, 589493 événements">
 </picture>
 
 > [!TIP]
@@ -61,9 +61,9 @@
 | Usage | Liste | IP |
 |---|---|---:|
 | **Blocage automatique** (pare-feu en production, risque de faux positif minimal) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) | 2178 |
-| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 12 |
-| Blocage large, activité récente | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9152 · 9152 |
-| Journalisation, chasse, SIEM, historique complet | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9152 |
+| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 13 |
+| Blocage large, activité récente | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9153 · 9153 |
+| Journalisation, chasse, SIEM, historique complet | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9153 |
 
 Vérifier un téléchargement : `sha256sum -c --ignore-missing SHA256SUMS` dans un dossier contenant [`lists/SHA256SUMS`](lists/SHA256SUMS). D'où viennent les adresses, seuils de preuve, exclusions et durée de vie : **[méthodologie](docs/METHODOLOGIE.md)**.
 
@@ -154,11 +154,11 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Sur la période observée, le dépôt recense 589408 événements générés par 9152 adresses IP réparties sur 99 pays et 776 réseaux ASN, avec une dernière activité enregistrée le 2026-12-08. Les principales origines géographiques incluent les États-Unis avec 3632 adresses, le Royaume-Uni avec 1041 et les Pays-Bas avec 745. Les natures d'événements dominantes sont le balayage de ports avec 8450 adresses et l'infrastructure botnet ou C2 connue avec 6903 adresses.
+Le dépôt recense 9153 adresses IP réparties sur 99 pays et 776 réseaux ASN, pour un total de 589493 événements jusqu'au 2026-12-08. Les activités observées se concentrent majoritairement sur le balayage de ports et les infrastructures botnet ou C2 connues. Les principaux pays représentés sont les États-Unis, le Royaume-Uni et les Pays-Bas.
 
-- Les réseaux les plus représentés sont AS8075 (Microsoft Corporation) avec 1219 adresses, AS25369 (Hydra Communications Ltd) avec 1017 et AS45102 (Alibaba US Technology Co., Ltd.) avec 686.
-- Parmi les autres natures observées figurent la force brute SSH (710), les requêtes HTTP abusives (593) et l'exploitation (CVE, RCE, injection) avec 514 adresses.
-- On relève également 213 charges d'injection bloquées par le WAF, 82 réseaux listés Spamhaus DROP, 2 signatures d'exploit UDP et 1 force brute SMTP/IMAP.
+- Principaux pays : États-Unis (3632), Royaume-Uni (1041), Pays-Bas (745), Allemagne (664)
+- Principaux réseaux : AS8075 Microsoft Corporation (1219), AS25369 Hydra Communications Ltd (1017), AS45102 Alibaba US Technology Co., Ltd. (686)
+- Natures d'événements : Balayage de ports (8450), Infrastructure botnet / C2 connue (6903), Force brute SSH (710), Exploitation (CVE, RCE, injection) (514)
 
 <sub>Synthèse générée automatiquement le 2026-12-08 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 
@@ -202,7 +202,7 @@ Sur la période observée, le dépôt recense 589408 événements générés par
 | Balayage de ports | 8450 |
 | Infrastructure botnet / C2 connue | 6903 |
 | Force brute SSH | 710 |
-| Requêtes HTTP abusives | 593 |
+| Requêtes HTTP abusives | 594 |
 | Exploitation (CVE, RCE, injection) | 514 |
 | Charge d'injection bloquée par le WAF | 213 |
 | Réseau listé Spamhaus DROP | 82 |

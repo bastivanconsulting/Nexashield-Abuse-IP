@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/malicious%20IPs-9152-dc2626?style=flat&labelColor=080f12" alt="IPs">
+  <img src="https://img.shields.io/badge/malicious%20IPs-9153-dc2626?style=flat&labelColor=080f12" alt="IPs">
   <img src="https://img.shields.io/badge/countries-99-2563eb?style=flat&labelColor=080f12" alt="Countries">
   <img src="https://img.shields.io/badge/updated-2026--12--08-1fa669?style=flat&labelColor=080f12" alt="Updated">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-en-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9152 IPs, 99 countries, 776 networks, 589408 events">
+  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9153 IPs, 99 countries, 776 networks, 589493 events">
 </picture>
 
 > [!TIP]
@@ -61,9 +61,9 @@
 | Use | List | IPs |
 |---|---|---:|
 | **Automatic blocking** (production firewall, lowest false positive risk) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) (high confidence) | 2178 |
-| Block attackers active this week | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 12 |
-| Broad blocking, recent activity | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9152 · 9152 |
-| Logging, hunting, SIEM, full history | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9152 |
+| Block attackers active this week | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 13 |
+| Broad blocking, recent activity | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9153 · 9153 |
+| Logging, hunting, SIEM, full history | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9153 |
 
 Verify a download: `sha256sum -c --ignore-missing SHA256SUMS` in a folder holding [`lists/SHA256SUMS`](lists/SHA256SUMS). Where addresses come from, evidence thresholds, exclusions and lifetime: **[methodology](docs/METHODOLOGY.md)**.
 
@@ -189,7 +189,7 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx: **[full guide (FR) →](docs/INT
 | Port scanning | 8450 |
 | Known botnet / C2 infrastructure | 6903 |
 | SSH brute force | 710 |
-| Abusive HTTP requests | 593 |
+| Abusive HTTP requests | 594 |
 | Exploitation attempt (CVE / RCE / injection) | 514 |
 | Web injection payload blocked by WAF | 213 |
 | Spamhaus DROP-listed network | 82 |

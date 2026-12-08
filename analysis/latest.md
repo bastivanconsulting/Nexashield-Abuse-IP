@@ -1,5 +1,5 @@
-Sur la période observée, le dépôt recense 589408 événements générés par 9152 adresses IP réparties sur 99 pays et 776 réseaux ASN, avec une dernière activité enregistrée le 2026-12-08. Les principales origines géographiques incluent les États-Unis avec 3632 adresses, le Royaume-Uni avec 1041 et les Pays-Bas avec 745. Les natures d'événements dominantes sont le balayage de ports avec 8450 adresses et l'infrastructure botnet ou C2 connue avec 6903 adresses.
+Le dépôt recense 9153 adresses IP réparties sur 99 pays et 776 réseaux ASN, pour un total de 589493 événements jusqu'au 2026-12-08. Les activités observées se concentrent majoritairement sur le balayage de ports et les infrastructures botnet ou C2 connues. Les principaux pays représentés sont les États-Unis, le Royaume-Uni et les Pays-Bas.
 
-- Les réseaux les plus représentés sont AS8075 (Microsoft Corporation) avec 1219 adresses, AS25369 (Hydra Communications Ltd) avec 1017 et AS45102 (Alibaba US Technology Co., Ltd.) avec 686.
-- Parmi les autres natures observées figurent la force brute SSH (710), les requêtes HTTP abusives (593) et l'exploitation (CVE, RCE, injection) avec 514 adresses.
-- On relève également 213 charges d'injection bloquées par le WAF, 82 réseaux listés Spamhaus DROP, 2 signatures d'exploit UDP et 1 force brute SMTP/IMAP.
+- Principaux pays : États-Unis (3632), Royaume-Uni (1041), Pays-Bas (745), Allemagne (664)
+- Principaux réseaux : AS8075 Microsoft Corporation (1219), AS25369 Hydra Communications Ltd (1017), AS45102 Alibaba US Technology Co., Ltd. (686)
+- Natures d'événements : Balayage de ports (8450), Infrastructure botnet / C2 connue (6903), Force brute SSH (710), Exploitation (CVE, RCE, injection) (514)

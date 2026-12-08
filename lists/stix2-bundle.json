@@ -127869,7 +127869,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-12-08T09:30:14.000Z",
+   "modified": "2026-12-08T10:34:45.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127877,7 +127877,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (1002), Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (1086), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
     "scan",
@@ -160374,6 +160374,32 @@
    "labels": [
     "scan",
     "ssh"
+   ],
+   "confidence": 80,
+   "external_references": [
+    {
+     "source_name": "NexaShield Abuse IP",
+     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8b98a24a-ddd2-59c3-98a6-360d2a0d63f3",
+   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
+   "created": "2026-12-08T09:59:12.000Z",
+   "modified": "2026-12-08T09:59:12.000Z",
+   "name": "NexaShield abuse IP 101.53.224.18",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '101.53.224.18']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-08T09:59:12.000Z",
+   "description": "Pakistan - AS9541 Cyber Internet Services (Private) Limited - Abusive HTTP requests (1)",
+   "labels": [
+    "web"
    ],
    "confidence": 80,
    "external_references": [
