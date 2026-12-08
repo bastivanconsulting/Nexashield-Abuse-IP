@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9151 IP, 99 pays, 776 réseaux, 589003 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9151 IP, 99 pays, 776 réseaux, 589099 événements">
 </picture>
 
 > [!TIP]
@@ -154,7 +154,7 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Au 2026-12-08, le dépôt recense 589003 événements issus de 9151 adresses IP réparties sur 99 pays et 776 réseaux ASN. Les origines géographiques les plus représentées sont les États-Unis avec
+Le dépôt recense 9151 adresses IP réparties sur 99 pays et 776 réseaux ASN, pour un total de 589099 événements au 2026-12-08. Les principales natures observées sont le balayage de ports avec 8449 IP et l'infrastructure botnet / C2 connue
 
 <sub>Synthèse générée automatiquement le 2026-12-08 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 

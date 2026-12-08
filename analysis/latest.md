@@ -1,1 +1,1 @@
-Au 2026-12-08, le dépôt recense 589003 événements issus de 9151 adresses IP réparties sur 99 pays et 776 réseaux ASN. Les origines géographiques les plus représentées sont les États-Unis avec
+Le dépôt recense 9151 adresses IP réparties sur 99 pays et 776 réseaux ASN, pour un total de 589099 événements au 2026-12-08. Les principales natures observées sont le balayage de ports avec 8449 IP et l'infrastructure botnet / C2 connue
