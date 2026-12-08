@@ -32067,11 +32067,11 @@
   "categories": {
    "scan": 4,
    "c2": 4,
-   "ssh": 2154
+   "ssh": 2257
   },
-  "events": 2162,
+  "events": 2265,
   "first_seen": "2026-11-12T05:18:28Z",
-  "last_seen": "2026-12-08T22:31:10Z",
+  "last_seen": "2026-12-08T23:35:31Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
   "derniere_activite": "2026-12-08"
@@ -50858,15 +50858,16 @@
   "asn": 63949,
   "asn_org": "Akamai Technologies, Inc.",
   "categories": {
-   "scan": 4,
-   "c2": 2
+   "scan": 5,
+   "c2": 2,
+   "web": 24
   },
-  "events": 7,
+  "events": 32,
   "first_seen": "2026-11-11T07:46:36Z",
-  "last_seen": "2026-11-14T11:38:53Z",
+  "last_seen": "2026-12-08T23:19:20Z",
   "reported": "not reported (permanent ban)",
-  "confiance": "moyenne",
-  "derniere_activite": "2026-11-14"
+  "confiance": "haute",
+  "derniere_activite": "2026-12-08"
  },
  {
   "ip": "172.239.117.185",

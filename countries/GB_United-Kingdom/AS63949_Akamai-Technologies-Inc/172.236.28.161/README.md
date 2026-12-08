@@ -7,12 +7,12 @@
 | IP | `172.236.28.161` |
 | Country | United Kingdom (GB) |
 | ASN | AS63949 · Akamai Technologies, Inc. |
-| Activity | Port scanning (4), Known botnet / C2 infrastructure (2) |
-| Events | 7 |
+| Activity | Abusive HTTP requests (24), Port scanning (5), Known botnet / C2 infrastructure (2) |
+| Events | 32 |
 | First seen (UTC) | 2026-11-11T07:46:36Z |
-| Last seen (UTC) | 2026-11-14T11:38:53Z |
+| Last seen (UTC) | 2026-12-08T23:19:20Z |
 | Reported to network owner (UTC) | not reported (permanent ban) |
-| Confidence | moyenne |
+| Confidence | haute |
 
 This address was **not** reported to the network owner: it is listed on detection evidence only (see the methodology).
 

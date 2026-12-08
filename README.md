@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9160 IP, 99 pays, 778 réseaux, 590774 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9160 IP, 99 pays, 778 réseaux, 590902 événements">
 </picture>
 
 > [!TIP]
@@ -60,8 +60,8 @@
 
 | Usage | Liste | IP |
 |---|---|---:|
-| **Blocage automatique** (pare-feu en production, risque de faux positif minimal) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) | 2178 |
-| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 21 |
+| **Blocage automatique** (pare-feu en production, risque de faux positif minimal) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) | 2179 |
+| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 22 |
 | Blocage large, activité récente | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9160 · 9160 |
 | Journalisation, chasse, SIEM, historique complet | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9160 |
 
@@ -154,7 +154,11 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Le dépôt recense 9160 adresses IP réparties sur 99 pays et 778 réseaux ASN, pour un total de
+Le dépôt recense 9160 adresses IP réparties sur 99 pays et 778 réseaux ASN, pour un total de 590902 événements jusqu'au 2026-12-08. Les activités observées sont majoritairement du balayage de ports (8452 IP) et des infrastructures botnet ou C2 connues (6903 IP). Les principaux pays d'origine incluent les États-Unis (3634), le Royaume-Uni (1041) et les Pays-Bas (745).
+
+- Les réseaux les plus représentés sont AS8075 Microsoft Corporation (1219), AS25369 Hydra Communications Ltd (1017) et AS45102 Alibaba US Technology Co., Ltd. (686)
+- On relève également des tentatives de force brute SSH (713), des requêtes HTTP abusives (599) et des exploitations (514)
+- D'autres natures incluent des charges d'injection bloquées par le WAF (213), des réseaux listés Spamhaus DROP (82), une signature d'exploit UDP (2) et une force brute SMTP/IMAP (1)
 
 <sub>Synthèse générée automatiquement le 2026-12-08 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 
@@ -198,7 +202,7 @@ Le dépôt recense 9160 adresses IP réparties sur 99 pays et 778 réseaux ASN, 
 | Balayage de ports | 8452 |
 | Infrastructure botnet / C2 connue | 6903 |
 | Force brute SSH | 713 |
-| Requêtes HTTP abusives | 598 |
+| Requêtes HTTP abusives | 599 |
 | Exploitation (CVE, RCE, injection) | 514 |
 | Charge d'injection bloquée par le WAF | 213 |
 | Réseau listé Spamhaus DROP | 82 |

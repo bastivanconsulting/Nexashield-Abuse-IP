@@ -5,13 +5,14 @@
   "asn": 63949,
   "asn_org": "Akamai Technologies, Inc.",
   "categories": {
-    "scan": 4,
-    "c2": 2
+    "scan": 5,
+    "c2": 2,
+    "web": 24
   },
-  "events": 7,
+  "events": 32,
   "first_seen": "2026-11-11T07:46:36Z",
-  "last_seen": "2026-11-14T11:38:53Z",
+  "last_seen": "2026-12-08T23:19:20Z",
   "reported": "not reported (permanent ban)",
-  "confiance": "moyenne",
-  "derniere_activite": "2026-11-14"
+  "confiance": "haute",
+  "derniere_activite": "2026-12-08"
 }

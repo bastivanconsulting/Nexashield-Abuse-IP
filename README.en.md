@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-en-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9160 IPs, 99 countries, 778 networks, 590774 events">
+  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9160 IPs, 99 countries, 778 networks, 590902 events">
 </picture>
 
 > [!TIP]
@@ -60,8 +60,8 @@
 
 | Use | List | IPs |
 |---|---|---:|
-| **Automatic blocking** (production firewall, lowest false positive risk) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) (high confidence) | 2178 |
-| Block attackers active this week | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 21 |
+| **Automatic blocking** (production firewall, lowest false positive risk) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) (high confidence) | 2179 |
+| Block attackers active this week | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 22 |
 | Broad blocking, recent activity | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9160 · 9160 |
 | Logging, hunting, SIEM, full history | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9160 |
 
@@ -189,7 +189,7 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx: **[full guide (FR) →](docs/INT
 | Port scanning | 8452 |
 | Known botnet / C2 infrastructure | 6903 |
 | SSH brute force | 713 |
-| Abusive HTTP requests | 598 |
+| Abusive HTTP requests | 599 |
 | Exploitation attempt (CVE / RCE / injection) | 514 |
 | Web injection payload blocked by WAF | 213 |
 | Spamhaus DROP-listed network | 82 |

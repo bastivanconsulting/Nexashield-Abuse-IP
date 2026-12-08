@@ -127895,7 +127895,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-12-08T22:31:10.000Z",
+   "modified": "2026-12-08T23:35:31.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127903,7 +127903,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (2154), Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (2257), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
     "scan",
@@ -206480,7 +206480,7 @@
    "id": "indicator--013e943d-dd9b-5682-ad19-d7bbd821cf08",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-11T07:46:36.000Z",
-   "modified": "2026-11-14T11:38:53.000Z",
+   "modified": "2026-12-08T23:19:20.000Z",
    "name": "NexaShield abuse IP 172.236.28.161",
    "indicator_types": [
     "malicious-activity"
@@ -206488,10 +206488,11 @@
    "pattern": "[ipv4-addr:value = '172.236.28.161']",
    "pattern_type": "stix",
    "valid_from": "2026-11-11T07:46:36.000Z",
-   "description": "United Kingdom - AS63949 Akamai Technologies, Inc. - Port scanning (4), Known botnet / C2 infrastructure (2)",
+   "description": "United Kingdom - AS63949 Akamai Technologies, Inc. - Abusive HTTP requests (24), Port scanning (5), Known botnet / C2 infrastructure (2)",
    "labels": [
     "c2",
-    "scan"
+    "scan",
+    "web"
    ],
    "confidence": 80,
    "external_references": [

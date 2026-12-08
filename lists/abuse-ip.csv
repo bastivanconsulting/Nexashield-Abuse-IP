@@ -1892,7 +1892,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 77.239.124.13,FR,France,198364,BANATSYNC SRL,c2:4;scan:21,26,2026-11-23T14:45:13Z,2026-11-24T14:44:36Z,not reported (permanent ban),moyenne,2026-11-24
 77.239.124.31,FR,France,198364,BANATSYNC SRL,c2:3;scan:3,6,2026-11-12T20:56:05Z,2026-11-23T02:54:50Z,not reported (permanent ban),moyenne,2026-11-23
 77.239.124.32,FR,France,198364,BANATSYNC SRL,c2:2;scan:2;ssh:2,8,2026-11-22T19:46:42Z,2026-11-25T03:30:37Z,not reported (permanent ban),haute,2026-11-25
-77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:2154,2162,2026-11-12T05:18:28Z,2026-12-08T22:31:10Z,not reported (permanent ban),haute,2026-12-08
+77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:2257,2265,2026-11-12T05:18:28Z,2026-12-08T23:35:31Z,not reported (permanent ban),haute,2026-12-08
 77.239.124.34,FR,France,198364,BANATSYNC SRL,scan:2;ssh:46,48,2026-11-09T21:02:42Z,2026-11-26T06:29:40Z,2026-11-11T17:05:53Z,haute,2026-11-26
 77.239.124.35,FR,France,198364,BANATSYNC SRL,c2:3;scan:4,7,2026-11-12T08:36:20Z,2026-11-22T20:28:57Z,not reported (permanent ban),moyenne,2026-11-22
 77.239.124.36,FR,France,198364,BANATSYNC SRL,ssh:26,26,2026-11-10T11:41:31Z,2026-11-10T12:15:09Z,2026-11-11T17:05:53Z,moyenne,2026-11-10
@@ -3014,7 +3014,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 216.226.76.30,GB,United Kingdom,50219,LNK SYSTEMS MUNTENIA SRL,c2:23;scan:56,80,2026-11-11T10:12:09Z,2026-11-26T18:15:53Z,not reported (permanent ban),moyenne,2026-11-26
 5.102.169.102,GB,United Kingdom,50300,CustodianDC Limited,web:3,3,2026-11-25T14:40:02Z,2026-11-25T17:08:11Z,2026-11-25T18:28:44Z,moyenne,2026-11-25
 95.111.253.40,GB,United Kingdom,51167,Contabo GmbH,web:19,19,2026-11-21T05:53:31Z,2026-11-21T05:53:39Z,2026-11-21T06:26:19Z,moyenne,2026-11-21
-172.236.28.161,GB,United Kingdom,63949,"Akamai Technologies, Inc.",c2:2;scan:4,7,2026-11-11T07:46:36Z,2026-11-14T11:38:53Z,not reported (permanent ban),moyenne,2026-11-14
+172.236.28.161,GB,United Kingdom,63949,"Akamai Technologies, Inc.",c2:2;scan:5;web:24,32,2026-11-11T07:46:36Z,2026-12-08T23:19:20Z,not reported (permanent ban),haute,2026-12-08
 172.239.117.185,GB,United Kingdom,63949,"Akamai Technologies, Inc.",scan:4,5,2026-11-10T23:43:11Z,2026-11-11T09:56:39Z,not reported (permanent ban),moyenne,2026-11-11
 185.3.95.6,GB,United Kingdom,63949,"Akamai Technologies, Inc.",c2:4;scan:4,9,2026-11-19T20:11:09Z,2026-11-22T20:22:13Z,not reported (permanent ban),moyenne,2026-11-22
 101.36.97.70,GB,United Kingdom,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,c2:8;scan:16,28,2026-11-12T13:24:38Z,2026-11-26T13:57:52Z,not reported (permanent ban),moyenne,2026-11-26
