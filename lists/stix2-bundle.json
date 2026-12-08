@@ -127842,7 +127842,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-12-08T07:30:53.000Z",
+   "modified": "2026-12-08T08:35:44.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127850,7 +127850,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (796), Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (906), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
     "scan",
@@ -152976,7 +152976,7 @@
    "id": "indicator--d61e3071-67a8-5ffd-bf8a-ecfc96499596",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-11T11:05:01.000Z",
-   "modified": "2026-11-23T05:38:12.000Z",
+   "modified": "2026-12-08T08:31:03.000Z",
    "name": "NexaShield abuse IP 93.123.109.105",
    "indicator_types": [
     "malicious-activity"
@@ -152984,7 +152984,7 @@
    "pattern": "[ipv4-addr:value = '93.123.109.105']",
    "pattern_type": "stix",
    "valid_from": "2026-11-11T11:05:01.000Z",
-   "description": "Andorra - AS48090 TECHOFF SRV LIMITED - Web injection payload blocked by WAF (232), Port scanning (3), Known botnet / C2 infrastructure (2), Abusive HTTP requests (1)",
+   "description": "Andorra - AS48090 TECHOFF SRV LIMITED - Web injection payload blocked by WAF (232), Abusive HTTP requests (73), Port scanning (8), Known botnet / C2 infrastructure (2)",
    "labels": [
     "c2",
     "scan",

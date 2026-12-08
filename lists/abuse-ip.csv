@@ -42,7 +42,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 93.123.109.95,AD,Andorra,48090,TECHOFF SRV LIMITED,scan:659,720,2026-11-11T12:38:46Z,2026-11-26T18:03:33Z,not reported (permanent ban),haute,2026-11-26
 93.123.109.101,AD,Andorra,48090,TECHOFF SRV LIMITED,c2:3;scan:3;waf:68,78,2026-11-17T18:24:25Z,2026-11-25T20:41:23Z,not reported (permanent ban),haute,2026-11-25
 93.123.109.103,AD,Andorra,48090,TECHOFF SRV LIMITED,c2:1;scan:1,3,2026-11-25T22:08:41Z,2026-11-25T22:18:07Z,not reported (permanent ban),moyenne,2026-11-25
-93.123.109.105,AD,Andorra,48090,TECHOFF SRV LIMITED,c2:2;scan:3;waf:232;web:1,239,2026-11-11T11:05:01Z,2026-11-23T05:38:12Z,not reported (permanent ban),haute,2026-11-23
+93.123.109.105,AD,Andorra,48090,TECHOFF SRV LIMITED,c2:2;scan:8;waf:232;web:73,316,2026-11-11T11:05:01Z,2026-12-08T08:31:03Z,not reported (permanent ban),haute,2026-12-08
 93.123.109.107,AD,Andorra,48090,TECHOFF SRV LIMITED,c2:4;scan:7;web:19,31,2026-11-12T16:19:50Z,2026-11-20T09:41:44Z,not reported (permanent ban),haute,2026-11-20
 93.123.109.116,AD,Andorra,48090,TECHOFF SRV LIMITED,scan:4,5,2026-11-25T10:26:17Z,2026-11-25T17:55:23Z,not reported (permanent ban),moyenne,2026-11-25
 93.123.109.119,AD,Andorra,48090,TECHOFF SRV LIMITED,scan:13,16,2026-11-25T10:25:24Z,2026-11-25T18:55:17Z,not reported (permanent ban),moyenne,2026-11-25
@@ -1890,7 +1890,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 77.239.124.13,FR,France,198364,BANATSYNC SRL,c2:4;scan:21,26,2026-11-23T14:45:13Z,2026-11-24T14:44:36Z,not reported (permanent ban),moyenne,2026-11-24
 77.239.124.31,FR,France,198364,BANATSYNC SRL,c2:3;scan:3,6,2026-11-12T20:56:05Z,2026-11-23T02:54:50Z,not reported (permanent ban),moyenne,2026-11-23
 77.239.124.32,FR,France,198364,BANATSYNC SRL,c2:2;scan:2;ssh:2,8,2026-11-22T19:46:42Z,2026-11-25T03:30:37Z,not reported (permanent ban),haute,2026-11-25
-77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:796,804,2026-11-12T05:18:28Z,2026-12-08T07:30:53Z,not reported (permanent ban),haute,2026-12-08
+77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:906,914,2026-11-12T05:18:28Z,2026-12-08T08:35:44Z,not reported (permanent ban),haute,2026-12-08
 77.239.124.34,FR,France,198364,BANATSYNC SRL,scan:2;ssh:46,48,2026-11-09T21:02:42Z,2026-11-26T06:29:40Z,2026-11-11T17:05:53Z,haute,2026-11-26
 77.239.124.35,FR,France,198364,BANATSYNC SRL,c2:3;scan:4,7,2026-11-12T08:36:20Z,2026-11-22T20:28:57Z,not reported (permanent ban),moyenne,2026-11-22
 77.239.124.36,FR,France,198364,BANATSYNC SRL,ssh:26,26,2026-11-10T11:41:31Z,2026-11-10T12:15:09Z,2026-11-11T17:05:53Z,moyenne,2026-11-10

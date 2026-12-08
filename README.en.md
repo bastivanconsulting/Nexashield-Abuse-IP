@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-en-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9151 IPs, 99 countries, 776 networks, 589099 events">
+  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9151 IPs, 99 countries, 776 networks, 589286 events">
 </picture>
 
 > [!TIP]
@@ -61,7 +61,7 @@
 | Use | List | IPs |
 |---|---|---:|
 | **Automatic blocking** (production firewall, lowest false positive risk) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) (high confidence) | 2178 |
-| Block attackers active this week | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 10 |
+| Block attackers active this week | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 11 |
 | Broad blocking, recent activity | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9151 · 9151 |
 | Logging, hunting, SIEM, full history | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9151 |
 

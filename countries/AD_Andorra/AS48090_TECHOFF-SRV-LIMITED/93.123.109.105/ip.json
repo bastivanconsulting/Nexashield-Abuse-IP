@@ -5,15 +5,15 @@
   "asn": 48090,
   "asn_org": "TECHOFF SRV LIMITED",
   "categories": {
-    "scan": 3,
+    "scan": 8,
     "waf": 232,
     "c2": 2,
-    "web": 1
+    "web": 73
   },
-  "events": 239,
+  "events": 316,
   "first_seen": "2026-11-11T11:05:01Z",
-  "last_seen": "2026-11-23T05:38:12Z",
+  "last_seen": "2026-12-08T08:31:03Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
-  "derniere_activite": "2026-11-23"
+  "derniere_activite": "2026-12-08"
 }

@@ -47,7 +47,7 @@
 | [`93.123.109.95`](93.123.109.95/) | Port scanning (659) | 720 | 2026-11-26T18:03:33Z |
 | [`93.123.109.101`](93.123.109.101/) | Web injection payload blocked by WAF (68), Port scanning (3), Known botnet / C2 infrastructure (3) | 78 | 2026-11-25T20:41:23Z |
 | [`93.123.109.103`](93.123.109.103/) | Port scanning (1), Known botnet / C2 infrastructure (1) | 3 | 2026-11-25T22:18:07Z |
-| [`93.123.109.105`](93.123.109.105/) | Web injection payload blocked by WAF (232), Port scanning (3), Known botnet / C2 infrastructure (2), Abusive HTTP requests (1) | 239 | 2026-11-23T05:38:12Z |
+| [`93.123.109.105`](93.123.109.105/) | Web injection payload blocked by WAF (232), Abusive HTTP requests (73), Port scanning (8), Known botnet / C2 infrastructure (2) | 316 | 2026-12-08T08:31:03Z |
 | [`93.123.109.107`](93.123.109.107/) | Abusive HTTP requests (19), Port scanning (7), Known botnet / C2 infrastructure (4) | 31 | 2026-11-20T09:41:44Z |
 | [`93.123.109.116`](93.123.109.116/) | Port scanning (4) | 5 | 2026-11-25T17:55:23Z |
 | [`93.123.109.119`](93.123.109.119/) | Port scanning (13) | 16 | 2026-11-25T18:55:17Z |

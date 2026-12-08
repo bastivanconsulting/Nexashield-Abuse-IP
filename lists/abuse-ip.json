@@ -742,17 +742,17 @@
   "asn": 48090,
   "asn_org": "TECHOFF SRV LIMITED",
   "categories": {
-   "scan": 3,
+   "scan": 8,
    "waf": 232,
    "c2": 2,
-   "web": 1
+   "web": 73
   },
-  "events": 239,
+  "events": 316,
   "first_seen": "2026-11-11T11:05:01Z",
-  "last_seen": "2026-11-23T05:38:12Z",
+  "last_seen": "2026-12-08T08:31:03Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
-  "derniere_activite": "2026-11-23"
+  "derniere_activite": "2026-12-08"
  },
  {
   "ip": "93.123.109.107",
@@ -32034,11 +32034,11 @@
   "categories": {
    "scan": 4,
    "c2": 4,
-   "ssh": 796
+   "ssh": 906
   },
-  "events": 804,
+  "events": 914,
   "first_seen": "2026-11-12T05:18:28Z",
-  "last_seen": "2026-12-08T07:30:53Z",
+  "last_seen": "2026-12-08T08:35:44Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
   "derniere_activite": "2026-12-08"
