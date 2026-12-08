@@ -8,7 +8,7 @@
 | [`77.239.124.13`](77.239.124.13/) | Port scanning (21), Known botnet / C2 infrastructure (4) | 26 | 2026-11-24T14:44:36Z |
 | [`77.239.124.31`](77.239.124.31/) | Port scanning (3), Known botnet / C2 infrastructure (3) | 6 | 2026-11-23T02:54:50Z |
 | [`77.239.124.32`](77.239.124.32/) | Port scanning (2), Known botnet / C2 infrastructure (2), SSH brute force (2) | 8 | 2026-11-25T03:30:37Z |
-| [`77.239.124.33`](77.239.124.33/) | SSH brute force (1086), Port scanning (4), Known botnet / C2 infrastructure (4) | 1094 | 2026-12-08T10:34:45Z |
+| [`77.239.124.33`](77.239.124.33/) | SSH brute force (1163), Port scanning (4), Known botnet / C2 infrastructure (4) | 1171 | 2026-12-08T11:27:49Z |
 | [`77.239.124.34`](77.239.124.34/) | SSH brute force (46), Port scanning (2) | 48 | 2026-11-26T06:29:40Z |
 | [`77.239.124.35`](77.239.124.35/) | Port scanning (4), Known botnet / C2 infrastructure (3) | 7 | 2026-11-22T20:28:57Z |
 | [`77.239.124.36`](77.239.124.36/) | SSH brute force (26) | 26 | 2026-11-10T12:15:09Z |

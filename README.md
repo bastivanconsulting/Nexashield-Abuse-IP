@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9153 IP, 99 pays, 776 réseaux, 589493 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9153 IP, 99 pays, 776 réseaux, 589570 événements">
 </picture>
 
 > [!TIP]
@@ -154,11 +154,12 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Le dépôt recense 9153 adresses IP réparties sur 99 pays et 776 réseaux ASN, pour un total de 589493 événements jusqu'au 2026-12-08. Les activités observées se concentrent majoritairement sur le balayage de ports et les infrastructures botnet ou C2 connues. Les principaux pays représentés sont les États-Unis, le Royaume-Uni et les Pays-Bas.
+Le dépôt recense 9153 adresses IP réparties sur 99 pays et 776 réseaux ASN, pour un total de 589570 événements jusqu'au 2026-12-08. Les principales origines géographiques sont les États-Unis avec 3632 IP, le Royaume-Uni avec 1041 IP et les Pays-Bas avec 745 IP. Les natures d'événements dominantes sont le balayage de ports avec 8450 IP et l'infrastructure botnet ou C2 connue avec 6903 IP.
 
-- Principaux pays : États-Unis (3632), Royaume-Uni (1041), Pays-Bas (745), Allemagne (664)
-- Principaux réseaux : AS8075 Microsoft Corporation (1219), AS25369 Hydra Communications Ltd (1017), AS45102 Alibaba US Technology Co., Ltd. (686)
-- Natures d'événements : Balayage de ports (8450), Infrastructure botnet / C2 connue (6903), Force brute SSH (710), Exploitation (CVE, RCE, injection) (514)
+- Force brute SSH : 710 IP
+- Requêtes HTTP abusives : 594 IP
+- Exploitation (CVE, RCE, injection) : 514 IP
+- Autres activités incluent la charge d'injection bloquée par le WAF (213 IP), les réseaux listés Spamhaus DROP (82 IP), la signature d'exploit UDP (2 IP) et la force brute SMTP/IMAP (1 IP)
 
 <sub>Synthèse générée automatiquement le 2026-12-08 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 
