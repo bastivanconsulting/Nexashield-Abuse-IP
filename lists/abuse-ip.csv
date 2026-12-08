@@ -1891,7 +1891,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 77.239.124.13,FR,France,198364,BANATSYNC SRL,c2:4;scan:21,26,2026-11-23T14:45:13Z,2026-11-24T14:44:36Z,not reported (permanent ban),moyenne,2026-11-24
 77.239.124.31,FR,France,198364,BANATSYNC SRL,c2:3;scan:3,6,2026-11-12T20:56:05Z,2026-11-23T02:54:50Z,not reported (permanent ban),moyenne,2026-11-23
 77.239.124.32,FR,France,198364,BANATSYNC SRL,c2:2;scan:2;ssh:2,8,2026-11-22T19:46:42Z,2026-11-25T03:30:37Z,not reported (permanent ban),haute,2026-11-25
-77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:1343,1351,2026-11-12T05:18:28Z,2026-12-08T13:27:59Z,not reported (permanent ban),haute,2026-12-08
+77.239.124.33,FR,France,198364,BANATSYNC SRL,c2:4;scan:4;ssh:1435,1443,2026-11-12T05:18:28Z,2026-12-08T14:33:10Z,not reported (permanent ban),haute,2026-12-08
 77.239.124.34,FR,France,198364,BANATSYNC SRL,scan:2;ssh:46,48,2026-11-09T21:02:42Z,2026-11-26T06:29:40Z,2026-11-11T17:05:53Z,haute,2026-11-26
 77.239.124.35,FR,France,198364,BANATSYNC SRL,c2:3;scan:4,7,2026-11-12T08:36:20Z,2026-11-22T20:28:57Z,not reported (permanent ban),moyenne,2026-11-22
 77.239.124.36,FR,France,198364,BANATSYNC SRL,ssh:26,26,2026-11-10T11:41:31Z,2026-11-10T12:15:09Z,2026-11-11T17:05:53Z,moyenne,2026-11-10
@@ -3901,6 +3901,7 @@ ip,country_code,country,asn,asn_org,categories,events,first_seen,last_seen,repor
 14.33.96.3,KR,South Korea,4766,Korea Telecom,c2:3;scan:2;ssh:2,9,2026-11-22T08:06:14Z,2026-11-25T16:42:05Z,not reported (permanent ban),haute,2026-11-25
 14.51.12.142,KR,South Korea,4766,Korea Telecom,c2:6;scan:7;ssh:2,16,2026-11-21T18:03:14Z,2026-11-26T09:56:33Z,not reported (permanent ban),haute,2026-11-26
 14.55.141.2,KR,South Korea,4766,Korea Telecom,scan:3;ssh:10,13,2026-11-16T07:43:54Z,2026-11-20T14:37:08Z,2026-11-16T08:25:14Z,haute,2026-11-20
+14.55.199.214,KR,South Korea,4766,Korea Telecom,ssh:11,11,2026-12-08T14:32:36Z,2026-12-08T14:33:10Z,not reported (detection evidence),moyenne,2026-12-08
 61.74.103.25,KR,South Korea,4766,Korea Telecom,exploit:2;scan:2,7,2026-11-11T13:55:04Z,2026-11-12T04:41:01Z,not reported (permanent ban),moyenne,2026-11-12
 112.161.26.125,KR,South Korea,4766,Korea Telecom,c2:5;scan:4;ssh:2,12,2026-11-20T15:28:52Z,2026-11-25T00:17:38Z,not reported (permanent ban),haute,2026-11-25
 112.161.27.117,KR,South Korea,4766,Korea Telecom,c2:8;scan:10;ssh:2,21,2026-11-20T06:27:58Z,2026-11-26T01:19:46Z,not reported (permanent ban),haute,2026-11-26

@@ -4720,6 +4720,14 @@
   "origin": "lists"
  },
  {
+  "value": "14.55.199.214",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
   "value": "18.116.98.24",
   "scope": "Ip",
   "type": "ban",

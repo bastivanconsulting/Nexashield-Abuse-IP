@@ -590,6 +590,7 @@ object-group network NEXASHIELD-ABUSE
  host 14.33.96.3
  host 14.51.12.142
  host 14.55.141.2
+ host 14.55.199.214
  host 18.116.98.24
  host 18.116.101.220
  host 18.119.11.223

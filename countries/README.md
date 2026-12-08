@@ -52,7 +52,7 @@
 | [🇯🇵 Japan](JP_Japan/) | 165 |
 | [🇰🇪 Kenya](KE_Kenya/) | 3 |
 | [🇰🇬 Kyrgyzstan](KG_Kyrgyzstan/) | 1 |
-| [🇰🇷 South Korea](KR_South-Korea/) | 71 |
+| [🇰🇷 South Korea](KR_South-Korea/) | 72 |
 | [🇰🇿 Kazakhstan](KZ_Kazakhstan/) | 14 |
 | [🇱🇧 Lebanon](LB_Lebanon/) | 1 |
 | [🇱🇰 Sri Lanka](LK_Sri-Lanka/) | 2 |

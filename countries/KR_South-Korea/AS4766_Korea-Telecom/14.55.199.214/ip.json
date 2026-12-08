@@ -1,0 +1,16 @@
+{
+  "ip": "14.55.199.214",
+  "country_code": "KR",
+  "country": "South Korea",
+  "asn": 4766,
+  "asn_org": "Korea Telecom",
+  "categories": {
+    "ssh": 11
+  },
+  "events": 11,
+  "first_seen": "2026-12-08T14:32:36Z",
+  "last_seen": "2026-12-08T14:33:10Z",
+  "reported": "not reported (detection evidence)",
+  "confiance": "moyenne",
+  "derniere_activite": "2026-12-08"
+}

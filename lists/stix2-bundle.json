@@ -15815,6 +15815,32 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--14e52b83-8a07-50c2-ba87-9b474732336e",
+   "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
+   "created": "2026-12-08T14:32:36.000Z",
+   "modified": "2026-12-08T14:33:10.000Z",
+   "name": "NexaShield abuse IP 14.55.199.214",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '14.55.199.214']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-08T14:32:36.000Z",
+   "description": "South Korea - AS4766 Korea Telecom - SSH brute force (11)",
+   "labels": [
+    "ssh"
+   ],
+   "confidence": 80,
+   "external_references": [
+    {
+     "source_name": "NexaShield Abuse IP",
+     "url": "https://github.com/bastivanconsulting/Nexashield-Abuse-IP"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--929b13a9-0bac-5a92-87aa-dd0c71b9da18",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-22T15:02:35.000Z",
@@ -127869,7 +127895,7 @@
    "id": "indicator--9b093a8b-e944-559b-9893-487e0a5495d7",
    "created_by_ref": "identity--23a34805-f18e-53c3-a6f6-1e6fa542a45e",
    "created": "2026-11-12T05:18:28.000Z",
-   "modified": "2026-12-08T13:27:59.000Z",
+   "modified": "2026-12-08T14:33:10.000Z",
    "name": "NexaShield abuse IP 77.239.124.33",
    "indicator_types": [
     "malicious-activity"
@@ -127877,7 +127903,7 @@
    "pattern": "[ipv4-addr:value = '77.239.124.33']",
    "pattern_type": "stix",
    "valid_from": "2026-11-12T05:18:28.000Z",
-   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (1343), Port scanning (4), Known botnet / C2 infrastructure (4)",
+   "description": "France - AS198364 BANATSYNC SRL - SSH brute force (1435), Port scanning (4), Known botnet / C2 infrastructure (4)",
    "labels": [
     "c2",
     "scan",

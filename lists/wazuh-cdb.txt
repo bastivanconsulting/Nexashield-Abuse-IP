@@ -588,6 +588,7 @@
 14.33.96.3:nexashield
 14.51.12.142:nexashield
 14.55.141.2:nexashield
+14.55.199.214:nexashield
 18.116.98.24:nexashield
 18.116.101.220:nexashield
 18.119.11.223:nexashield
