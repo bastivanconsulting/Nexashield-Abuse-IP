@@ -32067,11 +32067,11 @@
   "categories": {
    "scan": 4,
    "c2": 4,
-   "ssh": 2336
+   "ssh": 2432
   },
-  "events": 2344,
+  "events": 2440,
   "first_seen": "2026-11-12T05:18:28Z",
-  "last_seen": "2026-12-09T00:28:47Z",
+  "last_seen": "2026-12-09T01:34:54Z",
   "reported": "not reported (permanent ban)",
   "confiance": "haute",
   "derniere_activite": "2026-12-09"
