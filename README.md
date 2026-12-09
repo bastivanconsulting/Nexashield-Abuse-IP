@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9161 IP, 99 pays, 779 réseaux, 591425 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9161 IP, 99 pays, 779 réseaux, 591501 événements">
 </picture>
 
 > [!TIP]
@@ -154,12 +154,11 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Le dépôt recense 9161 adresses IP réparties sur 99 pays et 779 réseaux ASN, pour un total de 591425 événements observés jusqu'au 2026-12-09. Les principales origines géographiques incluent les États-Unis avec 3634 adresses, le Royaume-Uni avec 1041 et les Pays-Bas avec 745. Les natures d'activité dominantes sont le balayage de ports avec 8452 adresses et l'infrastructure botnet / C2 connue avec 6903 adresses.
+Le dépôt recense 9161 adresses IP réparties sur 99 pays et 779 réseaux ASN, pour un total de 591501 événements observés jusqu'au 2026-12-09. Les principales natures d'événements sont le balayage de ports avec 8452 IP et l'infrastructure botnet / C2 connue avec 6903 IP. Les pays les plus représentés sont les United States avec 3634 IP, le United Kingdom avec 1041 IP et The Netherlands avec 745 IP.
 
-- Force brute SSH : 713 adresses IP
-- Requêtes HTTP abusives : 600 adresses IP
-- Exploitation (CVE, RCE, injection) : 514 adresses IP
-- Charge d'injection bloquée par le WAF : 213 adresses IP
+- Les réseaux les plus représentés incluent AS8075 (Microsoft Corporation) avec 1219 IP, AS25369 (Hydra Communications Ltd) avec 1017 IP et AS45102 (Alibaba US Technology Co., Ltd.) avec 686 IP.
+- Parmi les autres natures observées figurent la force brute SSH (713 IP), les requêtes HTTP abusives (600 IP) et l'exploitation (CVE, RCE, injection) avec 514 IP.
+- On relève également 213 IP pour la charge d'injection bloquée par le WAF, 82 IP pour les réseaux listés Spamhaus DROP, 2 IP pour la signature d'exploit UDP et 1 IP pour la force brute SMTP / IMAP.
 
 <sub>Synthèse générée automatiquement le 2026-12-09 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 
