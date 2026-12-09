@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9161 IP, 99 pays, 779 réseaux, 591501 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9161 IP, 99 pays, 779 réseaux, 591609 événements">
 </picture>
 
 > [!TIP]
@@ -60,8 +60,8 @@
 
 | Usage | Liste | IP |
 |---|---|---:|
-| **Blocage automatique** (pare-feu en production, risque de faux positif minimal) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) | 2179 |
-| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 23 |
+| **Blocage automatique** (pare-feu en production, risque de faux positif minimal) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) | 2180 |
+| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 24 |
 | Blocage large, activité récente | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9161 · 9161 |
 | Journalisation, chasse, SIEM, historique complet | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9161 |
 
@@ -154,11 +154,12 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Le dépôt recense 9161 adresses IP réparties sur 99 pays et 779 réseaux ASN, pour un total de 591501 événements observés jusqu'au 2026-12-09. Les principales natures d'événements sont le balayage de ports avec 8452 IP et l'infrastructure botnet / C2 connue avec 6903 IP. Les pays les plus représentés sont les United States avec 3634 IP, le United Kingdom avec 1041 IP et The Netherlands avec 745 IP.
+Le dépôt recense 9161 adresses IP réparties sur 99 pays et 779 réseaux ASN, pour un total de 591609 événements observés jusqu'au 2026-12-09. Les États-Unis concentrent 3634 adresses IP, suivis du Royaume-Uni avec 1041 et des Pays-Bas avec 745. Les principales natures d'événements sont le balayage de ports avec 8452 adresses IP et l'infrastructure botnet / C2 connue avec 6903 adresses IP.
 
-- Les réseaux les plus représentés incluent AS8075 (Microsoft Corporation) avec 1219 IP, AS25369 (Hydra Communications Ltd) avec 1017 IP et AS45102 (Alibaba US Technology Co., Ltd.) avec 686 IP.
-- Parmi les autres natures observées figurent la force brute SSH (713 IP), les requêtes HTTP abusives (600 IP) et l'exploitation (CVE, RCE, injection) avec 514 IP.
-- On relève également 213 IP pour la charge d'injection bloquée par le WAF, 82 IP pour les réseaux listés Spamhaus DROP, 2 IP pour la signature d'exploit UDP et 1 IP pour la force brute SMTP / IMAP.
+- Force brute SSH : 714 adresses IP
+- Requêtes HTTP abusives : 600 adresses IP
+- Exploitation (CVE, RCE, injection) : 514 adresses IP
+- Charge d'injection bloquée par le WAF : 213 adresses IP
 
 <sub>Synthèse générée automatiquement le 2026-12-09 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 
@@ -201,7 +202,7 @@ Le dépôt recense 9161 adresses IP réparties sur 99 pays et 779 réseaux ASN, 
 |---|---:|
 | Balayage de ports | 8452 |
 | Infrastructure botnet / C2 connue | 6903 |
-| Force brute SSH | 713 |
+| Force brute SSH | 714 |
 | Requêtes HTTP abusives | 600 |
 | Exploitation (CVE, RCE, injection) | 514 |
 | Charge d'injection bloquée par le WAF | 213 |

@@ -49,7 +49,7 @@
 | [`93.123.109.103`](93.123.109.103/) | Port scanning (1), Known botnet / C2 infrastructure (1) | 3 | 2026-11-25T22:18:07Z |
 | [`93.123.109.105`](93.123.109.105/) | Web injection payload blocked by WAF (232), Abusive HTTP requests (73), Port scanning (8), Known botnet / C2 infrastructure (2) | 316 | 2026-12-08T08:31:03Z |
 | [`93.123.109.107`](93.123.109.107/) | Abusive HTTP requests (19), Port scanning (7), Known botnet / C2 infrastructure (4) | 31 | 2026-11-20T09:41:44Z |
-| [`93.123.109.116`](93.123.109.116/) | Port scanning (4) | 5 | 2026-11-25T17:55:23Z |
+| [`93.123.109.116`](93.123.109.116/) | SSH brute force (15), Port scanning (4) | 20 | 2026-12-09T06:53:17Z |
 | [`93.123.109.119`](93.123.109.119/) | Port scanning (13) | 16 | 2026-11-25T18:55:17Z |
 | [`93.123.109.163`](93.123.109.163/) | Web injection payload blocked by WAF (61), Known botnet / C2 infrastructure (2), Port scanning (1) | 68 | 2026-11-22T06:54:04Z |
 | [`93.123.109.164`](93.123.109.164/) | Web injection payload blocked by WAF (61), Port scanning (2), Known botnet / C2 infrastructure (2) | 69 | 2026-11-22T14:48:56Z |

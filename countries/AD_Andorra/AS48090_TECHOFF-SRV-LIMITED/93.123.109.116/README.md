@@ -7,12 +7,12 @@
 | IP | `93.123.109.116` |
 | Country | Andorra (AD) |
 | ASN | AS48090 · TECHOFF SRV LIMITED |
-| Activity | Port scanning (4) |
-| Events | 5 |
+| Activity | SSH brute force (15), Port scanning (4) |
+| Events | 20 |
 | First seen (UTC) | 2026-11-25T10:26:17Z |
-| Last seen (UTC) | 2026-11-25T17:55:23Z |
+| Last seen (UTC) | 2026-12-09T06:53:17Z |
 | Reported to network owner (UTC) | not reported (permanent ban) |
-| Confidence | moyenne |
+| Confidence | haute |
 
 This address was **not** reported to the network owner: it is listed on detection evidence only (see the methodology).
 
