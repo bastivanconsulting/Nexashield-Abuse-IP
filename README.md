@@ -47,7 +47,7 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9161 IP, 99 pays, 779 réseaux, 591078 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9161 IP, 99 pays, 779 réseaux, 591152 événements">
 </picture>
 
 > [!TIP]
@@ -154,11 +154,7 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Le dépôt recense 9161 adresses IP réparties sur 99 pays et 779 réseaux ASN, pour un total de 591078 événements jusqu'au 2026-12-09. L'activité observée est dominée par le balayage de ports (8452) et les infrastructures botnet ou C2 connues (6903).
-
-- Répartition géographique : États-Unis (3634), Royaume-Uni (1041), Pays-Bas (745), Allemagne (664)
-- Principaux réseaux : AS8075 Microsoft Corporation (1219), AS25369 Hydra Communications Ltd (1017), AS45102 Alibaba US Technology Co., Ltd. (686)
-- Autres activités : Force brute SSH (713), Requêtes HTTP abusives (600), Exploitation CVE, RCE, injection (514)
+Le dépôt recense 9161 adresses IP réparties sur 99 pays et 779 réseaux ASN, totalisant 591152 événements jusqu'au 2026-12-09
 
 <sub>Synthèse générée automatiquement le 2026-12-09 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 
