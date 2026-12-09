@@ -7850,6 +7850,7 @@
 182.156.35.238:nexashield
 182.156.80.11:nexashield
 182.188.24.243:nexashield
+182.190.218.220:nexashield
 182.252.82.88:nexashield
 182.253.123.8:nexashield
 182.253.123.10:nexashield

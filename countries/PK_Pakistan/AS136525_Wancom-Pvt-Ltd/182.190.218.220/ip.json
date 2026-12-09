@@ -1,0 +1,16 @@
+{
+  "ip": "182.190.218.220",
+  "country_code": "PK",
+  "country": "Pakistan",
+  "asn": 136525,
+  "asn_org": "Wancom (Pvt) Ltd.",
+  "categories": {
+    "web": 1
+  },
+  "events": 1,
+  "first_seen": "2026-12-08T23:45:02Z",
+  "last_seen": "2026-12-08T23:45:02Z",
+  "reported": "not reported (detection evidence)",
+  "confiance": "moyenne",
+  "derniere_activite": "2026-12-08"
+}

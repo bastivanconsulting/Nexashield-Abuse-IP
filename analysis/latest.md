@@ -1,5 +1,5 @@
-Le dépôt recense 9160 adresses IP réparties sur 99 pays et 778 réseaux ASN, pour un total de 590902 événements jusqu'au 2026-12-08. Les activités observées sont majoritairement du balayage de ports (8452 IP) et des infrastructures botnet ou C2 connues (6903 IP). Les principaux pays d'origine incluent les États-Unis (3634), le Royaume-Uni (1041) et les Pays-Bas (745).
+Le dépôt recense 9161 adresses IP réparties sur 99 pays et 779 réseaux ASN, pour un total de 590982 événements observés jusqu'au 2026-12-09. Les activités les plus représentées concernent le balayage de ports avec 8452 IP et l'infrastructure botnet ou C2 connue avec 6903 IP. Les principaux pays d'origine incluent les États-Unis avec 3634 IP, le Royaume-Uni avec 1041 IP et les Pays-Bas avec 745 IP.
 
-- Les réseaux les plus représentés sont AS8075 Microsoft Corporation (1219), AS25369 Hydra Communications Ltd (1017) et AS45102 Alibaba US Technology Co., Ltd. (686)
-- On relève également des tentatives de force brute SSH (713), des requêtes HTTP abusives (599) et des exploitations (514)
-- D'autres natures incluent des charges d'injection bloquées par le WAF (213), des réseaux listés Spamhaus DROP (82), une signature d'exploit UDP (2) et une force brute SMTP/IMAP (1)
+- Les réseaux les plus représentés sont AS8075 (Microsoft Corporation) avec 1219 IP, AS25369 (Hydra Communications Ltd) avec 1017 IP et AS45102 (Alibaba US Technology Co., Ltd.) avec 686 IP
+- Parmi les autres natures observées figurent la force brute SSH (713 IP), les requêtes HTTP abusives (600 IP) et l'exploitation (CVE, RCE, injection) avec 514 IP
+- On relève également 213 IP pour la charge d'injection bloquée par le WAF, 82 IP pour les réseaux listés Spamhaus DROP, 2 IP pour la signature d'exploit UDP et 1 IP pour la force brute SMTP / IMAP

@@ -20,9 +20,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IP%20malveillantes-9160-dc2626?style=flat&labelColor=080f12" alt="IP">
+  <img src="https://img.shields.io/badge/IP%20malveillantes-9161-dc2626?style=flat&labelColor=080f12" alt="IP">
   <img src="https://img.shields.io/badge/pays-99-2563eb?style=flat&labelColor=080f12" alt="Pays">
-  <img src="https://img.shields.io/badge/mise%20à%20jour-2026--12--08-1fa669?style=flat&labelColor=080f12" alt="Mise à jour">
+  <img src="https://img.shields.io/badge/mise%20à%20jour-2026--12--09-1fa669?style=flat&labelColor=080f12" alt="Mise à jour">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/stargazers"><img src="https://img.shields.io/github/stars/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=eab308&logo=github" alt="Étoiles"></a>
   <img src="https://img.shields.io/github/last-commit/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=64748b&label=dernier%20commit" alt="Dernier commit">
@@ -47,23 +47,23 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-fr-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9160 IP, 99 pays, 778 réseaux, 590902 événements">
+  <img width="100%" src="assets/stats-fr-light.svg" alt="Statistiques : 9161 IP, 99 pays, 779 réseaux, 590982 événements">
 </picture>
 
 > [!TIP]
 > **Une seule URL pour tous vos pare-feu**, rafraîchie automatiquement :
 > `https://raw.githubusercontent.com/bastivanconsulting/Nexashield-Abuse-IP/main/lists/plain/all.txt`
 
-**Dernière mise à jour des données : 2026-12-08 (UTC).** Publication vérifiée toutes les heures, [release datée](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/releases) chaque jour avec empreintes SHA256.
+**Dernière mise à jour des données : 2026-12-09 (UTC).** Publication vérifiée toutes les heures, [release datée](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/releases) chaque jour avec empreintes SHA256.
 
 ### 🎯 Quelle liste choisir ?
 
 | Usage | Liste | IP |
 |---|---|---:|
 | **Blocage automatique** (pare-feu en production, risque de faux positif minimal) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) | 2179 |
-| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 22 |
-| Blocage large, activité récente | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9160 · 9160 |
-| Journalisation, chasse, SIEM, historique complet | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9160 |
+| Blocage des attaquants actifs cette semaine | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 23 |
+| Blocage large, activité récente | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9161 · 9161 |
+| Journalisation, chasse, SIEM, historique complet | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9161 |
 
 Vérifier un téléchargement : `sha256sum -c --ignore-missing SHA256SUMS` dans un dossier contenant [`lists/SHA256SUMS`](lists/SHA256SUMS). D'où viennent les adresses, seuils de preuve, exclusions et durée de vie : **[méthodologie](docs/METHODOLOGIE.md)**.
 
@@ -154,13 +154,13 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx, mise à jour planifiée : **[gui
 
 ## 🤖 Analyse de la menace par l'IA NexaShield
 
-Le dépôt recense 9160 adresses IP réparties sur 99 pays et 778 réseaux ASN, pour un total de 590902 événements jusqu'au 2026-12-08. Les activités observées sont majoritairement du balayage de ports (8452 IP) et des infrastructures botnet ou C2 connues (6903 IP). Les principaux pays d'origine incluent les États-Unis (3634), le Royaume-Uni (1041) et les Pays-Bas (745).
+Le dépôt recense 9161 adresses IP réparties sur 99 pays et 779 réseaux ASN, pour un total de 590982 événements observés jusqu'au 2026-12-09. Les activités les plus représentées concernent le balayage de ports avec 8452 IP et l'infrastructure botnet ou C2 connue avec 6903 IP. Les principaux pays d'origine incluent les États-Unis avec 3634 IP, le Royaume-Uni avec 1041 IP et les Pays-Bas avec 745 IP.
 
-- Les réseaux les plus représentés sont AS8075 Microsoft Corporation (1219), AS25369 Hydra Communications Ltd (1017) et AS45102 Alibaba US Technology Co., Ltd. (686)
-- On relève également des tentatives de force brute SSH (713), des requêtes HTTP abusives (599) et des exploitations (514)
-- D'autres natures incluent des charges d'injection bloquées par le WAF (213), des réseaux listés Spamhaus DROP (82), une signature d'exploit UDP (2) et une force brute SMTP/IMAP (1)
+- Les réseaux les plus représentés sont AS8075 (Microsoft Corporation) avec 1219 IP, AS25369 (Hydra Communications Ltd) avec 1017 IP et AS45102 (Alibaba US Technology Co., Ltd.) avec 686 IP
+- Parmi les autres natures observées figurent la force brute SSH (713 IP), les requêtes HTTP abusives (600 IP) et l'exploitation (CVE, RCE, injection) avec 514 IP
+- On relève également 213 IP pour la charge d'injection bloquée par le WAF, 82 IP pour les réseaux listés Spamhaus DROP, 2 IP pour la signature d'exploit UDP et 1 IP pour la force brute SMTP / IMAP
 
-<sub>Synthèse générée automatiquement le 2026-12-08 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
+<sub>Synthèse générée automatiquement le 2026-12-09 par l'IA NexaShield (Mistral AI, modèle européen) à partir des seules statistiques de ce dépôt ; relue par aucun humain avant publication, à titre indicatif.</sub>
 
 ---
 
@@ -202,7 +202,7 @@ Le dépôt recense 9160 adresses IP réparties sur 99 pays et 778 réseaux ASN, 
 | Balayage de ports | 8452 |
 | Infrastructure botnet / C2 connue | 6903 |
 | Force brute SSH | 713 |
-| Requêtes HTTP abusives | 599 |
+| Requêtes HTTP abusives | 600 |
 | Exploitation (CVE, RCE, injection) | 514 |
 | Charge d'injection bloquée par le WAF | 213 |
 | Réseau listé Spamhaus DROP | 82 |

@@ -1,6 +1,6 @@
 # 🇵🇰 Pakistan
 
-**31** malicious IP(s) across **12** network(s).
+**32** malicious IP(s) across **13** network(s).
 
 | ASN | Owner | IPs | Activity |
 |---|---|---:|---|
@@ -9,6 +9,7 @@
 | [AS17911](AS17911_Brain-NET/) | Brain NET | 2 | Port scanning (108) |
 | [AS59257](AS59257_CMPak-Limited/) | CMPak Limited | 2 | Exploitation attempt (CVE / RCE / injection) (2), Abusive HTTP requests (1), Port scanning (1) |
 | [AS135523](AS135523_Multinet-Broadband/) | Multinet Broadband | 1 | Port scanning (13), Known botnet / C2 infrastructure (10), Abusive HTTP requests (1) |
+| [AS136525](AS136525_Wancom-Pvt-Ltd/) | Wancom (Pvt) Ltd. | 1 | Abusive HTTP requests (1) |
 | [AS138423](AS138423_CMPak-Limited/) | CMPak Limited | 1 | Exploitation attempt (CVE / RCE / injection) (1) |
 | [AS141342](AS141342_FIBERISH-PVT-LTD/) | FIBERISH (PVT) LTD | 1 | Exploitation attempt (CVE / RCE / injection) (2), Port scanning (1) |
 | [AS142647](AS142647_Nasstec-Airnet-Networks-Private-Limited/) | Nasstec Airnet Networks Private Limited | 1 | Port scanning (6), Known botnet / C2 infrastructure (6) |

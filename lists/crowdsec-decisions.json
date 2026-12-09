@@ -62816,6 +62816,14 @@
   "origin": "lists"
  },
  {
+  "value": "182.190.218.220",
+  "scope": "Ip",
+  "type": "ban",
+  "duration": "72h",
+  "reason": "nexashield-abuse-ip",
+  "origin": "lists"
+ },
+ {
   "value": "182.252.82.88",
   "scope": "Ip",
   "type": "ban",

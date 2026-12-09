@@ -20,9 +20,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/malicious%20IPs-9160-dc2626?style=flat&labelColor=080f12" alt="IPs">
+  <img src="https://img.shields.io/badge/malicious%20IPs-9161-dc2626?style=flat&labelColor=080f12" alt="IPs">
   <img src="https://img.shields.io/badge/countries-99-2563eb?style=flat&labelColor=080f12" alt="Countries">
-  <img src="https://img.shields.io/badge/updated-2026--12--08-1fa669?style=flat&labelColor=080f12" alt="Updated">
+  <img src="https://img.shields.io/badge/updated-2026--12--09-1fa669?style=flat&labelColor=080f12" alt="Updated">
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml"><img src="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/bastivanconsulting/Nexashield-Abuse-IP/stargazers"><img src="https://img.shields.io/github/stars/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=eab308&logo=github" alt="Stars"></a>
   <img src="https://img.shields.io/github/last-commit/bastivanconsulting/Nexashield-Abuse-IP?style=flat&labelColor=080f12&color=64748b" alt="Last commit">
@@ -47,23 +47,23 @@
 
 <picture>
   <source width="100%" srcset="assets/stats-en-dark.svg" media="(prefers-color-scheme: dark)">
-  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9160 IPs, 99 countries, 778 networks, 590902 events">
+  <img width="100%" src="assets/stats-en-light.svg" alt="Stats: 9161 IPs, 99 countries, 779 networks, 590982 events">
 </picture>
 
 > [!TIP]
 > **One URL for all your firewalls**, refreshed automatically:
 > `https://raw.githubusercontent.com/bastivanconsulting/Nexashield-Abuse-IP/main/lists/plain/all.txt`
 
-**Last update of the data: 2026-12-08 (UTC).** Publication checked every hour, a [dated release](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/releases) every day with SHA256 checksums.
+**Last update of the data: 2026-12-09 (UTC).** Publication checked every hour, a [dated release](https://github.com/bastivanconsulting/Nexashield-Abuse-IP/releases) every day with SHA256 checksums.
 
 ### 🎯 Which list should I use?
 
 | Use | List | IPs |
 |---|---|---:|
 | **Automatic blocking** (production firewall, lowest false positive risk) | [`lists/blocklist-haute-confiance.txt`](lists/blocklist-haute-confiance.txt) (high confidence) | 2179 |
-| Block attackers active this week | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 22 |
-| Broad blocking, recent activity | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9160 · 9160 |
-| Logging, hunting, SIEM, full history | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9160 |
+| Block attackers active this week | [`lists/recent/7j.txt`](lists/recent/7j.txt) | 23 |
+| Broad blocking, recent activity | [`lists/recent/30j.txt`](lists/recent/30j.txt) · [`90j.txt`](lists/recent/90j.txt) | 9161 · 9161 |
+| Logging, hunting, SIEM, full history | [`lists/plain/all.txt`](lists/plain/all.txt) · [`abuse-ip.csv`](lists/abuse-ip.csv) · [`abuse-ip.json`](lists/abuse-ip.json) | 9161 |
 
 Verify a download: `sha256sum -c --ignore-missing SHA256SUMS` in a folder holding [`lists/SHA256SUMS`](lists/SHA256SUMS). Where addresses come from, evidence thresholds, exclusions and lifetime: **[methodology](docs/METHODOLOGY.md)**.
 
@@ -189,7 +189,7 @@ Cisco, pfSense, OPNsense, nftables, UFW, nginx: **[full guide (FR) →](docs/INT
 | Port scanning | 8452 |
 | Known botnet / C2 infrastructure | 6903 |
 | SSH brute force | 713 |
-| Abusive HTTP requests | 599 |
+| Abusive HTTP requests | 600 |
 | Exploitation attempt (CVE / RCE / injection) | 514 |
 | Web injection payload blocked by WAF | 213 |
 | Spamhaus DROP-listed network | 82 |

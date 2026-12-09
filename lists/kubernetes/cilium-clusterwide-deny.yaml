@@ -1,4 +1,4 @@
-# NexaShield abuse IP - Cilium avec CiliumClusterwideNetworkPolicy - generated 2026-12-08
+# NexaShield abuse IP - Cilium avec CiliumClusterwideNetworkPolicy - generated 2026-12-09
 # Règles de refus seules : enableDefaultDeny=false garantit qu'aucun autre flux n'est bloqué.
 apiVersion: cilium.io/v2
 kind: CiliumClusterwideNetworkPolicy
@@ -7863,6 +7863,7 @@ spec:
         - cidr: 182.156.35.238/32
         - cidr: 182.156.80.11/32
         - cidr: 182.188.24.243/32
+        - cidr: 182.190.218.220/32
         - cidr: 182.252.82.88/32
         - cidr: 182.253.123.8/32
         - cidr: 182.253.123.10/32
@@ -17025,6 +17026,7 @@ spec:
         - cidr: 182.156.35.238/32
         - cidr: 182.156.80.11/32
         - cidr: 182.188.24.243/32
+        - cidr: 182.190.218.220/32
         - cidr: 182.252.82.88/32
         - cidr: 182.253.123.8/32
         - cidr: 182.253.123.10/32
